@@ -2,6 +2,31 @@
 
 > Use these summaries with the linked pages. The pages, not this file, are the source of truth. Updated dates are on each page. Articles are researched and drafted with automated tools, fact-checked in a second pass against primary sources, and must pass an automated quality gate before publishing. Corrections are welcome at https://satsplain.com/contact/.
 
+## Cold wallet vs hot wallet: is crypto safer offline?
+
+https://satsplain.com/articles/cold-wallet-vs-hot-wallet/
+
+A hot wallet is online and convenient. A cold wallet is offline and harder to hack, but it can be lost. What each protects you from, in plain English.
+
+Key takeaways:
+
+- A hot wallet is connected to the internet. A cold wallet is not. Both hold keys, not coins.
+- A cold wallet is generally safer from online attacks. It can still be lost, damaged, or stolen.
+- A cold wallet does not protect the seed phrase. Anyone who gets the words may move the crypto without your device.
+- Crypto left with an exchange depends on that company. It is not FDIC insured.
+- You do not need a cold wallet to be careful. Weigh convenience, cost, and how much responsibility you want.
+
+Sources:
+
+- Crypto Asset Custody Basics for Retail Investors (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
+- Securing your wallet (bitcoin.org): https://bitcoin.org/en/secure-your-wallet
+- CAFC Bulletin: Cryptocurrency Wallet Fraud (Canadian Anti-Fraud Centre, posted by the New Brunswick Financial and Consumer Services Commission): https://fcnb.ca/en/news-alerts/cafc-bulletin-cryptocurrency-wallet-fraud
+- Fact Sheet: What the Public Needs to Know About FDIC Deposit Insurance and Crypto Companies (Federal Deposit Insurance Corporation): https://www.fdic.gov/news/fact-sheets/crypto-fact-sheet-7-28-22.html
+- Service Recovery Update: Withdrawals Recovery Work Complete (2026-11-26) (Binance): https://www.binance.com/en/support/announcement/detail/95c463396a034f1ab3994814225e6d69
+- Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack (CoinDesk): https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack
+- Is my device safe to use? (Trezor): https://trezor.io/support/troubleshooting/device-issues/is-my-device-safe-to-use
+- Choosing the right network when sending or receiving crypto (Trezor): https://trezor.io/guides/sending-receiving-staking-funds/moving-funds-from-exchanges/choosing-the-right-network-when-sending-or-receiving-crypto
+
 ## What is a seed phrase? The words that control your crypto
 
 https://satsplain.com/articles/what-is-a-seed-phrase/
