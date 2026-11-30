@@ -588,6 +588,76 @@ h1 {
 .safety-kit-cta p:first-child { margin-top: 0; }
 .safety-kit-disclosure { color: var(--muted); font-size: 0.98rem; }
 
+.share-bar {
+  margin: 2rem 0 0.2rem;
+  padding: 1rem 1.05rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+}
+
+.share-bar h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.35rem;
+  color: var(--heading);
+}
+
+.share-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.share-button {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 650;
+  line-height: 1.1;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.share-button:hover {
+  background: var(--teal-bg);
+  border-color: var(--link);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.share-button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.share-button svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: 0 0 auto;
+}
+
+.share-feedback {
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.share-feedback[hidden] { display: none; }
+
 .waitlist-form {
   display: grid;
   gap: 0.5rem;
@@ -682,7 +752,7 @@ th { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; colo
 }
 
 @media print {
-  .site-header, .site-footer, .toc, .newsletter, .next-step { display: none !important; }
+  .site-header, .site-footer, .toc, .newsletter, .next-step, .share-bar { display: none !important; }
   body { background: white; color: black; }
   a { color: black; }
 }
