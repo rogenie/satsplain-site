@@ -6,7 +6,7 @@ export const site = {
   tagline: 'Crypto, explained calmly.',
   description:
     'Satsplain explains crypto in plain English for beginners, with a source on every factual claim.',
-  email: 'hello@satsplain.com',
+  email: 'stack@satsplain.com',
   repo: 'https://github.com/rogenie/satsplain-site',
   author: 'Satsplain Research Desk',
   policiesUpdated: '2026-11-20',
