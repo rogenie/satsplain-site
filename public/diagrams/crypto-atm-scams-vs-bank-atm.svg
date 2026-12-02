@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="700" viewBox="0 0 440 700" role="img">
+  <title>A bank ATM compared with a crypto ATM</title>
+  <desc>Two panels. A bank ATM moves cash into or out of your own account. A crypto ATM turns your cash into crypto and sends it to whatever wallet address is entered, often immediately, and the transfer usually cannot be reversed. If someone else gave you the QR code, the money goes to them.</desc>
+  <rect width="440" height="700" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#2A9D8F"/>
+  <text x="32" y="52" fill="#14213D" font-family="Georgia, serif" font-size="26">Same word. Different machine.</text>
+  <g font-family="Georgia, serif" font-size="16" fill="#0F172A">
+    <rect x="28" y="80" width="384" height="250" rx="18" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <text x="52" y="118" fill="#14213D" font-size="22">Bank ATM</text>
+    <text x="52" y="156">Cash goes into, or comes out of,</text>
+    <text x="52" y="180">your own account.</text>
+    <text x="52" y="220">The account has your name on it.</text>
+    <text x="52" y="260" fill="#475569" font-size="14">You can see the balance later and</text>
+    <text x="52" y="282" fill="#475569" font-size="14">call your bank with questions.</text>
+    <rect x="28" y="350" width="384" height="320" rx="18" fill="#FFF1EB" stroke="#C2410C" stroke-width="2"/>
+    <text x="52" y="388" fill="#C2410C" font-size="22">Crypto ATM (kiosk)</text>
+    <text x="52" y="426">Your cash is turned into crypto.</text>
+    <text x="52" y="450">It is sent to the wallet address</text>
+    <text x="52" y="474">that gets scanned or typed in.</text>
+    <text x="52" y="514">The transfer is often immediate</text>
+    <text x="52" y="538">and usually cannot be reversed.</text>
+    <rect x="48" y="566" width="344" height="80" rx="12" fill="#14213D"/>
+    <text x="220" y="600" text-anchor="middle" fill="#FAF8F3" font-size="16">Someone else's QR code means</text>
+    <text x="220" y="624" text-anchor="middle" fill="#FAF8F3" font-size="16">someone else's wallet.</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="760" viewBox="0 0 440 760" role="img">
+  <title>The crypto ATM scam script, step by step</title>
+  <desc>Five steps described by the FBI and CFTC: an unexpected call, text, pop-up, or online contact; a claim that your money is in danger, with pressure and secrecy; an instruction to withdraw cash from the bank; directions to a kiosk while the caller may stay on the line; and a QR code from the caller that sends the cash, now crypto, to the scammer's wallet.</desc>
+  <rect width="440" height="760" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#C2410C"/>
+  <text x="32" y="52" fill="#14213D" font-family="Georgia, serif" font-size="26">How the script runs</text>
+  <text x="32" y="80" fill="#475569" font-family="Georgia, serif" font-size="15">The story changes. The steps rarely do.</text>
+  <g font-family="Georgia, serif" font-size="16" fill="#0F172A">
+    <rect x="28" y="106" width="384" height="104" rx="16" fill="#FFFFFF" stroke="#14213D"/>
+    <circle cx="64" cy="158" r="17" fill="#2A9D8F"/><text x="64" y="164" text-anchor="middle" fill="#FFFFFF" font-size="17">1</text>
+    <text x="96" y="148">Contact you did not ask for.</text>
+    <text x="96" y="172" fill="#475569" font-size="14">A call, text, computer pop-up,</text>
+    <text x="96" y="192" fill="#475569" font-size="14">or an online "friend."</text>
+    <rect x="28" y="222" width="384" height="104" rx="16" fill="#FFFFFF" stroke="#14213D"/>
+    <circle cx="64" cy="274" r="17" fill="#2A9D8F"/><text x="64" y="280" text-anchor="middle" fill="#FFFFFF" font-size="17">2</text>
+    <text x="96" y="264">"Your money is in danger."</text>
+    <text x="96" y="288" fill="#475569" font-size="14">Fear, a rush, and an order to</text>
+    <text x="96" y="308" fill="#475569" font-size="14">keep it secret.</text>
+    <rect x="28" y="338" width="384" height="90" rx="16" fill="#FFFFFF" stroke="#14213D"/>
+    <circle cx="64" cy="383" r="17" fill="#2A9D8F"/><text x="64" y="389" text-anchor="middle" fill="#FFFFFF" font-size="17">3</text>
+    <text x="96" y="376">"Take out cash."</text>
+    <text x="96" y="400" fill="#475569" font-size="14">They coach you through the bank.</text>
+    <rect x="28" y="440" width="384" height="104" rx="16" fill="#FFFFFF" stroke="#14213D"/>
+    <circle cx="64" cy="492" r="17" fill="#2A9D8F"/><text x="64" y="498" text-anchor="middle" fill="#FFFFFF" font-size="17">4</text>
+    <text x="96" y="482">"Go to this kiosk."</text>
+    <text x="96" y="506" fill="#475569" font-size="14">They tell you where to go and</text>
+    <text x="96" y="526" fill="#475569" font-size="14">may stay on the phone.</text>
+    <rect x="28" y="556" width="384" height="104" rx="16" fill="#FFF1EB" stroke="#C2410C" stroke-width="2"/>
+    <circle cx="64" cy="608" r="17" fill="#C2410C"/><text x="64" y="614" text-anchor="middle" fill="#FFFFFF" font-size="17">5</text>
+    <text x="96" y="598">"Scan this QR code."</text>
+    <text x="96" y="622" fill="#475569" font-size="14">The code holds their wallet address.</text>
+    <text x="96" y="642" fill="#475569" font-size="14">The cash becomes their crypto.</text>
+  </g>
+  <rect x="28" y="680" width="384" height="56" rx="14" fill="#14213D"/>
+  <text x="220" y="714" text-anchor="middle" fill="#FAF8F3" font-family="Georgia, serif" font-size="16">You can stop at any step. Hang up.</text>
+</svg>

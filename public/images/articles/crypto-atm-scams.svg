@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img">
+  <title>How a crypto ATM scam moves money</title>
+  <desc>A phone with an urgent call, then cash from a bank, then a crypto kiosk scanning a QR code the caller sent, then an arrow into a wallet labeled not yours. A warning band underneath says no real agency or bank sends you to a crypto ATM.</desc>
+  <rect width="800" height="450" rx="28" fill="#FAF8F3"/>
+  <rect width="800" height="10" fill="#C2410C"/>
+  <text x="40" y="62" fill="#14213D" font-family="Georgia, serif" font-size="30">The call, the cash, the kiosk.</text>
+  <text x="40" y="96" fill="#475569" font-family="Georgia, serif" font-size="17">Their QR code means their wallet. Not yours.</text>
+  <g font-family="Georgia, serif">
+    <rect x="40" y="128" width="160" height="200" rx="18" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <rect x="90" y="150" width="60" height="104" rx="10" fill="#14213D"/>
+    <rect x="97" y="162" width="46" height="74" rx="4" fill="#FAF8F3"/>
+    <text x="120" y="208" text-anchor="middle" fill="#C2410C" font-size="30" font-weight="700">!</text>
+    <text x="120" y="290" text-anchor="middle" fill="#14213D" font-size="19">Urgent call</text>
+    <text x="120" y="312" text-anchor="middle" fill="#475569" font-size="14">or pop-up</text>
+    <path d="M206 228 h30" stroke="#14213D" stroke-width="3"/><path d="M236 220 l10 8 l-10 8 z" fill="#14213D"/>
+    <rect x="252" y="128" width="160" height="200" rx="18" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <rect x="287" y="176" width="90" height="48" rx="6" fill="#2A9D8F" stroke="#14213D" stroke-width="2"/>
+    <circle cx="332" cy="200" r="13" fill="#FAF8F3" stroke="#14213D"/>
+    <text x="332" y="206" text-anchor="middle" fill="#14213D" font-size="16">$</text>
+    <text x="332" y="290" text-anchor="middle" fill="#14213D" font-size="19">Cash from</text>
+    <text x="332" y="312" text-anchor="middle" fill="#475569" font-size="14">your bank</text>
+    <path d="M418 228 h30" stroke="#14213D" stroke-width="3"/><path d="M448 220 l10 8 l-10 8 z" fill="#14213D"/>
+    <rect x="464" y="128" width="160" height="200" rx="18" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <rect x="509" y="146" width="70" height="116" rx="8" fill="#14213D"/>
+    <rect x="519" y="158" width="50" height="40" rx="3" fill="#FAF8F3"/>
+    <g fill="#14213D"><rect x="525" y="163" width="10" height="10"/><rect x="553" y="163" width="10" height="10"/><rect x="525" y="183" width="10" height="10"/><rect x="540" y="176" width="6" height="6"/><rect x="553" y="185" width="8" height="8"/></g>
+    <rect x="524" y="214" width="40" height="8" rx="3" fill="#F2A541" stroke="#14213D"/>
+    <text x="544" y="290" text-anchor="middle" fill="#14213D" font-size="19">Kiosk + QR</text>
+    <text x="544" y="312" text-anchor="middle" fill="#475569" font-size="14">code they sent</text>
+    <path d="M630 228 h30" stroke="#C2410C" stroke-width="3"/><path d="M660 220 l10 8 l-10 8 z" fill="#C2410C"/>
+    <rect x="676" y="168" width="96" height="120" rx="16" fill="#FFF1EB" stroke="#C2410C" stroke-width="2"/>
+    <text x="724" y="222" text-anchor="middle" fill="#C2410C" font-size="17">Their</text>
+    <text x="724" y="244" text-anchor="middle" fill="#C2410C" font-size="17">wallet</text>
+  </g>
+  <rect x="40" y="356" width="720" height="58" rx="14" fill="#14213D"/>
+  <text x="400" y="392" text-anchor="middle" fill="#FAF8F3" font-family="Georgia, serif" font-size="19">No real agency or bank sends you to a crypto ATM.</text>
+</svg>
