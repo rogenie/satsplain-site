@@ -120,6 +120,32 @@ Sources:
 - Bitcoin FAQ (bitcoin.org): https://bitcoin.org/en/faq
 - Some things you need to know (bitcoin.org): https://bitcoin.org/en/you-need-to-know
 
+## Crypto ATM scams: the phone script, and the one rule that stops it
+
+https://satsplain.com/articles/crypto-atm-scams/
+
+Someone says your money is in danger and sends you to a Bitcoin ATM. How the script works, who it targets, and what to do, from FBI and CFTC alerts.
+
+Key takeaways:
+
+- No government agency, legitimate financial institution, or reputable company will tell you to move money through a crypto ATM, according to the CFTC.
+- The script follows a pattern: an alarming call or pop-up, cash from your bank, a kiosk they point you to, and a QR code that holds the scammer's wallet address.
+- The FBI logged 13,460 complaints and about $389 million in losses involving crypto kiosks in 2025. People 60 and older reported about $257.5 million of it.
+- Kiosk transfers are often immediate and usually cannot be reversed. Report fast, keep the receipt, and expect that recovery is rare.
+- Anyone who charges a fee to get the money back is a second warning sign.
+
+Sources:
+
+- 2025 IC3 Annual Report (FBI Internet Crime Complaint Center): https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf
+- IC3 Cryptocurrency Kiosk Complaint Data By State (I-051526-PSA) (FBI Internet Crime Complaint Center): https://www.ic3.gov/PSA/2026/PSA260515-2
+- The FBI Warns of Fraudulent Schemes Leveraging Cryptocurrency ATMs and QR Codes to Facilitate Payment (FBI Internet Crime Complaint Center): https://www.ic3.gov/PSA/2021/PSA211104
+- Pause Before You Pay: Unusual Money Transfer Instructions May Signal Fraud (U.S. Commodity Futures Trading Commission): https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/ATM.html
+- FinCEN Issues Notice on the Use of Convertible Virtual Currency Kiosks for Scam Payments and Other Illicit Activity (Financial Crimes Enforcement Network, U.S. Department of the Treasury): https://www.fincen.gov/news/news-releases/fincen-issues-notice-use-convertible-virtual-currency-kiosks-scam-payments-and
+- AG Wilson Calls on General Assembly to Ban Crypto Kiosks (Ohio Attorney General): https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/AG-Wilson-Calls-on-General-Assembly-to-Ban-Crypto
+- Ohio BCI Returns More Than $15,000 to Victim of Crypto ATM Scam (Ohio Attorney General): https://www.ohioattorneygeneral.gov/Media/News-Releases/October-2026/Ohio-BCI-Returns-More-Than-$15-000-to-Victim-of-Cr
+- California Recovers Over $4.8 Million for Scam Victims of Major Crypto ATM Company CoinFlip (California Department of Financial Protection and Innovation): https://dfpi.ca.gov/press_release/california-recovers-over-4-8-million-for-scam-victims-of-major-crypto-atm-company-coinflip/
+- ReportFraud.ftc.gov (Federal Trade Commission): https://reportfraud.ftc.gov/
+
 ## Crypto scams to avoid (and how to spot them)
 
 https://satsplain.com/articles/crypto-scams-to-avoid/
