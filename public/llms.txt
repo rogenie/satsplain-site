@@ -6,16 +6,16 @@ Satsplain is an independent research desk. Articles are researched and drafted w
 
 ## Guides
 
-- [Cold wallet vs hot wallet: is crypto safer offline?](https://satsplain.com/articles/cold-wallet-vs-hot-wallet/): A hot wallet is online and convenient. A cold wallet is offline and harder to hack, but it can be lost. What each protects you from, in plain English.
 - [Is Bitcoin quantum safe? This week's encryption warning, explained](https://satsplain.com/articles/is-bitcoin-quantum-safe/): US agencies and big tech urged a faster move to post-quantum encryption. What they said, what it means for Bitcoin keys, and what a beginner can check.
 - [What is a seed phrase? The words that control your crypto](https://satsplain.com/articles/what-is-a-seed-phrase/): A seed phrase is the list of words that can rebuild a crypto wallet. What it does, why losing it is permanent, and why nobody legitimate will ask for it.
 - [Bitcoin ETF vs buying Bitcoin: who holds the keys?](https://satsplain.com/articles/bitcoin-etf-vs-buying-bitcoin/): A Bitcoin ETF gives you shares, not coins. Who holds the keys, what the SEC says these funds actually are, and what you give up for the convenience.
 - [Form 1099-DA explained: the IRS crypto form, in plain English](https://satsplain.com/articles/form-1099-da-explained/): Form 1099-DA is the form a crypto broker sends you and the IRS after a sale. What the boxes mean, and why a blank cost basis box is not zero.
 - [How to back up a seed phrase (and why paper still works)](https://satsplain.com/articles/how-to-back-up-a-seed-phrase/): Write the words down offline, check the copy, and store it privately. Why a photo or a cloud note is a risk, and why paper is still a complete option.
-- [Crypto ATM scams: the phone script, and the one rule that stops it](https://satsplain.com/articles/crypto-atm-scams/): Someone says your money is in danger and sends you to a Bitcoin ATM. How the script works, who it targets, and what to do, from FBI and CFTC alerts.
+- [Cold wallet vs hot wallet: is crypto safer offline?](https://satsplain.com/articles/cold-wallet-vs-hot-wallet/): A hot wallet is online and convenient. A cold wallet is offline and harder to hack, but it can be lost. What each protects you from, in plain English.
 - [Crypto scams to avoid (and how to spot them)](https://satsplain.com/articles/crypto-scams-to-avoid/): It starts as a friendly message. How crypto scams work, the flags in FBI and CFTC alerts, and where to report.
 - [How to buy crypto safely for the first time](https://satsplain.com/articles/how-to-buy-crypto-safely/): The buy button is not the decision. Check the company, the fee, and who holds the keys before you pay.
 - [What is Bitcoin? A plain‑English guide for beginners](https://satsplain.com/articles/what-is-bitcoin/): A friend says to just buy bitcoin. Here is what you hold, what a satoshi is, and the risks regulators name.
+- [Crypto ATM scams: the phone script, and the one rule that stops it](https://satsplain.com/articles/crypto-atm-scams/): Someone says your money is in danger and sends you to a Bitcoin ATM. How the script works, who it targets, and what to do, from FBI and CFTC alerts.
 
 ## Site
 

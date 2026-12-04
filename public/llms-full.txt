@@ -2,31 +2,6 @@
 
 > Use these summaries with the linked pages. The pages, not this file, are the source of truth. Updated dates are on each page. Articles are researched and drafted with automated tools, fact-checked in a second pass against primary sources, and must pass an automated quality gate before publishing. Corrections are welcome at https://satsplain.com/contact/.
 
-## Cold wallet vs hot wallet: is crypto safer offline?
-
-https://satsplain.com/articles/cold-wallet-vs-hot-wallet/
-
-A hot wallet is online and convenient. A cold wallet is offline and harder to hack, but it can be lost. What each protects you from, in plain English.
-
-Key takeaways:
-
-- A hot wallet is connected to the internet. A cold wallet is not. Both hold keys, not coins.
-- A cold wallet is generally safer from online attacks. It can still be lost, damaged, or stolen.
-- A cold wallet does not protect the seed phrase. Anyone who gets the words may move the crypto without your device.
-- Crypto left with an exchange depends on that company. It is not FDIC insured.
-- You do not need a cold wallet to be careful. Weigh convenience, cost, and how much responsibility you want.
-
-Sources:
-
-- Crypto Asset Custody Basics for Retail Investors (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
-- Securing your wallet (bitcoin.org): https://bitcoin.org/en/secure-your-wallet
-- CAFC Bulletin: Cryptocurrency Wallet Fraud (Canadian Anti-Fraud Centre, posted by the New Brunswick Financial and Consumer Services Commission): https://fcnb.ca/en/news-alerts/cafc-bulletin-cryptocurrency-wallet-fraud
-- Fact Sheet: What the Public Needs to Know About FDIC Deposit Insurance and Crypto Companies (Federal Deposit Insurance Corporation): https://www.fdic.gov/news/fact-sheets/crypto-fact-sheet-7-28-22.html
-- Service Recovery Update: Withdrawals Recovery Work Complete (2026-11-26) (Binance): https://www.binance.com/en/support/announcement/detail/95c463396a034f1ab3994814225e6d69
-- Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack (CoinDesk): https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack
-- Is my device safe to use? (Trezor): https://trezor.io/support/troubleshooting/device-issues/is-my-device-safe-to-use
-- Choosing the right network when sending or receiving crypto (Trezor): https://trezor.io/guides/sending-receiving-staking-funds/moving-funds-from-exchanges/choosing-the-right-network-when-sending-or-receiving-crypto
-
 ## Is Bitcoin quantum safe? This week's encryption warning, explained
 
 https://satsplain.com/articles/is-bitcoin-quantum-safe/
@@ -148,31 +123,30 @@ Sources:
 - Bitcoin FAQ (bitcoin.org): https://bitcoin.org/en/faq
 - Some things you need to know (bitcoin.org): https://bitcoin.org/en/you-need-to-know
 
-## Crypto ATM scams: the phone script, and the one rule that stops it
+## Cold wallet vs hot wallet: is crypto safer offline?
 
-https://satsplain.com/articles/crypto-atm-scams/
+https://satsplain.com/articles/cold-wallet-vs-hot-wallet/
 
-Someone says your money is in danger and sends you to a Bitcoin ATM. How the script works, who it targets, and what to do, from FBI and CFTC alerts.
+A hot wallet is online and convenient. A cold wallet is offline and harder to hack, but it can be lost. What each protects you from, in plain English.
 
 Key takeaways:
 
-- No government agency, legitimate financial institution, or reputable company will tell you to move money through a crypto ATM, according to the CFTC.
-- The script follows a pattern: an alarming call or pop-up, cash from your bank, a kiosk they point you to, and a QR code that holds the scammer's wallet address.
-- The FBI logged 13,460 complaints and about $389 million in losses involving crypto kiosks in 2025. People 60 and older reported about $257.5 million of it.
-- Kiosk transfers are often immediate and usually cannot be reversed. Report fast, keep the receipt, and expect that recovery is rare.
-- Anyone who charges a fee to get the money back is a second warning sign.
+- A hot wallet is connected to the internet. A cold wallet is not. Both hold keys, not coins.
+- A cold wallet is generally safer from online attacks. It can still be lost, damaged, or stolen.
+- A cold wallet does not protect the seed phrase. Anyone who gets the words may move the crypto without your device.
+- Crypto left with an exchange depends on that company. It is not FDIC insured.
+- You do not need a cold wallet to be careful. Weigh convenience, cost, and how much responsibility you want.
 
 Sources:
 
-- 2025 IC3 Annual Report (FBI Internet Crime Complaint Center): https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf
-- IC3 Cryptocurrency Kiosk Complaint Data By State (I-051526-PSA) (FBI Internet Crime Complaint Center): https://www.ic3.gov/PSA/2026/PSA260515-2
-- The FBI Warns of Fraudulent Schemes Leveraging Cryptocurrency ATMs and QR Codes to Facilitate Payment (FBI Internet Crime Complaint Center): https://www.ic3.gov/PSA/2021/PSA211104
-- Pause Before You Pay: Unusual Money Transfer Instructions May Signal Fraud (U.S. Commodity Futures Trading Commission): https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/ATM.html
-- FinCEN Issues Notice on the Use of Convertible Virtual Currency Kiosks for Scam Payments and Other Illicit Activity (Financial Crimes Enforcement Network, U.S. Department of the Treasury): https://www.fincen.gov/news/news-releases/fincen-issues-notice-use-convertible-virtual-currency-kiosks-scam-payments-and
-- AG Wilson Calls on General Assembly to Ban Crypto Kiosks (Ohio Attorney General): https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/AG-Wilson-Calls-on-General-Assembly-to-Ban-Crypto
-- Ohio BCI Returns More Than $15,000 to Victim of Crypto ATM Scam (Ohio Attorney General): https://www.ohioattorneygeneral.gov/Media/News-Releases/October-2026/Ohio-BCI-Returns-More-Than-$15-000-to-Victim-of-Cr
-- California Recovers Over $4.8 Million for Scam Victims of Major Crypto ATM Company CoinFlip (California Department of Financial Protection and Innovation): https://dfpi.ca.gov/press_release/california-recovers-over-4-8-million-for-scam-victims-of-major-crypto-atm-company-coinflip/
-- ReportFraud.ftc.gov (Federal Trade Commission): https://reportfraud.ftc.gov/
+- Crypto Asset Custody Basics for Retail Investors (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
+- Securing your wallet (bitcoin.org): https://bitcoin.org/en/secure-your-wallet
+- CAFC Bulletin: Cryptocurrency Wallet Fraud (Canadian Anti-Fraud Centre, posted by the New Brunswick Financial and Consumer Services Commission): https://fcnb.ca/en/news-alerts/cafc-bulletin-cryptocurrency-wallet-fraud
+- Fact Sheet: What the Public Needs to Know About FDIC Deposit Insurance and Crypto Companies (Federal Deposit Insurance Corporation): https://www.fdic.gov/news/fact-sheets/crypto-fact-sheet-7-28-22.html
+- Service Recovery Update: Withdrawals Recovery Work Complete (2026-11-26) (Binance): https://www.binance.com/en/support/announcement/detail/95c463396a034f1ab3994814225e6d69
+- Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack (CoinDesk): https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack
+- Is my device safe to use? (Trezor): https://trezor.io/support/troubleshooting/device-issues/is-my-device-safe-to-use
+- Choosing the right network when sending or receiving crypto (Trezor): https://trezor.io/guides/sending-receiving-staking-funds/moving-funds-from-exchanges/choosing-the-right-network-when-sending-or-receiving-crypto
 
 ## Crypto scams to avoid (and how to spot them)
 
@@ -262,4 +236,30 @@ Sources:
 - Crypto Assets and the Federal Securities Laws (U.S. Securities and Exchange Commission): https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/crypto-assets-federal-securities-laws
 - Financial Products That Are Not Insured by the FDIC (Federal Deposit Insurance Corporation): https://www.fdic.gov/resources/deposit-insurance/financial-products-not-insured
 - Curious About Crypto? Watch Out for Red Flags (U.S. Commodity Futures Trading Commission): https://www.cftc.gov/sites/default/files/LearnandProtect/DigitalAssetRedFlags.pdf
+
+## Crypto ATM scams: the phone script, and the one rule that stops it
+
+https://satsplain.com/articles/crypto-atm-scams/
+
+Someone says your money is in danger and sends you to a Bitcoin ATM. How the script works, who it targets, and what to do, from FBI and CFTC alerts.
+
+Key takeaways:
+
+- No government agency, legitimate financial institution, or reputable company will tell you to move money through a crypto ATM, according to the CFTC.
+- The script follows a pattern: an alarming call or pop-up, cash from your bank, a kiosk they point you to, and a QR code that holds the scammer's wallet address.
+- The FBI logged 13,460 complaints and about $389 million in losses involving crypto kiosks in 2025. People 60 and older reported about $257.5 million of it.
+- Kiosk transfers are often immediate and usually cannot be reversed. Report fast, keep the receipt, and expect that recovery is rare.
+- Anyone who charges a fee to get the money back is a second warning sign.
+
+Sources:
+
+- 2025 IC3 Annual Report (FBI Internet Crime Complaint Center): https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf
+- IC3 Cryptocurrency Kiosk Complaint Data By State (I-051526-PSA) (FBI Internet Crime Complaint Center): https://www.ic3.gov/PSA/2026/PSA260515-2
+- The FBI Warns of Fraudulent Schemes Leveraging Cryptocurrency ATMs and QR Codes to Facilitate Payment (FBI Internet Crime Complaint Center): https://www.ic3.gov/PSA/2021/PSA211104
+- Pause Before You Pay: Unusual Money Transfer Instructions May Signal Fraud (U.S. Commodity Futures Trading Commission): https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/ATM.html
+- FinCEN Issues Notice on the Use of Convertible Virtual Currency Kiosks for Scam Payments and Other Illicit Activity (Financial Crimes Enforcement Network, U.S. Department of the Treasury): https://www.fincen.gov/news/news-releases/fincen-issues-notice-use-convertible-virtual-currency-kiosks-scam-payments-and
+- AG Wilson Calls on General Assembly to Ban Crypto Kiosks (Ohio Attorney General): https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/AG-Wilson-Calls-on-General-Assembly-to-Ban-Crypto
+- Ohio BCI Returns More Than $15,000 to Victim of Crypto ATM Scam (Ohio Attorney General): https://www.ohioattorneygeneral.gov/Media/News-Releases/October-2026/Ohio-BCI-Returns-More-Than-$15-000-to-Victim-of-Cr
+- California Recovers Over $4.8 Million for Scam Victims of Major Crypto ATM Company CoinFlip (California Department of Financial Protection and Innovation): https://dfpi.ca.gov/press_release/california-recovers-over-4-8-million-for-scam-victims-of-major-crypto-atm-company-coinflip/
+- ReportFraud.ftc.gov (Federal Trade Commission): https://reportfraud.ftc.gov/
 

@@ -1,0 +1,20 @@
+---
+import { newsletter } from '../data/site';
+interface Props {
+  headingLevel?: 'h2' | 'h3';
+}
+const { headingLevel = 'h2' } = Astro.props;
+const Heading = headingLevel;
+---
+<aside class="newsletter" aria-label="Guide email sign-up">
+  <p class="kicker">Guide email</p>
+  <Heading>One calm explainer in your inbox each week</Heading>
+  <p>
+    New guides, no hype, and nothing to buy. Unsubscribe any time.
+    Sign-up is handled by beehiiv. The <a href="/privacy/#guide-email">privacy policy</a> says what we keep.
+  </p>
+  <div class="newsletter-form">
+    <script is:inline async src={newsletter.loaderUrl} data-beehiiv-form={newsletter.formId}></script>
+    <noscript><p>The sign-up form needs JavaScript. You can also follow new guides by <a href="/rss.xml">RSS</a>.</p></noscript>
+  </div>
+</aside>

@@ -2,7 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import Base from './Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import NewsletterPlaceholder from '../components/NewsletterPlaceholder.astro';
+import NewsletterSignup from '../components/NewsletterSignup.astro';
 import ShareBar from '../components/ShareBar.astro';
 import { pillarById } from '../data/pillars';
 import { formatDate, readingMinutes } from '../lib/format';
@@ -162,7 +162,7 @@ const graph = buildGraph({
             </>
           )}
         </section>
-        <NewsletterPlaceholder />
+        <NewsletterSignup />
       </div>
       <nav class="toc toc-desktop" aria-label="On this page">
         <p class="kicker">On this page</p>
