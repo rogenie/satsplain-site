@@ -5,7 +5,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import PillarArt from '../components/illustrations/PillarArt.astro';
 import { pillarById } from '../data/pillars';
 import { buildGraph } from '../lib/schema';
-import { formatDate } from '../lib/format';
+import { absoluteUrl, formatDate } from '../lib/format';
 
 interface Props {
   pillarId: string;
@@ -19,11 +19,29 @@ const crumbs = [
   { label: 'Home', href: '/' },
   { label: pillar.title, href: `/pillars/${pillar.id}/` },
 ];
+const graph = buildGraph({ crumbs });
+graph.push({
+  '@type': 'CollectionPage',
+  '@id': `${absoluteUrl(`/pillars/${pillar.id}/`)}#collection`,
+  url: absoluteUrl(`/pillars/${pillar.id}/`),
+  name: pillar.title,
+  description: pillar.description,
+  isPartOf: { '@id': 'https://satsplain.com/#website' },
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: articles.map((article, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      url: absoluteUrl(`/articles/${article.data.slug}/`),
+      name: article.data.title,
+    })),
+  },
+});
 ---
 <Base
   title={`${pillar.title} · Satsplain`}
   description={pillar.description}
-  graph={buildGraph({ crumbs })}
+  graph={graph}
 >
   <Breadcrumbs items={crumbs} />
   <div class="hub-hero">

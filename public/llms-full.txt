@@ -16,6 +16,23 @@ Key takeaways:
 - Coins whose public key is already on the blockchain are the ones a future attacker would look at first. A Bitcoin fix exists only as a draft proposal.
 - No real upgrade needs your seed phrase. Anyone who asks for it is not helping you.
 
+Common questions:
+
+Q: Is Bitcoin quantum safe?
+A: Not against a large future quantum computer, and no one has shown it broken today. Bitcoin's signatures use elliptic-curve cryptography, and the BIP 360 draft explains that a large enough quantum computer running Shor's algorithm could derive private keys from public keys. Its authors also write that it is unclear when or if such computers will become viable.
+
+Q: Did the NSA say Bitcoin was broken?
+A: No. The Dec. 2, 2026 joint statement from the Office of the National Cyber Director, the NSA, and CISA did not name Bitcoin or any algorithm. It said recent advances do not present an immediate and widespread threat to the affected cryptography.
+
+Q: What is post-quantum cryptography?
+A: Encryption and signature methods built on math problems meant to resist both ordinary and quantum computers. NIST finalized its first three post-quantum standards, FIPS 203, 204, and 205, on Aug. 13, 2024.
+
+Q: Which Bitcoin addresses have an exposed public key?
+A: The BIP 360 draft lists early pay-to-public-key coins, Taproot addresses starting with bc1p, and reused addresses. Addresses starting with 1, 3, or bc1q keep the key hidden until coins are spent from them.
+
+Q: Does someone need my seed phrase to upgrade my wallet for quantum security?
+A: No. The Canadian Anti-Fraud Centre says a government agency, financial institution, wallet provider, or legitimate support service will not ask you to send your recovery phrase.
+
 Sources:
 
 - Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (Office of the National Cyber Director, NSA, and CISA): https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
@@ -44,6 +61,23 @@ Key takeaways:
 - No real support desk, bank, police service, or regulator will ask for the words.
 - Write the words on paper. Do not keep them in email, the cloud, or a photo.
 
+Common questions:
+
+Q: How many words is a seed phrase?
+A: Often 12 or 24. The BIP 39 standard allows 12, 15, 18, 21, or 24 words, each taken from a fixed list of 2,048 words.
+
+Q: Is a seed phrase the same as a private key?
+A: No, but it is just as sensitive. The SEC says a seed phrase lets you restore a wallet if you lose it or its private key. BIP 39 describes turning the words into the seed a wallet uses to make its keys.
+
+Q: What happens if I lose my seed phrase?
+A: The wallet may keep working on your device, but you have lost the backup. The SEC says a self-custody wallet that is lost, stolen, damaged, or hacked may mean permanent loss of access.
+
+Q: Does an exchange account have a seed phrase?
+A: Usually not one you hold. The SEC says third-party custodians, including crypto exchanges, manage and control access to the private keys.
+
+Q: Can support help me recover my seed phrase?
+A: Treat any offer like that as a warning sign. The Canadian Anti-Fraud Centre says a legitimate wallet provider or support service will not ask you to send the words, and the FBI warns about fake crypto recovery services.
+
 Sources:
 
 - Crypto Asset Custody Basics for Retail Investors (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
@@ -68,6 +102,23 @@ Key takeaways:
 - A sponsor fee reduces, over time, the amount of bitcoin each share represents. Coin holders do not pay that fee.
 - The SEC calls bitcoin highly speculative, including when you get exposure through one of these funds. This page does not pick a side.
 
+Common questions:
+
+Q: Is a Bitcoin ETF the same as owning Bitcoin?
+A: No. The SEC says that when you buy shares of a fund or ETP with exposure to crypto assets, you are indirectly exposed to the price of the underlying investments. You do not directly own those investments.
+
+Q: Who holds the keys in a Bitcoin ETF?
+A: A third-party custodian does. The SEC says spot bitcoin ETPs are meant to give you price exposure without your having to handle the cryptographic keys yourself. In that model, the custodian manages and controls access to the keys.
+
+Q: Can I send bitcoin from an ETF to a wallet?
+A: No. You hold shares, not the coins. The SEC says you do not directly own the underlying investments in the fund, so you cannot send or spend the bitcoin the way you would from a wallet you control.
+
+Q: Are Bitcoin ETFs actually ETFs?
+A: Often not in the legal sense people mean. The SEC says spot bitcoin exchange-traded products are commodity trusts, not ETFs registered under the Investment Company Act of 1940, even when the name or a headline uses the word ETF.
+
+Q: Is a Bitcoin ETF safer than holding bitcoin yourself?
+A: Each side fails differently. The SEC says self-custody can mean permanent loss if you lose the keys, and that a third-party custodian can also cost you access if it is hacked, shuts down, or goes bankrupt. This page does not pick one.
+
 Sources:
 
 - Exchange-Traded Products (ETPs) Providing Exposure to Bitcoin and Ether (SEC Office of Investor Education and Advocacy): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/ETPBulletinSeptember2024
@@ -87,6 +138,29 @@ Key takeaways:
 - Basis is only required for covered assets: bought after 2025 in that broker's custodial account and held there until the sale.
 - If the cost basis box is blank, the IRS says to work out your basis from your own records. Blank does not mean zero.
 - The IRS does not run a Digital Asset Compliance Portal. A letter telling you to register your crypto there is a scam.
+
+Common questions:
+
+Q: What is Form 1099-DA?
+A: It is the IRS form titled Digital Asset Proceeds From Broker Transactions. Brokers use it to report proceeds from, and in some cases basis for, your digital asset sales to you and the IRS.
+
+Q: When will I get a Form 1099-DA?
+A: The IRS's 2026 Publication 1099 lists February 15 as the due date for furnishing Form 1099-DA to recipients, covering sales from the year before. A broker may send it earlier.
+
+Q: Why is the cost basis box blank on my 1099-DA?
+A: Brokers do not have to report basis for noncovered assets, such as crypto bought before 2026 or transferred in from somewhere else. The IRS form says that if box 1g is blank, you need to work out your basis from your own books and records.
+
+Q: Is there a minimum amount before a broker sends a 1099-DA?
+A: Not for ordinary crypto sales. The IRS instructions say brokers generally report all amounts, with small-amount exceptions for certain stablecoin sales up to $10,000 a year, certain NFT sales up to $600, and certain payment processor sales up to $600.
+
+Q: Do I have to report crypto sales if I did not get a 1099-DA?
+A: Yes, if you had digital asset transactions. The IRS says you must report them whether or not they result in a taxable gain or loss.
+
+Q: Is trading one crypto for another reported?
+A: It can be taxable. The IRS FAQ says exchanging virtual currency held as a capital asset for another virtual currency means you recognize a capital gain or loss.
+
+Q: Is moving crypto between my own wallets taxable?
+A: The IRS FAQ says a transfer between wallets or accounts that both belong to you is not a taxable event, even if an exchange sends you an information return about it.
 
 Sources:
 
@@ -113,6 +187,26 @@ Key takeaways:
 - Do not keep the words in a photo, an email, a cloud account, or an online document.
 - Anyone who gets the words may be able to move the crypto. No legitimate support desk will ask for them.
 
+Common questions:
+
+Q: Can I take a photo of my seed phrase?
+A: No. bitcoin.org says never to store a recovery phrase as a photo or in a cloud service. The Canadian Anti-Fraud Centre says not to store it in an email, cloud account, online document, or photograph.
+
+Q: Is a paper backup enough?
+A: Yes. bitcoin.org says writing the recovery phrase down and storing it securely offline lets you restore the wallet if the device is lost, stolen, or broken. Paper is a complete option. The same site also suggests considering more than one physical place and durable storage media.
+
+Q: What happens if I lose my seed phrase backup?
+A: The wallet may keep working on your device, but you have lost the backup. bitcoin.org says that if you permanently lose access to a self-custodied wallet, for example by losing your recovery phrase, the funds are gone permanently. No wallet provider can restore them for you.
+
+Q: How many copies should I make?
+A: bitcoin.org says a backup that does not depend on a single location is less likely to be lost in one event, and to consider keeping copies in more than one physical place.
+
+Q: Do I need a metal plate to back up a seed phrase?
+A: No. Writing the words on paper and storing them securely offline is the backup official guides describe. bitcoin.org also says to consider durable storage media. A sturdier copy is optional, not required.
+
+Q: What if I set an extra passphrase?
+A: BIP 39 uses that passphrase, together with the words, to make the seed. A different passphrase produces a different wallet. If you set one, you have to store it too, or the words alone will not open the wallet you intended.
+
 Sources:
 
 - Crypto Asset Custody Basics for Retail Investors (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
@@ -137,6 +231,26 @@ Key takeaways:
 - Crypto left with an exchange depends on that company. It is not FDIC insured.
 - You do not need a cold wallet to be careful. Weigh convenience, cost, and how much responsibility you want.
 
+Common questions:
+
+Q: Is crypto safe in a cold wallet?
+A: Safer from online attacks, not safe from everything. The SEC says cold wallets are generally more secure from cyberthreats than hot wallets, but the devices can be lost, damaged, or stolen, which may result in a permanent loss.
+
+Q: What is the difference between a hot wallet and a cold wallet?
+A: The SEC defines a hot wallet as a crypto wallet connected to the internet, such as a desktop, mobile, or web app. A cold wallet is typically a physical device that is not connected to the internet, such as a USB drive, an external hard drive, or even a piece of paper.
+
+Q: Can a cold wallet be hacked?
+A: Being offline protects against many online attacks, but the seed phrase is still a weak point. The Canadian Anti-Fraud Centre says anyone who gets the recovery phrase may be able to move the crypto without the victim's phone, computer, or physical wallet device.
+
+Q: What happens if I lose my cold wallet device?
+A: If you kept the seed phrase, you can usually restore the wallet. The SEC says a seed phrase lets you restore a wallet if you lose it or its hardware is damaged. Without the words, a lost private key cannot be replaced.
+
+Q: Is a paper wallet a cold wallet?
+A: Yes. The SEC lists even a piece of paper as an example of a cold wallet, because it is not connected to the internet.
+
+Q: Is crypto on an exchange FDIC insured?
+A: No. The FDIC says deposit insurance does not apply to crypto assets and does not protect against the failure or bankruptcy of crypto exchanges, custodians, or wallet providers.
+
 Sources:
 
 - Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
@@ -153,7 +267,7 @@ Sources:
 
 https://satsplain.com/articles/crypto-scams-to-avoid/
 
-It starts as a friendly message. How crypto scams work, the flags in FBI and CFTC alerts, and where to report.
+Crypto scams often start as a friendly message. The red flags the FBI, SEC and CFTC warn about, how each scam works, and where to report it.
 
 Key takeaways:
 
@@ -162,6 +276,23 @@ Key takeaways:
 - A second stranger who offers to recover the money for a fee is another scam.
 - Crypto transfers are hard to reverse. Links, QR codes, and crypto ATMs are common tools.
 - Report what happened to the FBI IC3 and the FTC, and stop sending more money.
+
+Common questions:
+
+Q: Is every message about crypto a scam?
+A: No. The pattern regulators describe is specific: an unsolicited contact, a push to act quickly, a profit you cannot withdraw, or a request to pay in crypto to a stranger. Those are the flags.
+
+Q: Can the police get the crypto back?
+A: Sometimes a fast report helps a bank or a payment reverse a related transfer. A bitcoin transfer itself usually cannot be reversed. The CFTC says there is no chargeback. Report it anyway. Do not pay a recovery service.
+
+Q: Where do I report it?
+A: Start with the FBI's IC3 complaint site and the FTC at ReportFraud.ftc.gov. Commodity fraud can also go to the CFTC. Investment pitches can go through Investor.gov.
+
+Q: What is a crypto recovery scam?
+A: A second scam aimed at people who already lost money. The FBI's report says victims are then targeted by recovery scams, and the CFTC says not to pay a service that claims it can recover lost funds.
+
+Q: Why would a scammer tell me to use a crypto ATM?
+A: Unusual payment routes are a warning sign. The CFTC's Pause Before You Pay advisory names crypto ATMs, gift cards, unfamiliar apps, QR codes, wires, and couriers as ways of sending money that should make you stop.
 
 Sources:
 
@@ -184,7 +315,7 @@ Sources:
 
 https://satsplain.com/articles/how-to-buy-crypto-safely/
 
-The buy button is not the decision. Check the company, the fee, and who holds the keys before you pay.
+How to buy crypto safely for the first time: check that the company is registered, read the real fee, and decide who holds the keys before you pay.
 
 Key takeaways:
 
@@ -193,6 +324,23 @@ Key takeaways:
 - Type the web address yourself. Do not use a link or QR code from a message.
 - Turn on multi-factor sign-in, and never share a seed phrase with support.
 - Crypto is not FDIC-insured. Save the date, amount, dollar value, and fees for your records.
+
+Common questions:
+
+Q: Does this page tell me which app to use?
+A: No. Apps change, and a recommendation would go stale. The page shows the registers regulators point to, so you can check whoever you are considering.
+
+Q: Should beginners move coins off the app on day one?
+A: The SEC describes both company custody and self-custody, and the way each fails. This page does not pick for you. Losing a private key is permanent. A custodian can also fail.
+
+Q: Will I get a tax form?
+A: The IRS says brokers report certain digital-asset sales on Form 1099-DA for transactions on or after January 1, 2025. You may still need your own records. This is not tax advice.
+
+Q: How do I check if a crypto app is legit?
+A: Look the company up on a public register before you sign up. The CFTC says trading platforms must register with FinCEN as money services businesses, and often with states. It also says registration alone will not protect you, and most scams involve unregistered people.
+
+Q: What fees should I check before buying crypto?
+A: The CFTC says to understand the risk of loss, the costs, and the fees before you buy. Read the platform's own fee schedule, then check the total on the confirm screen before you accept it.
 
 Sources:
 
@@ -216,7 +364,7 @@ Sources:
 
 https://satsplain.com/articles/what-is-bitcoin/
 
-A friend says to just buy bitcoin. Here is what you hold, what a satoshi is, and the risks regulators name.
+What is Bitcoin? A plain-English guide for beginners: what you actually hold, what a satoshi is, how a transfer works, and the risks regulators name.
 
 Key takeaways:
 
@@ -225,6 +373,26 @@ Key takeaways:
 - New bitcoin is issued on a schedule that stops at 21 million. That cap does not keep the price still.
 - The CFTC calls bitcoin a commodity. The IRS treats digital assets as property. The FDIC does not insure crypto.
 - A bitcoin payment is generally final, and the value can fall far below what you paid.
+
+Common questions:
+
+Q: Is bitcoin the same thing as crypto?
+A: No. Crypto is the broad word. Investor.gov describes a crypto asset as something issued or transferred on a blockchain or similar network, including coins and tokens. Bitcoin is one crypto asset. Others can work differently.
+
+Q: Do I have to buy a whole bitcoin?
+A: No. Bitcoin.org says one bitcoin divides into 100,000,000 satoshis, so people can transfer a fraction.
+
+Q: Is bitcoin protected like money in a bank?
+A: No. The FDIC lists crypto assets among products that are not FDIC-insured, even when a bank sells them.
+
+Q: Can I cancel a bitcoin payment?
+A: Treat it as final. A CFTC guide says a bitcoin transfer cannot be changed or stopped, cannot be disputed like a card charge, and typically cannot be recovered.
+
+Q: Who controls bitcoin?
+A: No central office. Bitcoin.org says bitcoin uses cryptography, not a central office, to control how new units are created and how they move. The code is open, and its creator, Satoshi Nakamoto, left the project in late 2010.
+
+Q: Is bitcoin taxed in the US?
+A: It can be. The IRS says digital assets are property, not currency. Income is taxable, and selling or exchanging them can create a gain or a loss you have to report. This is not tax advice.
 
 Sources:
 
@@ -252,6 +420,23 @@ Key takeaways:
 - The FBI logged 13,460 complaints and about $389 million in losses involving crypto kiosks in 2025. People 60 and older reported about $257.5 million of it.
 - Kiosk transfers are often immediate and usually cannot be reversed. Report fast, keep the receipt, and expect that recovery is rare.
 - Anyone who charges a fee to get the money back is a second warning sign.
+
+Common questions:
+
+Q: Is a Bitcoin ATM the same as a regular ATM?
+A: No. The CFTC explains that a regular ATM moves cash into or out of your own account, while cash put into a crypto ATM is converted into cryptocurrency and sent to a specified crypto address. If someone else supplied that address or QR code, the money goes to them.
+
+Q: Will the government or my bank ever ask me to pay at a Bitcoin ATM?
+A: No. The FBI says no legitimate law enforcement or government official will call to demand payment through a cryptocurrency kiosk, and the CFTC says no government agency, legitimate financial institution, or reputable company will tell you to move money that way.
+
+Q: Can you get money back from a Bitcoin ATM?
+A: Usually not, though it sometimes happens. Kiosk transfers are often immediate and hard to reverse. The FBI asks victims to report to IC3 and local police with the transaction ID, wallet address, and kiosk location. In one Ohio case, investigators traced and froze the funds after an FBI report and returned the full amount.
+
+Q: Why do scammers use Bitcoin ATMs?
+A: Because the transfer is fast and hard to undo. The FBI says the recipient owns the cryptocurrency as soon as the payment is made, unlike a bank wire that can stay pending for a day or two, and the CFTC says the wallet owner's true identity can be difficult or impossible to find.
+
+Q: What should I do if I already sent money through a crypto ATM?
+A: Stop sending money, keep your receipts, and report it to local police and the FBI at IC3.gov with the transaction ID, wallet address, and kiosk location, as the FBI asks. You can also report to the FTC at ReportFraud.ftc.gov. Be wary of anyone who offers to recover the money for a fee.
 
 Sources:
 
