@@ -1,0 +1,64 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { buildGraph, researchDesk } from '../lib/schema';
+import { site } from '../data/site';
+import { absoluteUrl, formatDate } from '../lib/format';
+
+const crumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Research desk', href: '/research-desk/' },
+];
+const updated = new Date(`${site.policiesUpdated}T00:00:00.000Z`);
+const description =
+  'Who writes Satsplain guides, how each one is fact-checked against primary sources, and every guide the research desk has published.';
+const guides = (await getCollection('articles', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf(),
+);
+const graph = buildGraph({
+  crumbs,
+  page: { name: 'Satsplain Research Desk', description, path: '/research-desk/' },
+});
+graph.push(researchDesk());
+graph.push({
+  '@type': 'ProfilePage',
+  '@id': `${absoluteUrl('/research-desk/')}#profile`,
+  url: absoluteUrl('/research-desk/'),
+  name: 'Satsplain Research Desk',
+  mainEntity: { '@id': researchDesk()['@id'] },
+  dateModified: site.policiesUpdated,
+});
+---
+<Base title="Satsplain Research Desk · Satsplain" description={description} graph={graph}>
+  <Breadcrumbs items={crumbs} />
+  <header class="page-header">
+    <p class="kicker">The desk</p>
+    <h1>Satsplain Research Desk</h1>
+    <p class="lede">Every guide on this site is written and checked by the research desk. This page says who that is, how the work is done, and where to send a correction.</p>
+    <p class="meta">Updated <time datetime={site.policiesUpdated}>{formatDate(updated)}</time></p>
+  </header>
+  <div class="prose">
+    <h2 id="who">Who is the research desk?</h2>
+    <p>
+      The research desk is the editorial team of Satsplain, a {site.company} company. It writes for complete beginners and does not claim personal investing expertise. It is not a registered investment adviser, broker-dealer, law firm, or tax practice. The <a href="/about/">about page</a> explains how Satsplain is funded.
+    </p>
+    <h2 id="how">How is each guide made?</h2>
+    <p>
+      Guides are researched and drafted with automated tools, then fact-checked in a second pass against the primary sources they cite. Each file must pass an automated quality gate before it is published. The gate requires at least three linked sources, a source in every section, an answer in the first sentence under every question heading, original diagrams, and the words “not financial advice.” It rejects hype and fake urgency. The <a href="/editorial-policy/">editorial policy</a> and the <a href="/sourcing/">sourcing page</a> give the full rules.
+    </p>
+    <h2 id="corrections">How do I report a mistake?</h2>
+    <p>
+      Write to us from the <a href="/contact/">contact page</a>. Fixed errors are listed in the public <a href="/corrections/">corrections log</a>, and the guide's updated date changes.
+    </p>
+    <h2 id="guides">What has the desk published?</h2>
+    <ul>
+      {guides.map((guide) => (
+        <li>
+          <a href={`/articles/${guide.data.slug}/`}>{guide.data.title}</a>
+          {' '}<span class="meta">Updated <time datetime={guide.data.updatedDate.toISOString().slice(0, 10)}>{formatDate(guide.data.updatedDate)}</time></span>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Base>

@@ -1,0 +1,30 @@
+---
+/**
+ * An Amazon affiliate link. Use only through this component, never a raw amazon.com URL.
+ * Rules (enforced by scripts/check-articles.mjs and explained in docs/copy-style.md):
+ * - kind "book": any pillar except Trending Explained.
+ * - kind "hardware-wallet": only ASINs in amazon.approvedProducts, only in the
+ *   wallets-and-security and buying-and-apps pillars. The disclosure needs the `wallets` prop.
+ * - Never a seed-phrase plate, steel backup, or any product that competes with the Safety Kit.
+ * - Place <AffiliateDisclosure subject="Amazon" /> before the first AmazonLink.
+ */
+import { amazon } from '../data/site';
+
+interface Props {
+  asin: string;
+  title: string;
+  kind: 'book' | 'hardware-wallet';
+}
+
+const { asin, title } = Astro.props;
+const href = `https://www.amazon.com/dp/${asin}/?tag=${encodeURIComponent(amazon.tag)}`;
+---
+{amazon.enabled ? (
+  <>
+    <a class="amazon-link" href={href} rel="sponsored nofollow noopener" target="_blank">
+      {title}<span class="paid-label"> (paid link)</span>
+    </a>
+  </>
+) : (
+  <cite>{title}</cite>
+)}

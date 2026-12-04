@@ -4,6 +4,8 @@
 
 Guides are written like a calm direct-response letter, not like a trading app and not like a legal memo. The shape is borrowed from plainspoken sales teaching (short lines, a hook, one next step). The pressure is not borrowed.
 
+Headlines, openings, and social descriptions follow the Eugene Schwartz method in [copy-style.md](copy-style.md): one desire, the reader's awareness level, a true mechanism, and specifics instead of adjectives. Search and AI-answer rules are in [search.md](search.md).
+
 Use this shape for every article:
 
 1. **Headline.** The title is a clear promise of understanding, specific enough to stand alone in a search result. It is not a price tease.
@@ -29,7 +31,8 @@ These rules outrank the style. If a punchy line needs a banned phrase to land, r
 - Every factual claim still has an inline link. Every `##` section needs one. The sources list repeats those links with the day we opened them.
 - The page includes the sentence "not financial advice."
 - Stories are patterns from a cited source, told in the second person. Do not invent a person, a city, or a loss amount.
-- The newsletter block is a placeholder. It is not a call to action, and it does not collect an address. A Safety Kit order is separate and lives on the Safety Kit page.
+- The guide email sign-up (beehiiv) sits at the end of every article, set by the layout. Do not add another sign-up inside the article body. A Safety Kit order is separate and lives on the Safety Kit page.
+- Amazon links follow the rules in [copy-style.md](copy-style.md#amazon-affiliate-links). They are further reading, never the next step.
 
 Home, hub, glossary, and policy pages stay a little quieter than the guides. They can still be warm and direct. They do not use a sales-letter arc.
 

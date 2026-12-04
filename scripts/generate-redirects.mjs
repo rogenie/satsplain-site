@@ -24,4 +24,15 @@ if (collisions.length) {
   process.exit(1);
 }
 
+// Many tools and people try /sitemap.xml first. Astro writes sitemap-index.xml,
+// so serve the same index at /sitemap.xml too (a sitemap index is valid there).
+const sitemapIndex = path.join(dist, 'sitemap-index.xml');
+if (fs.existsSync(sitemapIndex)) {
+  fs.copyFileSync(sitemapIndex, path.join(dist, 'sitemap.xml'));
+  console.log('Wrote sitemap.xml (copy of sitemap-index.xml).');
+} else {
+  console.error('sitemap-index.xml is missing from dist/.');
+  process.exit(1);
+}
+
 console.log(`Wrote ${ok.length} short URL redirect${ok.length === 1 ? '' : 's'}.`);

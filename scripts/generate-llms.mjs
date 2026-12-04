@@ -15,6 +15,7 @@ const articles = fs
 const pages = [
   ['Start here', '/start-here/', 'The beginner path, in order.'],
   ['Glossary', '/glossary/', 'Short definitions with the source for each word.'],
+  ['Research desk', '/research-desk/', 'Who writes and checks the guides, and how.'],
   ['Editorial policy', '/editorial-policy/', 'What a guide is allowed to say.'],
   ['Sourcing', '/sourcing/', 'Which documents we trust first.'],
   ['Corrections', '/corrections/', 'How to challenge a sentence, and the public log.'],
