@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="900" viewBox="0 0 440 900" role="img">
+  <title>The post-quantum timeline, from NIST's first call to the 2035 cutoff</title>
+  <desc>2015: NIST starts choosing quantum-resistant algorithms. August 2024: NIST finalizes its first three post-quantum standards. October 2026: NIST publishes its final transition plan. December 2, 2026: US agencies and nine tech companies urge faster migration. After 2030: NIST deprecates quantum-vulnerable signatures such as ECDSA. After 2035: NIST disallows them. Bitcoin's own fix is still a draft proposal with no date.</desc>
+  <rect width="440" height="900" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#2A9D8F"/>
+  <text x="28" y="50" fill="#14213D" font-family="Georgia, serif" font-size="24">A slow, public migration</text>
+  <text x="28" y="78" fill="#475569" font-family="Georgia, serif" font-size="15">The deadlines are years out. The work started</text>
+  <text x="28" y="98" fill="#475569" font-family="Georgia, serif" font-size="15">a decade ago.</text>
+  <path d="M60 130 V770" stroke="#14213D" stroke-width="3"/>
+  <g font-family="Georgia, serif">
+    <circle cx="60" cy="140" r="10" fill="#2A9D8F" stroke="#14213D" stroke-width="2"/>
+    <text x="86" y="138" fill="#14213D" font-size="18">2015</text>
+    <text x="86" y="162" fill="#0F172A" font-size="15">NIST starts choosing quantum-</text>
+    <text x="86" y="182" fill="#0F172A" font-size="15">resistant algorithms.</text>
+    <circle cx="60" cy="240" r="10" fill="#2A9D8F" stroke="#14213D" stroke-width="2"/>
+    <text x="86" y="238" fill="#14213D" font-size="18">Aug 2024</text>
+    <text x="86" y="262" fill="#0F172A" font-size="15">First three post-quantum</text>
+    <text x="86" y="282" fill="#0F172A" font-size="15">standards finalized (FIPS 203-205).</text>
+    <circle cx="60" cy="340" r="10" fill="#2A9D8F" stroke="#14213D" stroke-width="2"/>
+    <text x="86" y="338" fill="#14213D" font-size="18">Oct 2026</text>
+    <text x="86" y="362" fill="#0F172A" font-size="15">NIST's final transition plan</text>
+    <text x="86" y="382" fill="#0F172A" font-size="15">(NIST IR 8547).</text>
+    <circle cx="60" cy="440" r="12" fill="#F2A541" stroke="#14213D" stroke-width="2"/>
+    <text x="86" y="438" fill="#14213D" font-size="18">Dec 2, 2026</text>
+    <text x="86" y="462" fill="#0F172A" font-size="15">US agencies and nine tech</text>
+    <text x="86" y="482" fill="#0F172A" font-size="15">companies urge faster migration.</text>
+    <circle cx="60" cy="540" r="10" fill="#FAF8F3" stroke="#14213D" stroke-width="2"/>
+    <text x="86" y="538" fill="#14213D" font-size="18">After 2030</text>
+    <text x="86" y="562" fill="#0F172A" font-size="15">NIST deprecates ECDSA and</text>
+    <text x="86" y="582" fill="#0F172A" font-size="15">other quantum-vulnerable signatures.</text>
+    <circle cx="60" cy="640" r="10" fill="#FAF8F3" stroke="#14213D" stroke-width="2"/>
+    <text x="86" y="638" fill="#14213D" font-size="18">After 2035</text>
+    <text x="86" y="662" fill="#0F172A" font-size="15">NIST disallows them under its</text>
+    <text x="86" y="682" fill="#0F172A" font-size="15">standards and guidelines.</text>
+    <circle cx="60" cy="760" r="10" fill="#C2410C" stroke="#14213D" stroke-width="2"/>
+    <text x="86" y="758" fill="#14213D" font-size="18">Bitcoin</text>
+    <text x="86" y="782" fill="#0F172A" font-size="15">Its fix is still a draft proposal</text>
+    <text x="86" y="802" fill="#0F172A" font-size="15">(BIP 360). No activation date.</text>
+  </g>
+  <text x="28" y="870" fill="#475569" font-family="Georgia, serif" font-size="13">Sources: NIST (2024, IR 8547), CISA joint statement, BIP 360.</text>
+</svg>

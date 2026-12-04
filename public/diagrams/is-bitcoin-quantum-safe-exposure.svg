@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="860" viewBox="0 0 440 860" role="img">
+  <title>Which Bitcoin coins already show their public key</title>
+  <desc>Coins whose public key is already visible on the blockchain: early pay-to-public-key coins, Taproot addresses starting with bc1p, and any address that was spent from and then reused. Coins whose key stays hidden until they are spent: addresses starting with 1, 3, or bc1q that have never been spent from. Spending from any address reveals its key.</desc>
+  <rect width="440" height="860" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#2A9D8F"/>
+  <text x="28" y="50" fill="#14213D" font-family="Georgia, serif" font-size="24">Is the public key showing?</text>
+  <text x="28" y="78" fill="#475569" font-family="Georgia, serif" font-size="15">The future quantum worry starts with keys</text>
+  <text x="28" y="98" fill="#475569" font-family="Georgia, serif" font-size="15">already visible on the blockchain.</text>
+  <g>
+    <rect x="24" y="122" width="392" height="300" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+    <rect x="24" y="122" width="10" height="300" rx="4" fill="#C2410C"/>
+    <text x="52" y="160" fill="#C2410C" font-family="Georgia, serif" font-size="21">Key already visible</text>
+    <text x="52" y="198" fill="#0F172A" font-family="Georgia, serif" font-size="16">Early pay-to-public-key coins</text>
+    <text x="52" y="220" fill="#475569" font-family="Georgia, serif" font-size="14">(such as Satoshi's coins, early CPU miners)</text>
+    <text x="52" y="262" fill="#0F172A" font-family="Georgia, serif" font-size="16">Taproot addresses</text>
+    <text x="52" y="284" fill="#475569" font-family="Georgia, serif" font-size="14">(start with bc1p)</text>
+    <text x="52" y="326" fill="#0F172A" font-family="Georgia, serif" font-size="16">Reused addresses</text>
+    <text x="52" y="348" fill="#475569" font-family="Georgia, serif" font-size="14">(spent from once, still holding coins)</text>
+    <text x="52" y="390" fill="#0F172A" font-family="Georgia, serif" font-size="16">A shared xpub also reveals key data</text>
+  </g>
+  <g>
+    <rect x="24" y="446" width="392" height="230" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+    <rect x="24" y="446" width="10" height="230" rx="4" fill="#2A9D8F"/>
+    <text x="52" y="484" fill="#1F756A" font-family="Georgia, serif" font-size="21">Key hidden until you spend</text>
+    <text x="52" y="522" fill="#0F172A" font-family="Georgia, serif" font-size="16">Addresses starting with 1</text>
+    <text x="52" y="556" fill="#0F172A" font-family="Georgia, serif" font-size="16">Addresses starting with 3</text>
+    <text x="52" y="590" fill="#0F172A" font-family="Georgia, serif" font-size="16">Addresses starting with bc1q</text>
+    <text x="52" y="630" fill="#475569" font-family="Georgia, serif" font-size="14">Only while the address has never</text>
+    <text x="52" y="650" fill="#475569" font-family="Georgia, serif" font-size="14">been spent from.</text>
+  </g>
+  <g>
+    <rect x="24" y="700" width="392" height="110" rx="16" fill="#14213D"/>
+    <text x="48" y="740" fill="#FAF8F3" font-family="Georgia, serif" font-size="17">Hidden is not quantum-proof.</text>
+    <text x="48" y="768" fill="#FAF8F3" font-family="Georgia, serif" font-size="14">Most spends reveal the public key while the</text>
+    <text x="48" y="790" fill="#FAF8F3" font-family="Georgia, serif" font-size="14">payment waits to be confirmed.</text>
+  </g>
+  <text x="28" y="840" fill="#475569" font-family="Georgia, serif" font-size="13">Source: BIP 360 (draft), bitcoin/bips on GitHub.</text>
+</svg>
