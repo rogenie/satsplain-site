@@ -354,6 +354,20 @@ function validateArticle(fileName, raw, options = {}) {
 
   errors.push(...amazonProblems(data, body, options));
 
+  // Internal links and People Also Ask coverage help search engines and answer engines.
+  const selfPath = `/articles/${data.slug}/`;
+  const articleLinks = new Set(
+    [...body.matchAll(/\]\((\/articles\/[a-z0-9-]+\/)[^)]*\)|href=["'](\/articles\/[a-z0-9-]+\/)/g)]
+      .map((match) => match[1] ?? match[2])
+      .filter((href) => href !== selfPath),
+  );
+  if (articleLinks.size < 2) {
+    errors.push(`link at least 2 other Satsplain guides in the body (found ${articleLinks.size})`);
+  }
+  if (!Array.isArray(data.faq) || data.faq.length < 3) {
+    errors.push('add at least 3 FAQ entries that match real People Also Ask questions');
+  }
+
   if (!/not financial advice/i.test(body)) {
     errors.push('missing the disclaimer phrase "not financial advice"');
   }
@@ -455,6 +469,13 @@ featuredImageWidth: 800
 featuredImageHeight: 450
 keyTakeaways:
   - "One idea."
+faq:
+  - question: "One?"
+    answer: "Yes."
+  - question: "Two?"
+    answer: "Yes."
+  - question: "Three?"
+    answer: "Yes."
 sources:
   - title: "Bitcoin FAQ"
     url: "https://bitcoin.org/en/faq"
@@ -470,7 +491,7 @@ sources:
     accessed: "2026-11-19"
 ---
 
-See the [FAQ](https://bitcoin.org/en/faq).
+See the [FAQ](https://bitcoin.org/en/faq). Also read [What is Bitcoin?](/articles/what-is-bitcoin/) and [What is a seed phrase?](/articles/what-is-a-seed-phrase/).
 
 ## What does this section explain?
 

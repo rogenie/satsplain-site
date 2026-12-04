@@ -14,13 +14,16 @@ Google's guide to [generative AI features](https://developers.google.com/search/
 - `BlogPosting` schema with `citation`, `articleSection`, `wordCount`, `dateModified`, and an author that links to `/research-desk/`.
 - `FAQPage` schema when the article has an `faq` list. Answers only restate facts cited in the body.
 - `HowTo` schema when the article is a procedure and sets `howTo`.
-- `BreadcrumbList`, `Organization` (with `sameAs` social profiles), and `WebSite` on every page.
+- `BreadcrumbList`, `Organization` (with `sameAs` social profiles and `knowsAbout`), and `WebSite` on every page.
+- `about` on each article lists the glossary terms its title and tags name, as `DefinedTerm` links into `/glossary/`.
+- At least two links to other Satsplain guides in the body, and at least three FAQ entries that match real People Also Ask questions. The gate checks both.
 
 ## What the site does
 
 - `/sitemap.xml` and `/sitemap-index.xml` both serve the sitemap. `robots.txt` lists both.
-- `robots.txt` allows the search and answer-engine crawlers by name.
-- `llms.txt` and `llms-full.txt` are rebuilt from the articles on every build. Google ignores them; some other answer engines read them, and they cost nothing.
+- `robots.txt` allows the search and answer-engine crawlers by name. The robots meta tag allows large image previews and full snippets.
+- Topic hubs carry `CollectionPage` and `ItemList` schema listing their guides.
+- `llms.txt` and `llms-full.txt` (with each guide's FAQ) are rebuilt from the articles on every build. Google ignores them; some other answer engines read them, and they cost nothing.
 - `twitter:site` is `@satsplain`. Social profiles live in `social` in `src/data/site.ts`. Add one only after the account exists.
 - `/research-desk/` is the author page: who writes, how guides are checked, and every published guide.
 

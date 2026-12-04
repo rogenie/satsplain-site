@@ -57,7 +57,7 @@ const verification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow'} />
+    <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'} />
     {verification && <meta name="google-site-verification" content={verification} />}
     <meta property="og:site_name" content={site.name} />
     <meta property="og:locale" content="en_US" />

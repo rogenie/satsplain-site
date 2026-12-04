@@ -63,6 +63,9 @@ const full = [
     const sources = Array.isArray(article.sources)
       ? article.sources.map((source) => `- ${source.title} (${source.publisher}): ${source.url}`).join('\n')
       : '';
+    const faq = Array.isArray(article.faq)
+      ? article.faq.map((item) => `Q: ${item.question}\nA: ${item.answer}`).join('\n\n')
+      : '';
     return [
       `## ${article.title}`,
       '',
@@ -74,6 +77,7 @@ const full = [
       '',
       takeaways,
       '',
+      ...(faq ? ['Common questions:', '', faq, ''] : []),
       'Sources:',
       '',
       sources,

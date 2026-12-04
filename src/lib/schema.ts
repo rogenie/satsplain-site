@@ -1,5 +1,7 @@
 import { absoluteUrl, isoDate } from './format';
 import { safetyKit, site, social } from '../data/site';
+import { glossary } from '../data/glossary';
+import { pillars } from '../data/pillars';
 
 export type Crumb = { label: string; href: string };
 
@@ -20,6 +22,7 @@ export function organization() {
     email: site.email,
     description: site.description,
     sameAs: [...social.profiles],
+    knowsAbout: pillars.map((pillar) => pillar.title),
     parentOrganization: {
       '@type': 'Organization',
       name: site.company,
@@ -109,6 +112,23 @@ export function breadcrumbList(crumbs: Crumb[]) {
   };
 }
 
+/** Glossary terms whose name appears in the text, as DefinedTerm references for `about`. */
+export function glossaryEntities(text: string) {
+  const lower = text.toLowerCase();
+  return glossary
+    .filter((term) => {
+      const name = term.term.toLowerCase();
+      const plain = term.id.replace(/-/g, ' ');
+      return lower.includes(name) || lower.includes(plain);
+    })
+    .map((term) => ({
+      '@type': 'DefinedTerm',
+      name: term.term,
+      url: absoluteUrl(`/glossary/#${term.id}`),
+      inDefinedTermSet: absoluteUrl('/glossary/'),
+    }));
+}
+
 export function articleNode(article: {
   title: string;
   description: string;
@@ -146,6 +166,10 @@ export function articleNode(article: {
     },
     keywords: article.tags.join(', '),
     ...(article.section ? { articleSection: article.section } : {}),
+    ...(() => {
+      const about = glossaryEntities(`${article.title} ${article.tags.join(' ')}`);
+      return about.length ? { about } : {};
+    })(),
     ...(article.wordCount ? { wordCount: article.wordCount } : {}),
     isPartOf: { '@id': siteId },
     inLanguage: site.locale,
