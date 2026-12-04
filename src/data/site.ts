@@ -50,9 +50,24 @@ export const amazon = {
    * Books (kind="book") need no list entry.
    */
   approvedProducts: [
-    { asin: 'B0CL9V9RR4', name: 'Tangem Wallet (3-card pack)', kind: 'hardware-wallet' },
-    { asin: 'B07M6R4NK3', name: 'Ledger Nano', kind: 'hardware-wallet' },
-    { asin: 'B07P3XZKWV', name: "D'CENT Biometric Wallet", kind: 'hardware-wallet' },
+    {
+      asin: 'B07M6R4NK3',
+      name: 'Ledger Nano',
+      kind: 'hardware-wallet',
+      blurb: 'A small USB device that keeps your private keys off your phone and computer. You approve each transfer on the device itself.',
+    },
+    {
+      asin: 'B07P3XZKWV',
+      name: "D'CENT Biometric Wallet",
+      kind: 'hardware-wallet',
+      blurb: 'A hardware wallet with a fingerprint sensor and its own screen, so you check and approve each transfer on the device.',
+    },
+    {
+      asin: 'B0CL9V9RR4',
+      name: 'Tangem Wallet (3-card pack)',
+      kind: 'hardware-wallet',
+      blurb: 'Card-shaped wallets you tap against your phone. The pack has three cards, so you can keep the extras as backups.',
+    },
   ],
   /** Shown under every hardware-wallet link. Source: Ledger Academy, "Buying a Ledger from a third party". */
   walletBuyingNote:
