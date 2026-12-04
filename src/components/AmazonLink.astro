@@ -1,0 +1,28 @@
+---
+/**
+ * An Amazon affiliate link. Use only through this component, never a raw amazon.com URL.
+ * Rules (enforced by scripts/check-articles.mjs and explained in docs/copy-style.md):
+ * - kind is "book" for now. Other kinds need Goddess Rogenie's written yes and a gate change.
+ * - Never a seed-phrase plate, steel backup, or any product that competes with the Safety Kit.
+ * - Never a hardware wallet. Link those to the maker's official store as a cited source.
+ * - Not on Trending Explained or other news and fear articles.
+ * - Place <AffiliateDisclosure subject="Amazon" /> before the first AmazonLink.
+ */
+import { amazon } from '../data/site';
+
+interface Props {
+  asin: string;
+  title: string;
+  kind: 'book';
+}
+
+const { asin, title } = Astro.props;
+const href = `https://www.amazon.com/dp/${asin}/?tag=${encodeURIComponent(amazon.tag)}`;
+---
+{amazon.enabled ? (
+  <a class="amazon-link" href={href} rel="sponsored nofollow noopener" target="_blank">
+    {title}<span class="paid-label"> (paid link)</span>
+  </a>
+) : (
+  <cite>{title}</cite>
+)}

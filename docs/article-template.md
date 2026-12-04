@@ -80,7 +80,7 @@ Link the third source: [source](https://example.com/replace-me-3).
 
 ## What should you read next?
 
-One action, named in the first sentence. The next page on the start-here path. No email signup here. The layout already reserves a newsletter slot that is turned off. The optional Safety Kit aside, when `safetyKitCta` is true, goes after this step and before the advice note. It is not a second path button.
+One action, named in the first sentence. The next page on the start-here path. No email signup here. The layout already adds the guide email sign-up after the article. The optional Safety Kit aside, when `safetyKitCta` is true, goes after this step and before the advice note. It is not a second path button.
 
 <p class="next-step"><a href="/start-here/">Next: start here</a></p>
 
@@ -115,6 +115,8 @@ import SafetyKitCTA from '../../components/SafetyKitCTA.astro';
 
 The callout is one short paragraph, one link, and the product disclosure. It does not replace the path button. It links to `/safety-kit/`, not to Stripe. While pre-orders are open, the wording says so and still says a paper backup is fine. Set `safetyKit.amazonUrl` to the https Amazon product URL when that listing exists. `status` becomes `amazon` (Amazon wins over the pre-order link), and the page and the callout switch to “View on Amazon” with `rel="sponsored nofollow"`. The disclosure stays. Do not add a rating, a fire or flood claim, or a comparison in that swap.
 
-There are no affiliate links today. If a guide ever has one, place `<AffiliateDisclosure />` (optional `subject` for the company named in the link) beside that link. Our own Safety Kit uses `safetyKitDisclosure`, not the affiliate notice.
+Amazon links (books only, for now) go through `<AmazonLink asin="..." title="..." kind="book" />`, after `<AffiliateDisclosure subject="Amazon" />`. The rules and the example are in [copy-style.md](copy-style.md#amazon-affiliate-links). The gate fails an Amazon link until the tag is set in `src/data/site.ts`, and it never allows one on a Trending Explained guide or for a seed backup or wallet product. Our own Safety Kit uses `safetyKitDisclosure`, not the affiliate notice.
+
+Before drafting, write the desire sentence and the awareness level from [copy-style.md](copy-style.md). They go in the PR body.
 
 Do not put a banned hype phrase in the file, even to say you are avoiding it. The gate matches the word itself. The list is in [quality-gate.md](quality-gate.md).

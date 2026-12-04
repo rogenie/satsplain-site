@@ -1,10 +1,11 @@
 import { absoluteUrl, isoDate } from './format';
-import { safetyKit, site } from '../data/site';
+import { safetyKit, site, social } from '../data/site';
 
 export type Crumb = { label: string; href: string };
 
 const orgId = `${site.url}/#organization`;
 const siteId = `${site.url}/#website`;
+const deskId = `${site.url}/research-desk/#desk`;
 
 export function organization() {
   return {
@@ -18,6 +19,7 @@ export function organization() {
     },
     email: site.email,
     description: site.description,
+    sameAs: [...social.profiles],
     parentOrganization: {
       '@type': 'Organization',
       name: site.company,
@@ -55,6 +57,18 @@ export function safetyKitProduct() {
         },
       },
     },
+  };
+}
+
+export function researchDesk() {
+  return {
+    '@type': 'Organization',
+    '@id': deskId,
+    name: site.author,
+    url: absoluteUrl('/research-desk/'),
+    description:
+      'The Satsplain editorial team that researches, drafts, fact-checks, and corrects every guide against primary sources.',
+    parentOrganization: { '@id': orgId },
   };
 }
 
@@ -105,6 +119,8 @@ export function articleNode(article: {
   image: string;
   imageAlt?: string;
   tags: string[];
+  section?: string;
+  wordCount?: number;
   reviewedBy?: string;
   sources?: { title: string; url: string; publisher: string; accessed: string }[];
 }) {
@@ -114,11 +130,10 @@ export function articleNode(article: {
     description: article.description,
     datePublished: isoDate(article.published),
     dateModified: isoDate(article.updated),
-    author: {
-      '@type': 'Organization',
-      name: article.author,
-      url: absoluteUrl('/about/'),
-    },
+    author:
+      article.author === site.author
+        ? { '@type': 'Organization', '@id': deskId, name: article.author, url: absoluteUrl('/research-desk/') }
+        : { '@type': 'Organization', name: article.author, url: absoluteUrl('/research-desk/') },
     ...(article.reviewedBy
       ? { reviewedBy: { '@type': 'Person', name: article.reviewedBy } }
       : {}),
@@ -130,6 +145,9 @@ export function articleNode(article: {
       ...(article.imageAlt ? { caption: article.imageAlt } : {}),
     },
     keywords: article.tags.join(', '),
+    ...(article.section ? { articleSection: article.section } : {}),
+    ...(article.wordCount ? { wordCount: article.wordCount } : {}),
+    isPartOf: { '@id': siteId },
     inLanguage: site.locale,
     isAccessibleForFree: true,
     ...(article.sources?.length

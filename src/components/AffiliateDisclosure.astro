@@ -1,20 +1,25 @@
 ---
 /**
- * Notice for a future affiliate link. Place it beside the link it covers.
- * Satsplain has no affiliate links today. Our own Safety Kit uses safetyKitDisclosure instead.
+ * Notice for an affiliate link. Place it before the first affiliate link it covers.
+ * Our own Safety Kit uses safetyKitDisclosure instead.
+ * With subject="Amazon", it also shows the statement Amazon's Operating Agreement requires.
  */
+import { amazon } from '../data/site';
+
 interface Props {
   subject?: string;
 }
 
 const { subject } = Astro.props;
+const isAmazon = subject?.toLowerCase() === 'amazon';
 ---
 <aside class="affiliate-notice" role="note">
   <p>
     <strong>Affiliate link.</strong>
     {subject
-      ? ` If you use the link to ${subject}, Satsplain may earn a commission.`
+      ? ` If you use a link to ${subject} on this page, Satsplain may earn a commission.`
       : ' If you use an affiliate link on this page, Satsplain may earn a commission.'}
-    {' '}The guide does not require a purchase. Read the <a href="/affiliate-disclosure/">affiliate disclosure</a>.
+    {isAmazon && <> {amazon.associateStatement}</>}
+    {' '}The guide does not require a purchase, and a commission does not change what we recommend. Read the <a href="/affiliate-disclosure/">affiliate disclosure</a>.
   </p>
 </aside>

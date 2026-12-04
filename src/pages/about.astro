@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { buildGraph } from '../lib/schema';
-import { companyLine, publisherLine, site } from '../data/site';
+import { amazon, companyLine, publisherLine, site } from '../data/site';
 import { formatDate } from '../lib/format';
 
 const crumbs = [
@@ -45,9 +45,15 @@ const description = 'Satsplain explains crypto from public sources. We plan to s
     <p>
       Editorial stays separate from that product. We choose topics because a beginner needs them. Guides cite their sources. No article requires a purchase. A paper backup of a seed phrase is a complete alternative, and the <a href="/articles/what-is-a-seed-phrase/">seed-phrase guide</a> says how to make one.
     </p>
-    <p>
-      We do not use affiliate links today. If we add one, for example a link to a hardware-wallet maker, the <a href="/affiliate-disclosure/">affiliate disclosure</a> will name the relationship before the link goes live, and the page where the link appears will say so next to the link. A fee would not change the sourcing standard.
-    </p>
+    {amazon.enabled ? (
+      <p>
+        Some guides link to a book on Amazon, and Satsplain may earn a commission on those. {amazon.associateStatement} Each link is labeled where it appears, and the <a href="/affiliate-disclosure/">affiliate disclosure</a> lists what we will not link. A fee would not change the sourcing standard.
+      </p>
+    ) : (
+      <p>
+        We do not use affiliate links today. If we add one, for example a link to a hardware-wallet maker, the <a href="/affiliate-disclosure/">affiliate disclosure</a> will name the relationship before the link goes live, and the page where the link appears will say so next to the link. A fee would not change the sourcing standard.
+      </p>
+    )}
     <h2>What we will not do</h2>
     <p>We will not predict a price. We will not tell you that you should buy, sell, or hold a specific asset. We will not publish a guide that makes factual claims without links. We will not hide a correction.</p>
     <p>The <a href="/editorial-policy/">editorial policy</a> is the longer version of those rules. The <a href="/sourcing/">sourcing page</a> lists which documents we trust first.</p>

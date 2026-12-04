@@ -41,3 +41,4 @@ User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://satsplain.com/sitemap-index.xml
+Sitemap: https://satsplain.com/sitemap.xml

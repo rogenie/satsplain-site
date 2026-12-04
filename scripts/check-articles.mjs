@@ -179,6 +179,58 @@ function disclosureProblems() {
   return problems;
 }
 
+function amazonTagFromSite() {
+  const match = readSiteSource().match(/const amazonAssociateTag: string = '([^']*)'/);
+  return match ? match[1] : '';
+}
+
+// Products that compete with the Safety Kit, or that must come from the maker's own store.
+const amazonBlockedTerms = /seed|steel|metal|plate|capsule|backup|back-up|hardware wallet|cold wallet|ledger nano|trezor|bitbox|coldcard|keystone|tangem|jade/i;
+const amazonNewsPillars = new Set(['trending-explained']);
+const maxAmazonLinks = 3;
+
+function amazonProblems(data, body, options = {}) {
+  const errors = [];
+  const rawAmazon = /https?:\/\/(?:[a-z0-9-]+\.)*(?:amazon\.[a-z.]+|amzn\.(?:to|com))\b/i;
+  if (rawAmazon.test(body) || (Array.isArray(data.sources) && data.sources.some((source) => rawAmazon.test(String(source?.url ?? ''))))) {
+    errors.push('raw Amazon URL found; use <AmazonLink asin="..." title="..." kind="book" /> instead');
+  }
+  const tags = [...body.matchAll(/<AmazonLink\b([^>]*)\/?>/g)];
+  if (!tags.length) return errors;
+  const tag = options.amazonTag ?? amazonTagFromSite();
+  if (!/^[a-z0-9][a-z0-9-]*-2\d$/.test(tag)) {
+    errors.push('article uses <AmazonLink /> but amazonAssociateTag in src/data/site.ts is not set');
+  }
+  if (amazonNewsPillars.has(data.pillar)) {
+    errors.push(`<AmazonLink /> is not allowed in the ${data.pillar} pillar (no links on news or fear articles)`);
+  }
+  if (tags.length > maxAmazonLinks) errors.push(`too many Amazon links (${tags.length}); the limit is ${maxAmazonLinks}`);
+  const disclosure = body.search(/<AffiliateDisclosure\b[^>]*subject=["']Amazon["']/);
+  if (disclosure === -1) errors.push('article uses <AmazonLink /> without <AffiliateDisclosure subject="Amazon" />');
+  else if (disclosure > tags[0].index) errors.push('<AffiliateDisclosure subject="Amazon" /> must come before the first <AmazonLink />');
+  const noteHeading = body.search(/^## A note on advice\s*$/m);
+  for (const match of tags) {
+    const attrs = match[1];
+    const asin = attrs.match(/asin=["']([^"']*)["']/)?.[1] ?? '';
+    const title = attrs.match(/title=["']([^"']*)["']/)?.[1] ?? '';
+    const kind = attrs.match(/kind=["']([^"']*)["']/)?.[1] ?? '';
+    if (!/^[A-Z0-9]{10}$/.test(asin)) errors.push(`AmazonLink asin "${asin}" must be a 10-character ASIN`);
+    if (!title.trim()) errors.push('AmazonLink needs a title');
+    if (kind !== 'book') errors.push(`AmazonLink kind "${kind}" is not allowed; only "book" is approved`);
+    if (amazonBlockedTerms.test(title)) {
+      errors.push(`AmazonLink "${title}" looks like a seed backup or wallet product; those never get Amazon links`);
+    }
+    if (noteHeading !== -1 && match.index > noteHeading) errors.push('AmazonLink must not appear in "A note on advice"');
+  }
+  if (data.safetyKitCta === true && tags.length) {
+    const cta = body.search(/<SafetyKitCTA\b/);
+    if (cta !== -1 && tags.some((match) => Math.abs(match.index - cta) < 400)) {
+      errors.push('keep Amazon links away from the Safety Kit callout');
+    }
+  }
+  return errors;
+}
+
 function validateArticle(fileName, raw, options = {}) {
   const errors = [];
   let parsed;
@@ -280,6 +332,8 @@ function validateArticle(fileName, raw, options = {}) {
       errors.push(`external link is not in the sources list: ${url}`);
     }
   }
+
+  errors.push(...amazonProblems(data, body, options));
 
   if (!/not financial advice/i.test(body)) {
     errors.push('missing the disclaimer phrase "not financial advice"');
@@ -444,6 +498,32 @@ This page is general education, not financial advice. Read the [disclaimer](/dis
   const strayCta = base.replace('## A note on advice', '<SafetyKitCTA />\n\n## A note on advice');
   if (!validateArticle('fine-title.md', strayCta).some((error) => error.includes('safetyKitCta is not true'))) {
     failures.push('did not catch a Safety Kit callout without opt-in');
+  }
+  const amazonBody = base.replace(
+    '## A note on advice',
+    '<AffiliateDisclosure subject="Amazon" />\n\nA book helps: <AmazonLink asin="0123456789" title="A Plain Book" kind="book" />.\n\n## A note on advice',
+  );
+  if (validateArticle('fine-title.md', amazonBody, { amazonTag: 'satsplain-20' }).length) {
+    failures.push(`valid Amazon fixture failed: ${validateArticle('fine-title.md', amazonBody, { amazonTag: 'satsplain-20' }).join('; ')}`);
+  }
+  if (!validateArticle('fine-title.md', amazonBody, { amazonTag: '' }).some((error) => error.includes('amazonAssociateTag'))) {
+    failures.push('did not catch an Amazon link without a tag');
+  }
+  const plateLink = amazonBody.replace('A Plain Book', 'Steel Seed Plate');
+  if (!validateArticle('fine-title.md', plateLink, { amazonTag: 'satsplain-20' }).some((error) => error.includes('never get Amazon links'))) {
+    failures.push('did not catch an Amazon link to a seed backup product');
+  }
+  const noDisclosure = amazonBody.replace('<AffiliateDisclosure subject="Amazon" />', '');
+  if (!validateArticle('fine-title.md', noDisclosure, { amazonTag: 'satsplain-20' }).some((error) => error.includes('AffiliateDisclosure'))) {
+    failures.push('did not catch an Amazon link without a disclosure');
+  }
+  const newsLink = amazonBody.replace('pillar: crypto-basics', 'pillar: trending-explained');
+  if (!validateArticle('fine-title.md', newsLink, { amazonTag: 'satsplain-20' }).some((error) => error.includes('trending-explained'))) {
+    failures.push('did not catch an Amazon link on a news article');
+  }
+  const rawLink = base.replace('See the [FAQ]', 'See [a book](https://www.amazon.com/dp/0123456789) and the [FAQ]');
+  if (!validateArticle('fine-title.md', rawLink).some((error) => error.includes('raw Amazon URL'))) {
+    failures.push('did not catch a raw Amazon URL');
   }
   if (failures.length) {
     console.error('Self-test failed:');

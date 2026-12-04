@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { buildGraph } from '../lib/schema';
-import { site } from '../data/site';
+import { amazon, site } from '../data/site';
 import { formatDate } from '../lib/format';
 
 const crumbs = [
@@ -10,14 +10,20 @@ const crumbs = [
   { label: 'Affiliate disclosure', href: '/affiliate-disclosure/' },
 ];
 const updated = new Date(`${site.policiesUpdated}T00:00:00.000Z`);
-const description = 'Satsplain plans to sell its own Safety Kit. No affiliate links today. If one is added, the page where it appears will say so.';
+const description = amazon.enabled
+  ? 'Satsplain sells its own Safety Kit and is an Amazon Associate. Affiliate links are labeled where they appear.'
+  : 'Satsplain plans to sell its own Safety Kit. No affiliate links today. If one is added, the page where it appears will say so.';
 ---
 <Base title="Affiliate disclosure · Satsplain" description={description} graph={buildGraph({ crumbs })}>
   <Breadcrumbs items={crumbs} />
   <header class="page-header">
     <p class="kicker">Money</p>
     <h1>Affiliate disclosure</h1>
-    <p class="lede">Satsplain plans to sell its own Safety Kit. Affiliate links, if we add them, will be labeled where they appear.</p>
+    <p class="lede">
+      {amazon.enabled
+        ? 'Satsplain sells its own Safety Kit and earns a commission on some Amazon links. Every affiliate link is labeled where it appears.'
+        : 'Satsplain plans to sell its own Safety Kit. Affiliate links, if we add them, will be labeled where they appear.'}
+    </p>
     <p class="meta">Updated <time datetime={site.policiesUpdated}>{formatDate(updated)}</time></p>
   </header>
   <div class="prose">
@@ -30,16 +36,43 @@ const description = 'Satsplain plans to sell its own Safety Kit. No affiliate li
     <p>
       That interest stays separate from the guides. Topics are chosen because a reader needs them. Sources are cited. No article requires a purchase. A paper backup of a seed phrase is a complete alternative.
     </p>
-    <p>As of the date on this page, Satsplain has:</p>
-    <ul>
-      <li>No affiliate links.</li>
-      <li>No paid placements of another company's product.</li>
-      <li>No sponsored posts.</li>
-      <li>No commission when a reader opens an exchange, a wallet maker, or any other company.</li>
-    </ul>
-    <p>
-      Assume a link is not an affiliate link unless the page says, next to the link, that it is. If we add one, for example a link to a hardware-wallet maker, we will update this page first, name the relationship, and place a plain-language notice where the link appears, before a reader clicks. A fee would not change the rule that factual claims still need sources.
-    </p>
+    {amazon.enabled ? (
+      <>
+        <h2 id="amazon">Amazon links</h2>
+        <p><strong>{amazon.associateStatement}</strong></p>
+        <p>
+          Some guides link to a book on Amazon. Those links carry a tracking tag, are marked “(paid link),” and sit below a notice that says so. If you buy through one, Amazon may pay Satsplain a commission. We link a book only when it helps a beginner learn the topic.
+        </p>
+        <p>We do not use Amazon links for:</p>
+        <ul>
+          <li>Seed-phrase plates, steel backups, or anything that competes with our own Safety Kit. We already have a financial interest there, and the Safety Kit page says so.</li>
+          <li>Hardware wallets. We point to the maker's official store, because buying a wallet from a third-party seller adds a tampering risk.</li>
+          <li>Guides about frightening news, so a link never sells into fear.</li>
+        </ul>
+        <p>As of the date on this page, Satsplain also has:</p>
+        <ul>
+          <li>No paid placements of another company's product.</li>
+          <li>No sponsored posts.</li>
+          <li>No commission when a reader opens an exchange, a wallet maker, or any other company.</li>
+        </ul>
+        <p>
+          Assume a link is not an affiliate link unless the page says, next to the link, that it is. A commission does not change the rule that factual claims still need sources.
+        </p>
+      </>
+    ) : (
+      <>
+        <p>As of the date on this page, Satsplain has:</p>
+        <ul>
+          <li>No affiliate links.</li>
+          <li>No paid placements of another company's product.</li>
+          <li>No sponsored posts.</li>
+          <li>No commission when a reader opens an exchange, a wallet maker, or any other company.</li>
+        </ul>
+        <p>
+          Assume a link is not an affiliate link unless the page says, next to the link, that it is. If we add one, for example a link to a hardware-wallet maker, we will update this page first, name the relationship, and place a plain-language notice where the link appears, before a reader clicks. A fee would not change the rule that factual claims still need sources.
+        </p>
+      </>
+    )}
     <p>We do not sell personal information. See the <a href="/privacy/">privacy policy</a>.</p>
   </div>
 </Base>

@@ -44,6 +44,8 @@ const graph = buildGraph({
     image,
     imageAlt: data.featuredImageAlt,
     tags: data.tags,
+    section: pillar.title,
+    wordCount: (article.body ?? '').trim().split(/\s+/).filter(Boolean).length,
     reviewedBy: data.reviewedBy,
     sources: data.sources,
   },
@@ -75,7 +77,7 @@ const graph = buildGraph({
       <h1>{data.title}</h1>
       <p class="dek">{data.description}</p>
       <p class="byline">
-        By the <a href="/about/#research-desk">{data.author}</a>.
+        By the <a href="/research-desk/">{data.author}</a>.
         Published under our <a href="/editorial-policy/">editorial policy</a>.
         Updated <time datetime={data.updatedDate.toISOString()}>{formatDate(data.updatedDate)}</time>.
         {data.readingLevel === 'beginner' ? 'Beginner' : 'Intermediate'}.

@@ -21,6 +21,7 @@ Satsplain is an independent research desk. Articles are researched and drafted w
 
 - [Start here](https://satsplain.com/start-here/): The beginner path, in order.
 - [Glossary](https://satsplain.com/glossary/): Short definitions with the source for each word.
+- [Research desk](https://satsplain.com/research-desk/): Who writes and checks the guides, and how.
 - [Editorial policy](https://satsplain.com/editorial-policy/): What a guide is allowed to say.
 - [Sourcing](https://satsplain.com/sourcing/): Which documents we trust first.
 - [Corrections](https://satsplain.com/corrections/): How to challenge a sentence, and the public log.

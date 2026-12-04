@@ -12,7 +12,7 @@ research and draft with automated tools
 
 ## 1. Research the question
 
-Start from what a beginner is actually asking. Prefer a regulator page, an official project document, a statute, or a peer-reviewed paper. A headline can suggest the topic. It cannot be the only source. Read [style-guide.md](style-guide.md) and [quality-gate.md](quality-gate.md) before writing.
+Start from what a beginner is actually asking. Prefer a regulator page, an official project document, a statute, or a peer-reviewed paper. A headline can suggest the topic. It cannot be the only source. Read [style-guide.md](style-guide.md), [copy-style.md](copy-style.md), [search.md](search.md), and [quality-gate.md](quality-gate.md) before writing. Write down the one desire and the reader's awareness level (see copy-style.md) before drafting.
 
 ## 2. Draft the file on a branch
 
@@ -63,6 +63,10 @@ If a fact was wrong, follow the corrections policy on the site and add a row to 
 - `safetyKit.amazonUrl` is the Amazon product URL. Leave it empty until the listing exists. An https value sets `safetyKit.status` to `amazon` even if the Stripe link is still present. The page and every `SafetyKitCTA` then switch to “View on Amazon” with `rel="sponsored nofollow"`.
 - If both URLs are empty, `safetyKit.status` is `waitlist`. The page says the kit is coming soon and not yet for sale, and shows “The waitlist opens soon.” It does not render `WaitlistForm`.
 - `waitlist.formAction` still reads `PUBLIC_WAITLIST_FORM_ACTION`. Leave that variable empty. The component remains in the repo and is not on the page.
+
+## Amazon links
+
+Optional, books only, and only where a beginner would be worse off without the link. Follow [copy-style.md](copy-style.md#amazon-affiliate-links). Never on Trending Explained or fear-driven news guides, never for seed backup plates or hardware wallets.
 
 ## Suggested branch name
 
