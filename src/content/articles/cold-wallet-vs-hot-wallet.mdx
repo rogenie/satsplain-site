@@ -92,8 +92,7 @@ safetyKitCta: true
 
 import Figure from '../../components/Figure.astro';
 import SafetyKitCTA from '../../components/SafetyKitCTA.astro';
-import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
-import AmazonLink from '../../components/AmazonLink.astro';
+import WalletPicks from '../../components/WalletPicks.astro';
 
 You keep hearing the same advice: move it to a cold wallet.
 
@@ -193,19 +192,9 @@ Your maker's own instructions win over any general list. The order below is the 
 
 One more habit from the same Trezor guide: do not copy an address from your transaction history. Scammers may send crypto from a look-alike address, hoping you copy the wrong one later. Copy the address from the original source and check it.
 
-<AffiliateDisclosure subject="Amazon" wallets />
-
 Some makers sell through official storefronts on Amazon. [Ledger's buying guide](https://www.ledger.com/academy/buying-a-ledger-from-a-third-party) says to buy only from its official storefront or an authorized reseller, to check the "Sold by" line, and warns that unauthorized resellers also operate on Amazon.
 
-<div class="product-picks">
-  <h3 id="hardware-wallet-picks">Ready to keep your keys offline?</h3>
-  <p>If you have decided a hardware wallet fits, these are the three we link to. None is required. The maker's own website works too, and a free hot wallet with a careful paper backup is a complete choice for small amounts.</p>
-  <div class="product-grid">
-    <AmazonLink asin="B07M6R4NK3" title="Ledger Nano" kind="hardware-wallet" variant="card" />
-    <AmazonLink asin="B07P3XZKWV" title="D'CENT Biometric Wallet" kind="hardware-wallet" variant="card" />
-    <AmazonLink asin="B0CL9V9RR4" title="Tangem Wallet (3-card pack)" kind="hardware-wallet" variant="card" />
-  </div>
-</div>
+<WalletPicks />
 
 ## What should you do if someone asks for your seed phrase?
 

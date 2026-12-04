@@ -35,6 +35,7 @@ A: No. The Canadian Anti-Fraud Centre says a government agency, financial instit
 
 Sources:
 
+- Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 - Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (Office of the National Cyber Director, NSA, and CISA): https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
 - NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (National Security Agency): https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
 - Joint statement on transition to post-quantum cryptography (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle (posted by Anthropic)): https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
@@ -80,6 +81,7 @@ A: Treat any offer like that as a warning sign. The Canadian Anti-Fraud Centre s
 
 Sources:
 
+- Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 - Crypto Asset Custody Basics for Retail Investors (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
 - BIP 39: Mnemonic code for generating deterministic keys (Bitcoin Improvement Proposals repository): https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki
 - BIP 39 English wordlist (Bitcoin Improvement Proposals repository): https://github.com/bitcoin/bips/blob/master/bip-0039/english.txt
@@ -121,6 +123,7 @@ A: Each side fails differently. The SEC says self-custody can mean permanent los
 
 Sources:
 
+- Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 - Exchange-Traded Products (ETPs) Providing Exposure to Bitcoin and Ether (SEC Office of Investor Education and Advocacy): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/ETPBulletinSeptember2024
 - Crypto Asset Custody Basics for Retail Investors (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
 - Crypto Asset-Related Investments (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/investing-basics/investment-products/crypto-asset-related-investments
@@ -209,6 +212,7 @@ A: BIP 39 uses that passphrase, together with the words, to make the seed. A dif
 
 Sources:
 
+- Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 - Crypto Asset Custody Basics for Retail Investors (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
 - BIP 39: Mnemonic code for generating deterministic keys (Bitcoin Improvement Proposals repository): https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki
 - BIP 39 English wordlist (Bitcoin Improvement Proposals repository): https://github.com/bitcoin/bips/blob/master/bip-0039/english.txt
@@ -296,6 +300,7 @@ A: Unusual payment routes are a warning sign. The CFTC's Pause Before You Pay ad
 
 Sources:
 
+- Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 - 2025 Internet Crime Report (FBI Internet Crime Complaint Center): https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf
 - IC3 complaint submission (FBI Internet Crime Complaint Center): https://complaint.ic3.gov/
 - Crypto Assets (U.S. Securities and Exchange Commission, Investor.gov): https://www.investor.gov/additional-resources/spotlight/crypto-assets
@@ -396,6 +401,7 @@ A: It can be. The IRS says digital assets are property, not currency. Income is 
 
 Sources:
 
+- Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 - Bitcoin FAQ (Bitcoin.org): https://bitcoin.org/en/faq
 - Bitcoin: A Peer-to-Peer Electronic Cash System (Satoshi Nakamoto, via Bitcoin.org): https://bitcoin.org/bitcoin.pdf
 - How does Bitcoin work? (Bitcoin.org): https://bitcoin.org/en/how-it-works
@@ -440,6 +446,7 @@ A: Stop sending money, keep your receipts, and report it to local police and the
 
 Sources:
 
+- Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 - 2025 IC3 Annual Report (FBI Internet Crime Complaint Center): https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf
 - IC3 Cryptocurrency Kiosk Complaint Data By State (I-051526-PSA) (FBI Internet Crime Complaint Center): https://www.ic3.gov/PSA/2026/PSA260515-2
 - The FBI Warns of Fraudulent Schemes Leveraging Cryptocurrency ATMs and QR Codes to Facilitate Payment (FBI Internet Crime Complaint Center): https://www.ic3.gov/PSA/2021/PSA211104

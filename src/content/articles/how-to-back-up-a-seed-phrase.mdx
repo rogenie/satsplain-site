@@ -9,7 +9,7 @@ tags:
   - beginners
   - seed-phrase
 publishDate: 2026-11-27
-updatedDate: 2026-11-27
+updatedDate: 2026-12-04
 author: Satsplain Research Desk
 readingLevel: beginner
 featuredImage: "/images/articles/how-to-back-up-a-seed-phrase.svg"
@@ -52,6 +52,10 @@ faq:
   - question: "What if I set an extra passphrase?"
     answer: "BIP 39 uses that passphrase, together with the words, to make the seed. A different passphrase produces a different wallet. If you set one, you have to store it too, or the words alone will not open the wallet you intended."
 sources:
+  - title: "Buy a Ledger on Amazon: How to Know It's Safe"
+    url: "https://www.ledger.com/academy/buying-a-ledger-from-a-third-party"
+    publisher: "Ledger Academy"
+    accessed: "2026-12-04"
   - title: "Crypto Asset Custody Basics for Retail Investors"
     url: "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0"
     publisher: "SEC Office of Investor Education and Assistance"
@@ -85,6 +89,7 @@ safetyKitCta: true
 ---
 
 import Figure from '../../components/Figure.astro';
+import WalletPicks from '../../components/WalletPicks.astro';
 import SafetyKitCTA from '../../components/SafetyKitCTA.astro';
 
 The wallet just put a list of words on the screen.
@@ -167,6 +172,10 @@ No. The [bitcoin.org FAQ](https://bitcoin.org/en/faq) says never to store a reco
 The [Canadian Anti-Fraud Centre](https://fcnb.ca/en/news-alerts/cafc-bulletin-cryptocurrency-wallet-fraud) says the same, in a slightly longer list: do not store it in an email, a cloud account, an online document, or a photograph.
 
 A picture in your camera roll is a copy that backups, phones, and cloud accounts can spread without you noticing. An online note is a copy a breached account can leak. The official advice is to keep the words offline.
+
+Thinking about a hardware wallet? [Ledger's buying guide](https://www.ledger.com/academy/buying-a-ledger-from-a-third-party) says to buy only from its official storefront or an authorized reseller, to check the "Sold by" line, and warns that unauthorized resellers also operate on Amazon.
+
+<WalletPicks />
 
 ## What if you set an extra passphrase?
 

@@ -104,38 +104,30 @@ If you want the long version, <AmazonLink asin="0000000000" title="Exact book ti
 
 ### Product picks box (hardware wallets)
 
-In a Wallets & Security or Buying & Apps guide where a reader may be ready to buy a device, show the approved wallets as product cards, not a bare list. Each card shows the product name, a one-line benefit from `amazon.approvedProducts` in `src/data/site.ts`, a navy "Check price on Amazon" button, and a "Paid link" line. Write the box heading Schwartz's way: name the reader's desire as a question ("Ready to keep your keys offline?"). Then say in one sentence that none is required and that a free option is complete.
+Every guide except Taxes & Rules carries the product picks box, once, in the section where a reader is closest to acting. Goddess Rogenie approved it on scam and news guides too (Dec 4, 2026), so readers who arrive worried have a calm, concrete option. Use `<WalletPicks />`. Pass a different desire-led `heading` only if the default does not fit the article. Each card shows the product name, a one-line benefit from `amazon.approvedProducts` in `src/data/site.ts`, a navy "Check price on Amazon" button, and a "Paid link" line. Write the box heading Schwartz's way: name the reader's desire as a question ("Ready to keep your keys offline?"). Then say in one sentence that none is required and that a free option is complete.
 
 ```md
-<AffiliateDisclosure subject="Amazon" wallets />
+import WalletPicks from '../../components/WalletPicks.astro';
 
-One sentence citing the maker's own buying guidance, with its link.
+Thinking about a hardware wallet? [Ledger's buying guide](https://www.ledger.com/academy/buying-a-ledger-from-a-third-party) says to buy only from its official storefront or an authorized reseller, ...
 
-<div class="product-picks">
-  <h3 id="hardware-wallet-picks">Ready to keep your keys offline?</h3>
-  <p>If you have decided a hardware wallet fits, these are the three we link to. None is required. ...</p>
-  <div class="product-grid">
-    <AmazonLink asin="B07M6R4NK3" title="Ledger Nano" kind="hardware-wallet" variant="card" />
-    <AmazonLink asin="B07P3XZKWV" title="D'CENT Biometric Wallet" kind="hardware-wallet" variant="card" />
-    <AmazonLink asin="B0CL9V9RR4" title="Tangem Wallet (3-card pack)" kind="hardware-wallet" variant="card" />
-  </div>
-</div>
+<WalletPicks />
 ```
 
 Rules for the box:
 - One box per article, placed in the section about choosing or setting up a wallet. Never at the very top, and never in place of the next step on the path.
 - No prices, star ratings, "best," or "#1" claims. Amazon prices change, and we have not tested these devices. The button always says "Check price on Amazon."
 - Benefit lines describe what the device does. They never promise safety.
-- Never put the box on scam, news, or fear-driven articles.
+- On scam and news guides, keep the copy around the box calm and factual. Never imply a device stops the scam or the threat in the article, and never say any product is required.
+- Keep it away from the Safety Kit callout, which stays off frightening news guides.
 
 The quality gate enforces these rules:
 
 - The tag in `src/data/site.ts` (`amazonAssociateTag`, now `satsplain-20`) must be set.
-- `kind="book"` is allowed in any pillar except Trending Explained.
-- `kind="hardware-wallet"` is allowed only for the ASINs in `amazon.approvedProducts` (Goddess Rogenie's picks on Dec 4, 2026: Ledger Nano, D'CENT Biometric, Tangem 3-card pack), and only in Wallets & Security and Buying & Apps guides. The disclosure must be `<AffiliateDisclosure subject="Amazon" wallets />`, which adds the note to check that "Sold by" names the maker or an authorized reseller. Cite the maker's own buying guidance nearby, and keep the maker's site and a free wallet as named alternatives.
+- `kind="book"` is allowed in any pillar.
+- `kind="hardware-wallet"` is allowed only for the ASINs in `amazon.approvedProducts` (Goddess Rogenie's picks on Dec 4, 2026: Ledger Nano, D'CENT Biometric, Tangem 3-card pack), in any pillar except Taxes & Rules. The disclosure must be `<AffiliateDisclosure subject="Amazon" wallets />`, which adds the note to check that "Sold by" names the maker or an authorized reseller. Cite the maker's own buying guidance nearby, and keep the maker's site and a free wallet as named alternatives.
 - Any other kind needs Goddess Rogenie's written yes and a change to the gate.
 - No seed-phrase plates, steel or metal backups, or anything else that competes with the Safety Kit.
-- No Amazon links on Trending Explained or other news and fear articles.
 - `<AffiliateDisclosure subject="Amazon" />` comes before the first link. It carries Amazon's required sentence, "As an Amazon Associate I earn from qualifying purchases."
 - At most three Amazon links per article, never inside "A note on advice," and never next to the Safety Kit callout.
 - No raw amazon.com or amzn.to URLs anywhere in an article.
