@@ -8,9 +8,11 @@ import { amazon } from '../data/site';
 
 interface Props {
   subject?: string;
+  /** Set when the links below include hardware wallets. Adds the buy-safely note. */
+  wallets?: boolean;
 }
 
-const { subject } = Astro.props;
+const { subject, wallets = false } = Astro.props;
 const isAmazon = subject?.toLowerCase() === 'amazon';
 ---
 <aside class="affiliate-notice" role="note">
@@ -22,4 +24,5 @@ const isAmazon = subject?.toLowerCase() === 'amazon';
     {isAmazon && <> {amazon.associateStatement}</>}
     {' '}The guide does not require a purchase, and a commission does not change what we recommend. Read the <a href="/affiliate-disclosure/">affiliate disclosure</a>.
   </p>
+  {wallets && <p class="wallet-buying-note"><strong>Buying a wallet on Amazon?</strong> {amazon.walletBuyingNote}</p>}
 </aside>

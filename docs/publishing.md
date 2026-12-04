@@ -66,7 +66,7 @@ If a fact was wrong, follow the corrections policy on the site and add a row to 
 
 ## Amazon links
 
-Optional, books only, and only where a beginner would be worse off without the link. Follow [copy-style.md](copy-style.md#amazon-affiliate-links). Never on Trending Explained or fear-driven news guides, never for seed backup plates or hardware wallets.
+Optional, and only where a beginner would be worse off without the link: books, plus the approved hardware wallets in wallet and buying guides. Follow [copy-style.md](copy-style.md#amazon-affiliate-links). Never on Trending Explained, scam, or fear-driven news guides, and never for seed backup plates.
 
 ## Suggested branch name
 

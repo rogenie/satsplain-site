@@ -760,3 +760,4 @@ th { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; colo
 .newsletter-form { margin-top: 0.5rem; min-height: 3rem; }
 
 .amazon-link .paid-label { font-size: 0.85em; color: var(--muted, #475569); }
+.wallet-buying-note { font-size: 0.9em; color: var(--muted, #475569); }

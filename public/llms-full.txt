@@ -139,6 +139,7 @@ Key takeaways:
 
 Sources:
 
+- Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 - Crypto Asset Custody Basics for Retail Investors (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
 - Securing your wallet (bitcoin.org): https://bitcoin.org/en/secure-your-wallet
 - CAFC Bulletin: Cryptocurrency Wallet Fraud (Canadian Anti-Fraud Centre, posted by the New Brunswick Financial and Consumer Services Commission): https://fcnb.ca/en/news-alerts/cafc-bulletin-cryptocurrency-wallet-fraud
@@ -195,6 +196,7 @@ Key takeaways:
 
 Sources:
 
+- Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 - Customer Advisory: Understand the Risks of Virtual Currency Trading (U.S. Commodity Futures Trading Commission): https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/understand_risks_of_virtual_currency.html
 - Financial Products That Are Not Insured by the FDIC (Federal Deposit Insurance Corporation): https://www.fdic.gov/resources/deposit-insurance/financial-products-not-insured
 - Crypto Assets (U.S. Securities and Exchange Commission, Investor.gov): https://www.investor.gov/additional-resources/spotlight/crypto-assets

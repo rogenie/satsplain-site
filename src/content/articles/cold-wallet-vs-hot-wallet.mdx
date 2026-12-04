@@ -9,7 +9,7 @@ tags:
   - beginners
   - cold-storage
 publishDate: 2026-11-30
-updatedDate: 2026-11-30
+updatedDate: 2026-12-04
 author: Satsplain Research Desk
 readingLevel: beginner
 featuredImage: "/images/articles/cold-wallet-vs-hot-wallet.svg"
@@ -50,6 +50,10 @@ faq:
   - question: "Is crypto on an exchange FDIC insured?"
     answer: "No. The FDIC says deposit insurance does not apply to crypto assets and does not protect against the failure or bankruptcy of crypto exchanges, custodians, or wallet providers."
 sources:
+  - title: "Buy a Ledger on Amazon: How to Know It's Safe"
+    url: "https://www.ledger.com/academy/buying-a-ledger-from-a-third-party"
+    publisher: "Ledger Academy"
+    accessed: "2026-12-04"
   - title: "Crypto Asset Custody Basics for Retail Investors"
     url: "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0"
     publisher: "SEC Office of Investor Education and Assistance"
@@ -88,6 +92,8 @@ safetyKitCta: true
 
 import Figure from '../../components/Figure.astro';
 import SafetyKitCTA from '../../components/SafetyKitCTA.astro';
+import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
+import AmazonLink from '../../components/AmazonLink.astro';
 
 You keep hearing the same advice: move it to a cold wallet.
 
@@ -186,6 +192,16 @@ Your maker's own instructions win over any general list. The order below is the 
 />
 
 One more habit from the same Trezor guide: do not copy an address from your transaction history. Scammers may send crypto from a look-alike address, hoping you copy the wrong one later. Copy the address from the original source and check it.
+
+<AffiliateDisclosure subject="Amazon" wallets />
+
+Some makers sell through official storefronts on Amazon. [Ledger's buying guide](https://www.ledger.com/academy/buying-a-ledger-from-a-third-party) says to buy only from its official storefront or an authorized reseller, to check the "Sold by" line, and warns that unauthorized resellers also operate on Amazon. If you decide a device fits, these are the three we link to:
+
+- <AmazonLink asin="B07M6R4NK3" title="Ledger Nano" kind="hardware-wallet" />
+- <AmazonLink asin="B07P3XZKWV" title="D'CENT Biometric Wallet" kind="hardware-wallet" />
+- <AmazonLink asin="B0CL9V9RR4" title="Tangem Wallet (3-card pack)" kind="hardware-wallet" />
+
+The maker's own website is always an option too, and a free hot wallet with a careful paper backup is a complete choice for small amounts.
 
 ## What should you do if someone asks for your seed phrase?
 

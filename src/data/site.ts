@@ -37,13 +37,26 @@ export const newsletter = {
  * that uses <AmazonLink /> fails the quality gate, and the policy pages keep saying
  * "no affiliate links". See docs/copy-style.md, "Amazon affiliate links".
  */
-const amazonAssociateTag: string = '';
+const amazonAssociateTag: string = 'satsplain-20';
 
 export const amazon = {
   tag: amazonAssociateTag,
   enabled: /^[a-z0-9][a-z0-9-]*-2\d$/.test(amazonAssociateTag),
   /** Amazon's Operating Agreement requires this exact sentence. Do not reword it. */
   associateStatement: 'As an Amazon Associate I earn from qualifying purchases.',
+  /**
+   * Hardware wallets Goddess Rogenie chose to promote (Dec 4, 2026). Only these ASINs may use
+   * kind="hardware-wallet", and only in the wallets-and-security and buying-and-apps pillars.
+   * Books (kind="book") need no list entry.
+   */
+  approvedProducts: [
+    { asin: 'B0CL9V9RR4', name: 'Tangem Wallet (3-card pack)', kind: 'hardware-wallet' },
+    { asin: 'B07M6R4NK3', name: 'Ledger Nano', kind: 'hardware-wallet' },
+    { asin: 'B07P3XZKWV', name: "D'CENT Biometric Wallet", kind: 'hardware-wallet' },
+  ],
+  /** Shown under every hardware-wallet link. Source: Ledger Academy, "Buying a Ledger from a third party". */
+  walletBuyingNote:
+    "Before you buy, check that the “Sold by” line names the wallet's maker or an authorized reseller. Never use a device that arrives with a recovery phrase or PIN already set.",
 };
 
 export const defaultAuthor = 'Satsplain Research Desk';

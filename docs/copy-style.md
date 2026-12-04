@@ -104,10 +104,11 @@ If you want the long version, <AmazonLink asin="0000000000" title="Exact book ti
 
 The quality gate enforces these rules:
 
-- The tag in `src/data/site.ts` (`amazonAssociateTag`) must be set. Until it is, any article that uses `<AmazonLink />` fails.
-- Only `kind="book"` is approved. Anything else needs Goddess Rogenie's written yes and a change to the gate.
+- The tag in `src/data/site.ts` (`amazonAssociateTag`, now `satsplain-20`) must be set.
+- `kind="book"` is allowed in any pillar except Trending Explained.
+- `kind="hardware-wallet"` is allowed only for the ASINs in `amazon.approvedProducts` (Goddess Rogenie's picks on Dec 4, 2026: Ledger Nano, D'CENT Biometric, Tangem 3-card pack), and only in Wallets & Security and Buying & Apps guides. The disclosure must be `<AffiliateDisclosure subject="Amazon" wallets />`, which adds the note to check that "Sold by" names the maker or an authorized reseller. Cite the maker's own buying guidance nearby, and keep the maker's site and a free wallet as named alternatives.
+- Any other kind needs Goddess Rogenie's written yes and a change to the gate.
 - No seed-phrase plates, steel or metal backups, or anything else that competes with the Safety Kit.
-- No hardware wallets. Link the maker's official store as a normal cited source, because buying a wallet from a third-party seller adds a tampering risk.
 - No Amazon links on Trending Explained or other news and fear articles.
 - `<AffiliateDisclosure subject="Amazon" />` comes before the first link. It carries Amazon's required sentence, "As an Amazon Associate I earn from qualifying purchases."
 - At most three Amazon links per article, never inside "A note on advice," and never next to the Safety Kit callout.
