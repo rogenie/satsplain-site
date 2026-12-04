@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import NewsletterSignup from '../components/NewsletterSignup.astro';
+import { buildGraph } from '../lib/schema';
+
+const crumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Newsletter', href: '/newsletter/' },
+];
+const description = 'A free weekly email with the newest Satsplain guides: calm, cited crypto basics for beginners. No hype, nothing to buy, unsubscribe any time.';
+---
+<Base title="Guide email · Satsplain" description={description} graph={buildGraph({ crumbs })}>
+  <Breadcrumbs items={crumbs} />
+  <header class="page-header">
+    <p class="kicker">Stay in the loop</p>
+    <h1>The Satsplain guide email</h1>
+    <p class="lede">One short email a week with the newest guides. Plain English, a source on every claim.</p>
+  </header>
+  <div class="prose">
+    <h2>What you get</h2>
+    <ul>
+      <li>Links to the week's new guides, with one line on what each answers.</li>
+      <li>No price predictions, no tips on what to buy, and no rush to act.</li>
+      <li>An unsubscribe link in every email.</li>
+    </ul>
+    <p>
+      If a guide ever mentions a product, including our own <a href="/safety-kit/">Safety Kit</a>, it says so plainly. See the <a href="/affiliate-disclosure/">affiliate disclosure</a>. Nothing we send says you need to buy anything.
+    </p>
+    <p>
+      Prefer not to give an email address? Follow new guides by <a href="/rss.xml">RSS</a>, or begin with <a href="/start-here/">Start here</a>.
+    </p>
+  </div>
+  <NewsletterSignup />
+</Base>

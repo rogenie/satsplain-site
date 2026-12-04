@@ -540,7 +540,7 @@ h1 {
 
 .newsletter {
   margin-top: 2.5rem;
-  border: 1px dashed var(--line);
+  border: 1px solid var(--line);
   border-radius: 20px;
   padding: 1.1rem 1.15rem;
   display: grid;
@@ -756,3 +756,5 @@ th { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; colo
   body { background: white; color: black; }
   a { color: black; }
 }
+
+.newsletter-form { margin-top: 0.5rem; min-height: 3rem; }

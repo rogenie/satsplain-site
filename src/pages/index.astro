@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import HeroIllustration from '../components/illustrations/HeroIllustration.astro';
 import PillarArt from '../components/illustrations/PillarArt.astro';
-import NewsletterPlaceholder from '../components/NewsletterPlaceholder.astro';
+import NewsletterSignup from '../components/NewsletterSignup.astro';
 import { pillars } from '../data/pillars';
 import { site } from '../data/site';
 import { buildGraph } from '../lib/schema';
@@ -128,5 +128,5 @@ const description = 'Plain-English crypto guides for beginners. We cite regulato
     </p>
   </section>
 
-  <NewsletterPlaceholder />
+  <NewsletterSignup />
 </Base>

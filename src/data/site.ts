@@ -9,9 +9,17 @@ export const site = {
   email: 'stack@satsplain.com',
   repo: 'https://github.com/rogenie/satsplain-site',
   author: 'Satsplain Research Desk',
-  policiesUpdated: '2026-11-20',
+  policiesUpdated: '2026-12-04',
   locale: 'en-US',
   defaultOg: '/og/default.png',
+} as const;
+
+/** beehiiv embedded subscribe form for the weekly guide email. */
+export const newsletter = {
+  provider: 'beehiiv',
+  formId: '57477fc2-7a13-4bd5-910a-811e2f6d5cc9',
+  loaderUrl: 'https://subscribe-forms.beehiiv.com/v3/loader.js',
+  privacyUrl: 'https://www.beehiiv.com/privacy',
 } as const;
 
 export const defaultAuthor = 'Satsplain Research Desk';

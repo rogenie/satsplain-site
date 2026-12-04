@@ -138,6 +138,11 @@ const genericAlt = /^(image|photo|picture|illustration|diagram|graphic|hero)$/i;
 
 const disclosureBits = ['financial interest', 'never require buying anything', 'paper backup'];
 
+function newsletterProviderName() {
+  const match = readSiteSource().match(/export const newsletter = \{[^}]*provider: '([^']*)'/);
+  return match ? match[1] : '';
+}
+
 function readSiteSource() {
   return fs.readFileSync(path.join(root, 'src/data/site.ts'), 'utf8');
 }
@@ -695,8 +700,16 @@ function checkSafetyKitPage() {
   } else if (!/waitlist/i.test(privacy)) {
     errors.push('privacy page must describe the Safety Kit waitlist while pre-orders are closed');
   }
-  if (/mailchimp|buttondown|convertkit|formspree|beehiiv|kit\.com/i.test(privacy)) {
-    errors.push('privacy page must not name a waitlist provider');
+  // The guide email provider configured in site.ts must be named in the privacy policy.
+  // Any other email or form provider must not be, so the policy never names a service the site does not use.
+  const newsletterProvider = newsletterProviderName();
+  if (newsletterProvider && !privacy.toLowerCase().includes(newsletterProvider.toLowerCase())) {
+    errors.push(`privacy page must name the guide email provider (${newsletterProvider})`);
+  }
+  const otherProviders = ['mailchimp', 'buttondown', 'convertkit', 'formspree', 'beehiiv', 'kit\\.com']
+    .filter((name) => name !== (newsletterProvider || '').toLowerCase());
+  if (new RegExp(otherProviders.join('|'), 'i').test(privacy)) {
+    errors.push('privacy page must not name an email or form provider the site does not use');
   }
 
   for (const rel of ['src/pages/about.astro', 'src/pages/affiliate-disclosure.astro', 'src/pages/editorial-policy.astro']) {
