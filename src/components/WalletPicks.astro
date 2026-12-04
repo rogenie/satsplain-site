@@ -1,0 +1,34 @@
+---
+/**
+ * The product picks box: the Amazon disclosure plus a card with a button for each approved
+ * hardware wallet in amazon.approvedProducts. One per article. Put a sentence that cites the
+ * maker's own buying guidance (Ledger's guide) in the body right before it.
+ * Rules are in docs/copy-style.md, "Product picks box".
+ */
+import AffiliateDisclosure from './AffiliateDisclosure.astro';
+import AmazonLink from './AmazonLink.astro';
+import { amazon } from '../data/site';
+
+interface Props {
+  /** A desire-led question, e.g. "Ready to keep your keys offline?" */
+  heading?: string;
+}
+
+const { heading = 'Ready to keep your keys offline?' } = Astro.props;
+---
+{amazon.enabled && (
+  <>
+    <AffiliateDisclosure subject="Amazon" wallets />
+    <div class="product-picks">
+      <h3 id="hardware-wallet-picks">{heading}</h3>
+      <p>
+        If you have decided a hardware wallet fits, these are the ones we link to. None is required. The maker's own website works too, and a free hot wallet with a careful paper backup is a complete choice for small amounts.
+      </p>
+      <div class="product-grid">
+        {amazon.approvedProducts.map((product) => (
+          <AmazonLink asin={product.asin} title={product.name} kind={product.kind} variant="card" />
+        ))}
+      </div>
+    </div>
+  </>
+)}

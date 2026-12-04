@@ -186,8 +186,9 @@ function amazonTagFromSite() {
 
 // Products that compete with the Safety Kit never get an Amazon link.
 const amazonBlockedTerms = /seed|steel|metal|plate|capsule|backup|back-up|titanium|cryptosteel|billfodl/i;
-const amazonNewsPillars = new Set(['trending-explained']);
-const walletPillars = new Set(['wallets-and-security', 'buying-and-apps']);
+// Dec 4, 2026: Goddess Rogenie approved affiliate links on news and scam guides too.
+const amazonNewsPillars = new Set();
+const walletPillars = new Set(['wallets-and-security', 'buying-and-apps', 'scams-and-safety', 'trending-explained', 'crypto-basics']);
 
 function approvedWalletAsins() {
   const block = readSiteSource().match(/approvedProducts:\s*\[([\s\S]*?)\]/);
@@ -203,6 +204,21 @@ function amazonProblems(data, body, options = {}) {
   const rawAmazon = /https?:\/\/(?:[a-z0-9-]+\.)*(?:amazon\.[a-z.]+|amzn\.(?:to|com))\b/i;
   if (rawAmazon.test(body) || (Array.isArray(data.sources) && data.sources.some((source) => rawAmazon.test(String(source?.url ?? ''))))) {
     errors.push('raw Amazon URL found; use <AmazonLink asin="..." title="..." kind="book" /> instead');
+  }
+  const picks = [...body.matchAll(/<WalletPicks\b/g)];
+  if (picks.length) {
+    if (picks.length > 1) errors.push('use <WalletPicks /> at most once per article');
+    const tagValue = options.amazonTag ?? amazonTagFromSite();
+    if (!/^[a-z0-9][a-z0-9-]*-2\d$/.test(tagValue)) errors.push('article uses <WalletPicks /> but amazonAssociateTag is not set');
+    if (!walletPillars.has(data.pillar)) errors.push('<WalletPicks /> is not allowed in this pillar');
+    const note = body.search(/^## A note on advice\s*$/m);
+    if (note !== -1 && picks[0].index > note) errors.push('<WalletPicks /> must not appear in "A note on advice"');
+    const before = body.slice(Math.max(0, picks[0].index - 1200), picks[0].index);
+    if (!/https:\/\/[^)\s"']*(ledger\.com|trezor\.io|tangem\.com|dcentwallet\.com)[^)\s"']*/.test(before)) {
+      errors.push("cite a wallet maker's own buying guidance in the paragraph right before <WalletPicks />");
+    }
+    const cta = body.search(/<SafetyKitCTA\b/);
+    if (cta !== -1 && Math.abs(cta - picks[0].index) < 400) errors.push('keep <WalletPicks /> away from the Safety Kit callout');
   }
   const tags = [...body.matchAll(/<AmazonLink\b([^>]*)\/?>/g)];
   if (!tags.length) return errors;
@@ -228,7 +244,7 @@ function amazonProblems(data, body, options = {}) {
     if (kind === 'hardware-wallet') {
       if (!approvedWalletAsins().has(asin)) errors.push(`AmazonLink asin "${asin}" is not in amazon.approvedProducts`);
       if (!walletPillars.has(data.pillar)) {
-        errors.push(`hardware-wallet Amazon links are only allowed in ${[...walletPillars].join(' and ')}`);
+        errors.push('hardware-wallet Amazon links are not allowed in this pillar');
       }
     } else if (kind !== 'book') {
       errors.push(`AmazonLink kind "${kind}" is not allowed; use "book" or "hardware-wallet"`);
@@ -559,9 +575,13 @@ This page is general education, not financial advice. Read the [disclaimer](/dis
     .replace('asin="0123456789" title="A Plain Book" kind="book"', 'asin="B07M6R4NK3" title="Ledger Nano" kind="hardware-wallet"');
   const walletErrors = validateArticle('fine-title.md', walletOk, { amazonTag: 'satsplain-20' });
   if (walletErrors.length) failures.push(`valid wallet fixture failed: ${walletErrors.join('; ')}`);
-  const walletWrongPillar = walletOk.replace('pillar: wallets-and-security', 'pillar: scams-and-safety');
-  if (!validateArticle('fine-title.md', walletWrongPillar, { amazonTag: 'satsplain-20' }).some((error) => error.includes('only allowed in'))) {
-    failures.push('did not catch a wallet link outside the wallet pillars');
+  const walletWrongPillar = walletOk.replace('pillar: wallets-and-security', 'pillar: taxes-and-rules');
+  if (!validateArticle('fine-title.md', walletWrongPillar, { amazonTag: 'satsplain-20' }).some((error) => error.includes('not allowed in this pillar'))) {
+    failures.push('did not catch a wallet link in the taxes pillar');
+  }
+  const picksNoCite = base.replace('## A note on advice', '<WalletPicks />\n\n## A note on advice');
+  if (!validateArticle('fine-title.md', picksNoCite, { amazonTag: 'satsplain-20' }).some((error) => error.includes("maker's own buying guidance"))) {
+    failures.push('did not catch WalletPicks without a cited buying guide');
   }
   const walletUnlisted = walletOk.replace('B07M6R4NK3', 'B000000000');
   if (!validateArticle('fine-title.md', walletUnlisted, { amazonTag: 'satsplain-20' }).some((error) => error.includes('approvedProducts'))) {
@@ -570,10 +590,6 @@ This page is general education, not financial advice. Read the [disclaimer](/dis
   const noDisclosure = amazonBody.replace('<AffiliateDisclosure subject="Amazon" />', '');
   if (!validateArticle('fine-title.md', noDisclosure, { amazonTag: 'satsplain-20' }).some((error) => error.includes('AffiliateDisclosure'))) {
     failures.push('did not catch an Amazon link without a disclosure');
-  }
-  const newsLink = amazonBody.replace('pillar: crypto-basics', 'pillar: trending-explained');
-  if (!validateArticle('fine-title.md', newsLink, { amazonTag: 'satsplain-20' }).some((error) => error.includes('trending-explained'))) {
-    failures.push('did not catch an Amazon link on a news article');
   }
   const rawLink = base.replace('See the [FAQ]', 'See [a book](https://www.amazon.com/dp/0123456789) and the [FAQ]');
   if (!validateArticle('fine-title.md', rawLink).some((error) => error.includes('raw Amazon URL'))) {

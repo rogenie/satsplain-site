@@ -66,7 +66,7 @@ If a fact was wrong, follow the corrections policy on the site and add a row to 
 
 ## Amazon links
 
-Optional, and only where a beginner would be worse off without the link: books, plus the approved hardware wallets in wallet and buying guides. Follow [copy-style.md](copy-style.md#amazon-affiliate-links). Never on Trending Explained, scam, or fear-driven news guides, and never for seed backup plates.
+Every guide except Taxes & Rules gets the product picks box (`<WalletPicks />`) once, after a sentence citing a wallet maker's buying guidance. Books are optional, where genuinely useful. Follow [copy-style.md](copy-style.md#amazon-affiliate-links). Never link seed plates or steel backups.
 
 ## Suggested branch name
 
