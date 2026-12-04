@@ -1,0 +1,193 @@
+---
+title: "Is Bitcoin quantum safe? This week's encryption warning, explained"
+description: "US agencies and big tech urged a faster move to post-quantum encryption. What they said, what it means for Bitcoin keys, and what a beginner can check."
+slug: is-bitcoin-quantum-safe
+pillar: trending-explained
+tags:
+  - bitcoin
+  - security
+  - quantum
+  - beginners
+publishDate: 2026-12-04
+updatedDate: 2026-12-04
+author: Satsplain Research Desk
+readingLevel: beginner
+featuredImage: "/images/articles/is-bitcoin-quantum-safe.svg"
+featuredImageAlt: "A private key points one way through a padlock to a public key. A dashed arrow going back from the public key to the private key carries a question mark, because Bitcoin's safety rests on that reverse step being impractical."
+featuredImageWidth: 800
+featuredImageHeight: 450
+keyTakeaways:
+  - "On Dec. 2, 2026, three US government offices said AI companies had disclosed discoveries affecting some cryptography in use, and that the advances are not an immediate and widespread threat."
+  - "The statement named no algorithm. Nothing made public shows Bitcoin's security has been broken."
+  - "Bitcoin's signatures rest on elliptic-curve math. A large enough quantum computer could, in theory, work out a private key from a visible public key."
+  - "Coins whose public key is already on the blockchain are the ones a future attacker would look at first. A Bitcoin fix exists only as a draft proposal."
+  - "No real upgrade needs your seed phrase. Anyone who asks for it is not helping you."
+faq:
+  - question: "Is Bitcoin quantum safe?"
+    answer: "Not against a large future quantum computer, and no one has shown it broken today. Bitcoin's signatures use elliptic-curve cryptography, and the BIP 360 draft explains that a large enough quantum computer running Shor's algorithm could derive private keys from public keys. Its authors also write that it is unclear when or if such computers will become viable."
+  - question: "Did the NSA say Bitcoin was broken?"
+    answer: "No. The Dec. 2, 2026 joint statement from the Office of the National Cyber Director, the NSA, and CISA did not name Bitcoin or any algorithm. It said recent advances do not present an immediate and widespread threat to the affected cryptography."
+  - question: "What is post-quantum cryptography?"
+    answer: "Encryption and signature methods built on math problems meant to resist both ordinary and quantum computers. NIST finalized its first three post-quantum standards, FIPS 203, 204, and 205, on Aug. 13, 2024."
+  - question: "Which Bitcoin addresses have an exposed public key?"
+    answer: "The BIP 360 draft lists early pay-to-public-key coins, Taproot addresses starting with bc1p, and reused addresses. Addresses starting with 1, 3, or bc1q keep the key hidden until coins are spent from them."
+  - question: "Does someone need my seed phrase to upgrade my wallet for quantum security?"
+    answer: "No. The Canadian Anti-Fraud Centre says a government agency, financial institution, wallet provider, or legitimate support service will not ask you to send your recovery phrase."
+sources:
+  - title: "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities"
+    url: "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    publisher: "Office of the National Cyber Director, NSA, and CISA"
+    accessed: "2026-12-04"
+  - title: "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems"
+    url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    publisher: "National Security Agency"
+    accessed: "2026-12-04"
+  - title: "Joint statement on transition to post-quantum cryptography"
+    url: "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    publisher: "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle (posted by Anthropic)"
+    accessed: "2026-12-04"
+  - title: "NIST Releases First 3 Finalized Post-Quantum Encryption Standards"
+    url: "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+    publisher: "National Institute of Standards and Technology"
+    accessed: "2026-12-04"
+  - title: "NIST IR 8547: Transition to Post-Quantum Cryptography Standards"
+    url: "https://csrc.nist.gov/pubs/ir/8547/final"
+    publisher: "National Institute of Standards and Technology"
+    accessed: "2026-12-04"
+  - title: "BIP 340: Schnorr Signatures for secp256k1"
+    url: "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki"
+    publisher: "bitcoin/bips on GitHub"
+    accessed: "2026-12-04"
+  - title: "BIP 360: Pay-to-Merkle-Root (P2MR), draft"
+    url: "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki"
+    publisher: "bitcoin/bips on GitHub"
+    accessed: "2026-12-04"
+  - title: "Crypto Asset Custody Basics for Retail Investors"
+    url: "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0"
+    publisher: "SEC Office of Investor Education and Assistance"
+    accessed: "2026-12-04"
+  - title: "Protect your privacy"
+    url: "https://bitcoin.org/en/protect-your-privacy"
+    publisher: "bitcoin.org"
+    accessed: "2026-12-04"
+  - title: "CAFC Bulletin: Cryptocurrency Wallet Fraud"
+    url: "https://fcnb.ca/en/news-alerts/cafc-bulletin-cryptocurrency-wallet-fraud"
+    publisher: "Canadian Anti-Fraud Centre, posted by the New Brunswick Financial and Consumer Services Commission"
+    accessed: "2026-12-04"
+  - title: "Bitcoin slid on a cryptography warning that never said which systems were at risk"
+    url: "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+    publisher: "CoinDesk"
+    accessed: "2026-12-04"
+draft: false
+---
+
+import Figure from '../../components/Figure.astro';
+
+You open your phone and every crypto headline says the same scary word: quantum.
+
+Something about the NSA. Something about AI cracking codes.
+
+And you wonder if the bitcoin you bought is about to vanish.
+
+Short answer: no one has shown that Bitcoin is broken. But there is a real, slow-moving question underneath the noise. This guide separates the two, starting with what the [US government actually said](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities). It will not tell you to buy or sell anything.
+
+## Is Bitcoin quantum safe right now?
+
+Bitcoin is not broken today, but it is not built to resist a large future quantum computer either. Bitcoin signs payments with elliptic-curve math. The [BIP 340 specification](https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki) notes that Bitcoin has traditionally used ECDSA signatures over a curve called secp256k1, and its newer Schnorr signatures use the same curve.
+
+The authors of the [BIP 360 draft](https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki) put the risk plainly. A "cryptographically relevant" quantum computer running Shor's algorithm could derive private keys from public keys. They also write that it is unclear when or if such machines will become viable.
+
+So the honest answer has two parts.
+
+No public attack has broken it. It was not designed to resist a capable quantum computer, if one is ever built.
+
+## What did the government warn about this week?
+
+On Dec. 2, 2026, three parts of the US government said AI companies had made discoveries affecting some encryption in use, and that the advances are not an immediate and widespread threat. The [joint statement](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) came from the Office of the National Cyber Director, the NSA, and CISA. It says the newest frontier AI models, which it calls Super Intelligence, have solved some previously unsolved math problems, and that American AI companies "have disclosed discoveries that impact the security of some cryptography currently in use."
+
+It does not name the companies, the algorithms, or the systems. It does not mention Bitcoin.
+
+The same day, the [NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) told owners, operators, and vendors of national security systems to "immediately accelerate" their move to post-quantum cryptography. It said this threat, "alongside the existing concerns about quantum computing," is significant, and that adversaries are already collecting encrypted information to decrypt later.
+
+Then nine companies, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle, signed a [joint statement](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) backing the government's call to move to NIST's post-quantum standards "as soon as possible."
+
+Read those three together and the message is: no emergency today, and no reason to wait. The audience is governments and companies. None of the statements gives steps for an individual coin holder.
+
+## Why did the crypto market react?
+
+Because Bitcoin depends on exactly the kind of math the warning was about, and the warning left out which math. [CoinDesk reported](https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk) that bitcoin slid after the announcements, and that nothing made public showed Bitcoin's security had been broken.
+
+The same report quotes Jonas Nick, a co-author of Bitcoin's Schnorr signature standard, calling the evidence "very thin." It also quotes Coinbase's head of cryptography: "This is not a panic moment, but neither is it a time for complacency."
+
+We do not cover prices, and we will not guess where they go. The useful part is the question underneath.
+
+## How could a quantum computer steal bitcoin?
+
+In theory, by working backward from a public key to the private key that controls the coins. The [SEC's custody bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0) describes the pair. Your private key authorizes transactions, like a password. Your public key lets others verify transactions and send you crypto, like an email address. The bulletin notes that the public key does not allow access to the private key.
+
+That one-way step is the whole lock.
+
+The [BIP 360 draft](https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki) explains that Shor's algorithm would let a capable quantum computer solve the math problem behind that lock far faster than ordinary methods. Whoever did that could sign a payment as if they were you, without your seed phrase or your device.
+
+If you want the background on how your words become keys, [What is a seed phrase?](/articles/what-is-a-seed-phrase/) walks through it.
+
+## Which coins would be at risk first?
+
+Coins whose public key is already visible on the blockchain. The [BIP 360 draft](https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki) calls these "long exposure" targets, because an attacker would have as long as the key stays visible to work on it. It lists three groups:
+
+1. **Early pay-to-public-key coins.** This older format writes the public key straight onto the chain. The draft gives Satoshi's coins and early CPU miners as examples.
+2. **Taproot addresses.** Addresses that start with bc1p. [CoinDesk](https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk) reports that Taproot outputs expose a public key on the blockchain right away.
+3. **Reused addresses.** Spending from an address usually reveals its public key. Coins still sitting there afterward sit behind a visible key.
+
+The draft adds that sharing an extended public key, often called an xpub, also reveals quantum-vulnerable key information.
+
+Addresses that start with 1, 3, or bc1q work differently. Only a scrambled version of the key, called a hash, is public until you spend. That is why [bitcoin.org](https://bitcoin.org/en/protect-your-privacy) already tells people to use a new address each time they receive a payment, for privacy reasons.
+
+<Figure
+  src="/diagrams/is-bitcoin-quantum-safe-exposure.svg"
+  width={440}
+  height={860}
+  alt="Two groups of Bitcoin coins. Key already visible: early pay-to-public-key coins, Taproot addresses starting with bc1p, reused addresses that were spent from and still hold coins, and any shared xpub. Key hidden until you spend: addresses starting with 1, 3, or bc1q that have never been spent from. A note says hidden is not quantum-proof, because most spends reveal the key while the payment waits to be confirmed."
+  caption="Visible keys are the first worry. Hidden keys buy time, not immunity."
+/>
+
+Hidden is not the same as safe forever. The same draft says most Bitcoin transactions reveal the public key when spending, so a fast enough quantum computer might attack a payment in the short window before it is confirmed. Full protection, the authors write, may require post-quantum signatures in Bitcoin.
+
+## Is anyone fixing this?
+
+Yes, slowly and in public, but Bitcoin's own fix is still only a draft. Outside crypto, the groundwork is years old. [NIST](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards) started choosing quantum-resistant algorithms in 2015 and finalized its first three post-quantum standards, FIPS 203, 204, and 205, on Aug. 13, 2024.
+
+NIST's final transition plan, [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final), says quantum-vulnerable signature methods, including ECDSA, will be deprecated after 2030 and disallowed under NIST standards after 2035. Those dates govern NIST standards, not Bitcoin. They show where the rest of the digital world is heading.
+
+Inside Bitcoin, [BIP 360](https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki) proposes a new kind of output without the exposed Taproot key path. Its status is Draft. Its authors describe it as a first step against long-exposure attacks, not full protection. [CoinDesk](https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk) reports that holders would have to move coins into it to get that protection, and that Bitcoin has no date yet for post-quantum security.
+
+<Figure
+  src="/diagrams/is-bitcoin-quantum-safe-timeline.svg"
+  width={440}
+  height={900}
+  alt="A timeline: in 2015 NIST starts choosing quantum-resistant algorithms; in August 2024 it finalizes three post-quantum standards; in October 2026 it publishes its final transition plan; on December 2, 2026 US agencies and nine tech companies urge faster migration; after 2030 NIST deprecates ECDSA and other quantum-vulnerable signatures; after 2035 it disallows them. Bitcoin's fix is still a draft proposal with no activation date."
+  caption="The deadlines are years away, and Bitcoin's own upgrade has not been adopted."
+/>
+
+CoinDesk's report also quotes CoinShares' James Butterfill: the difficult part is likely to be "governance and migration rather than an absence of technical solutions."
+
+## What should a beginner do right now?
+
+Mostly, keep doing the basics well, and know who holds your keys. Nothing in this week's statements asks individual holders to act. A few calm checks still help:
+
+1. **Know who holds the keys.** If an exchange or app holds your crypto, the [SEC](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0) says that third-party custodian manages and controls access to the private keys. Any upgrade would be partly that company's job. [Cold wallet vs hot wallet](/articles/cold-wallet-vs-hot-wallet/) explains the trade-offs.
+2. **If you hold your own keys, avoid reusing addresses.** That is long-standing [bitcoin.org](https://bitcoin.org/en/protect-your-privacy) privacy advice, and it also keeps public keys off the chain until you spend. Moving coins costs a network fee, and every transfer is a chance to make an address mistake, so slow is better than rushed.
+3. **Keep your seed phrase backup safe.** Under the BIP 360 draft, holders would have to move coins to get the new protection. Moving coins you hold yourself takes your keys, and the [SEC](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0) says a seed phrase lets you restore a wallet if you lose it or its hardware is damaged. [How to back up a seed phrase](/articles/how-to-back-up-a-seed-phrase/) covers the routine.
+4. **Do not hand your words to anyone offering a "quantum upgrade."** The [Canadian Anti-Fraud Centre](https://fcnb.ca/en/news-alerts/cafc-bulletin-cryptocurrency-wallet-fraud) says a government agency, financial institution, wallet provider, or legitimate support service will not ask you to send your recovery phrase. It also warns never to transfer crypto to a wallet provided by someone who contacts you.
+
+A scary headline does not change that rule. If a message says your coins must be "quantum-proofed" today, treat it like any other pressure pitch. [Crypto scams to avoid](/articles/crypto-scams-to-avoid/) shows the common patterns.
+
+## What should you read next?
+
+Wallets and security, if you want to understand where your keys live before the next headline. That is the next stop on the [start-here path](/start-here/) after buying basics, and the [Trending Explained](/pillars/trending-explained/) hub collects news explainers like this one.
+
+<p class="next-step"><a href="/pillars/wallets-and-security/">Next: wallets and security</a></p>
+
+## A note on advice
+
+This page is general education, not financial advice. It is not a recommendation to buy, sell, hold, or move any asset, or to use any wallet, exchange, or service. Security research changes quickly, so check the primary sources linked above for updates. The [full disclaimer](/disclaimer/) explains the limit.

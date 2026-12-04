@@ -27,6 +27,34 @@ Sources:
 - Is my device safe to use? (Trezor): https://trezor.io/support/troubleshooting/device-issues/is-my-device-safe-to-use
 - Choosing the right network when sending or receiving crypto (Trezor): https://trezor.io/guides/sending-receiving-staking-funds/moving-funds-from-exchanges/choosing-the-right-network-when-sending-or-receiving-crypto
 
+## Is Bitcoin quantum safe? This week's encryption warning, explained
+
+https://satsplain.com/articles/is-bitcoin-quantum-safe/
+
+US agencies and big tech urged a faster move to post-quantum encryption. What they said, what it means for Bitcoin keys, and what a beginner can check.
+
+Key takeaways:
+
+- On Dec. 2, 2026, three US government offices said AI companies had disclosed discoveries affecting some cryptography in use, and that the advances are not an immediate and widespread threat.
+- The statement named no algorithm. Nothing made public shows Bitcoin's security has been broken.
+- Bitcoin's signatures rest on elliptic-curve math. A large enough quantum computer could, in theory, work out a private key from a visible public key.
+- Coins whose public key is already on the blockchain are the ones a future attacker would look at first. A Bitcoin fix exists only as a draft proposal.
+- No real upgrade needs your seed phrase. Anyone who asks for it is not helping you.
+
+Sources:
+
+- Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (Office of the National Cyber Director, NSA, and CISA): https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
+- NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (National Security Agency): https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+- Joint statement on transition to post-quantum cryptography (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle (posted by Anthropic)): https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+- NIST Releases First 3 Finalized Post-Quantum Encryption Standards (National Institute of Standards and Technology): https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards
+- NIST IR 8547: Transition to Post-Quantum Cryptography Standards (National Institute of Standards and Technology): https://csrc.nist.gov/pubs/ir/8547/final
+- BIP 340: Schnorr Signatures for secp256k1 (bitcoin/bips on GitHub): https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki
+- BIP 360: Pay-to-Merkle-Root (P2MR), draft (bitcoin/bips on GitHub): https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki
+- Crypto Asset Custody Basics for Retail Investors (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
+- Protect your privacy (bitcoin.org): https://bitcoin.org/en/protect-your-privacy
+- CAFC Bulletin: Cryptocurrency Wallet Fraud (Canadian Anti-Fraud Centre, posted by the New Brunswick Financial and Consumer Services Commission): https://fcnb.ca/en/news-alerts/cafc-bulletin-cryptocurrency-wallet-fraud
+- Bitcoin slid on a cryptography warning that never said which systems were at risk (CoinDesk): https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk
+
 ## What is a seed phrase? The words that control your crypto
 
 https://satsplain.com/articles/what-is-a-seed-phrase/

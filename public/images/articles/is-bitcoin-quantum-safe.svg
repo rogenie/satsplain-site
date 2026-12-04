@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img">
+  <title>A private key, a public key, and the one-way lock between them</title>
+  <desc>A private key on the left points one way through a padlock to a public key on the right. A dashed arrow going back from the public key to the private key is marked with a question mark, because Bitcoin's safety rests on that reverse step being impractical today.</desc>
+  <rect width="800" height="450" rx="28" fill="#FAF8F3"/>
+  <rect width="800" height="10" fill="#2A9D8F"/>
+  <text x="40" y="62" fill="#14213D" font-family="Georgia, serif" font-size="30">Is Bitcoin quantum safe?</text>
+  <text x="40" y="96" fill="#475569" font-family="Georgia, serif" font-size="17">The whole question is one arrow: can anyone walk it backward?</text>
+  <g>
+    <rect x="40" y="140" width="220" height="200" rx="18" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <circle cx="150" cy="210" r="34" fill="#F2A541" stroke="#14213D" stroke-width="2.5"/>
+    <circle cx="140" cy="210" r="11" fill="none" stroke="#14213D" stroke-width="4"/>
+    <path d="M151 210 h24 m-7 0 v11 m-9 -11 v8" fill="none" stroke="#14213D" stroke-width="4" stroke-linecap="round"/>
+    <text x="70" y="286" fill="#14213D" font-family="Georgia, serif" font-size="22">Private key</text>
+    <text x="70" y="312" fill="#475569" font-family="Georgia, serif" font-size="15">Secret. Signs payments.</text>
+  </g>
+  <g>
+    <path d="M272 220 H520" stroke="#2A9D8F" stroke-width="6" stroke-linecap="round"/>
+    <path d="M506 206 L524 220 L506 234" fill="none" stroke="#2A9D8F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="370" y="176" width="60" height="50" rx="8" fill="#14213D"/>
+    <path d="M382 176 v-14 a18 18 0 0 1 36 0 v14" fill="none" stroke="#14213D" stroke-width="7"/>
+    <circle cx="400" cy="198" r="6" fill="#FAF8F3"/>
+    <text x="300" y="252" fill="#14213D" font-family="Georgia, serif" font-size="15">easy one way</text>
+    <path d="M520 286 H280" stroke="#C2410C" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/>
+    <path d="M294 274 L278 286 L294 298" fill="none" stroke="#C2410C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="400" cy="286" r="18" fill="#FAF8F3" stroke="#C2410C" stroke-width="3"/>
+    <text x="393" y="294" fill="#C2410C" font-family="Georgia, serif" font-size="22">?</text>
+    <text x="300" y="328" fill="#C2410C" font-family="Georgia, serif" font-size="15">backward: impractical today</text>
+  </g>
+  <g>
+    <rect x="540" y="140" width="220" height="200" rx="18" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <circle cx="650" cy="210" r="34" fill="#2A9D8F" stroke="#14213D" stroke-width="2.5"/>
+    <path d="M632 210 h36 M650 192 v36" stroke="#FAF8F3" stroke-width="5" stroke-linecap="round"/>
+    <text x="570" y="286" fill="#14213D" font-family="Georgia, serif" font-size="22">Public key</text>
+    <text x="570" y="312" fill="#475569" font-family="Georgia, serif" font-size="15">Shared. Checks signatures.</text>
+  </g>
+  <text x="40" y="420" fill="#475569" font-family="Georgia, serif" font-size="15">Sources: SEC custody bulletin; Bitcoin BIP 340 and BIP 360.</text>
+</svg>
