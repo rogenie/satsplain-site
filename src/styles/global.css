@@ -761,3 +761,49 @@ th { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; colo
 
 .amazon-link .paid-label { font-size: 0.85em; color: var(--muted, #475569); }
 .wallet-buying-note { font-size: 0.9em; color: var(--muted, #475569); }
+
+.product-picks {
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  border: 2px solid var(--navy);
+  border-radius: 16px;
+  background: var(--surface);
+}
+.product-picks > h3 { margin: 0 0 0.5rem; font-family: inherit; font-size: 1.3rem; font-weight: 800; color: var(--heading); }
+.product-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  margin-top: 1rem;
+}
+.product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+}
+.product-card p { margin: 0; }
+.product-name { font-weight: 800; color: var(--heading); font-size: 1.05rem; }
+.product-blurb { flex: 1; font-size: 0.95rem; }
+.product-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  background: var(--navy);
+  color: #faf8f3;
+  font-weight: 800;
+  text-align: center;
+  line-height: 1.25;
+  text-decoration: none;
+  border: 2px solid var(--navy);
+}
+.product-button:hover { background: #1f2f55; color: #fff; text-decoration: none; }
+.product-button:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+:root[data-theme="dark"] .product-button { background: var(--amber); color: var(--amber-ink); border-color: var(--amber); }
+.product-card .paid-label { font-size: 0.8rem; color: var(--muted); }

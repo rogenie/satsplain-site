@@ -1,12 +1,14 @@
 ---
 /**
  * An Amazon affiliate link. Use only through this component, never a raw amazon.com URL.
+ * variant="inline" (default) is a text link. variant="card" is a product card with a
+ * button, for the approved hardware wallets (name and blurb come from amazon.approvedProducts).
  * Rules (enforced by scripts/check-articles.mjs and explained in docs/copy-style.md):
  * - kind "book": any pillar except Trending Explained.
  * - kind "hardware-wallet": only ASINs in amazon.approvedProducts, only in the
- *   wallets-and-security and buying-and-apps pillars. The disclosure needs the `wallets` prop.
+ *   wallets-and-security and buying-and-apps pillars, with <AffiliateDisclosure subject="Amazon" wallets />.
  * - Never a seed-phrase plate, steel backup, or any product that competes with the Safety Kit.
- * - Place <AffiliateDisclosure subject="Amazon" /> before the first AmazonLink.
+ * - No prices: Amazon prices change, so the button says "Check price on Amazon".
  */
 import { amazon } from '../data/site';
 
@@ -14,17 +16,26 @@ interface Props {
   asin: string;
   title: string;
   kind: 'book' | 'hardware-wallet';
+  variant?: 'inline' | 'card';
 }
 
-const { asin, title } = Astro.props;
+const { asin, title, variant = 'inline' } = Astro.props;
 const href = `https://www.amazon.com/dp/${asin}/?tag=${encodeURIComponent(amazon.tag)}`;
+const product = amazon.approvedProducts.find((item) => item.asin === asin);
 ---
-{amazon.enabled ? (
-  <>
-    <a class="amazon-link" href={href} rel="sponsored nofollow noopener" target="_blank">
-      {title}<span class="paid-label"> (paid link)</span>
-    </a>
-  </>
-) : (
+{!amazon.enabled ? (
   <cite>{title}</cite>
+) : variant === 'card' ? (
+  <div class="product-card">
+    <p class="product-name">{title}</p>
+    {product?.blurb && <p class="product-blurb">{product.blurb}</p>}
+    <a class="product-button" href={href} rel="sponsored nofollow noopener" target="_blank">
+      Check price on Amazon
+    </a>
+    <p class="paid-label">Paid link. Check that “Sold by” names the maker.</p>
+  </div>
+) : (
+  <a class="amazon-link" href={href} rel="sponsored nofollow noopener" target="_blank">
+    {title}<span class="paid-label"> (paid link)</span>
+  </a>
 )}
