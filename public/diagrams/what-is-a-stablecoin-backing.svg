@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="700" viewBox="0 0 440 700" role="img">
+  <title>What the GENIUS Act requires behind each payment stablecoin</title>
+  <desc>For every dollar of payment stablecoins, at least one dollar of reserves in cash, insured deposits, Treasury bills maturing in 93 days or less, repos, or government money market funds. Reserves published monthly and examined by an accounting firm. No interest for holding. Not FDIC-insured. Rules take effect January 18, 2027.</desc>
+  <rect width="440" height="700" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#2A9D8F"/>
+  <text x="28" y="48" fill="#14213D" font-family="Georgia, serif" font-size="25">Behind each $1 token</text>
+  <text x="28" y="76" fill="#475569" font-family="Georgia, serif" font-size="15">What the GENIUS Act requires of issuers</text>
+  <g font-family="Georgia, serif" fill="#0F172A">
+    <rect x="28" y="100" width="384" height="190" rx="16" fill="#FFFFFF" stroke="#14213D"/>
+    <text x="48" y="132" font-size="18" fill="#14213D">At least $1 of reserves for $1 issued</text>
+    <circle cx="56" cy="164" r="6" fill="#2A9D8F"/><text x="72" y="169" font-size="15">US coins and currency</text>
+    <circle cx="56" cy="194" r="6" fill="#2A9D8F"/><text x="72" y="199" font-size="15">Deposits at insured banks</text>
+    <circle cx="56" cy="224" r="6" fill="#2A9D8F"/><text x="72" y="229" font-size="15">Treasury bills, 93 days or less</text>
+    <circle cx="56" cy="254" r="6" fill="#2A9D8F"/><text x="72" y="259" font-size="15">Repos, government money funds</text>
+    <rect x="28" y="306" width="384" height="96" rx="16" fill="#FFFFFF" stroke="#14213D"/>
+    <text x="48" y="340" font-size="18" fill="#14213D">Shown every month</text>
+    <text x="48" y="366" font-size="15" fill="#475569">Reserve mix posted on the issuer's site,</text>
+    <text x="48" y="388" font-size="15" fill="#475569">examined by an accounting firm.</text>
+    <rect x="28" y="418" width="384" height="96" rx="16" fill="#FFFFFF" stroke="#14213D"/>
+    <text x="48" y="452" font-size="18" fill="#14213D">No interest for holding</text>
+    <text x="48" y="478" font-size="15" fill="#475569">The issuer may not pay you just</text>
+    <text x="48" y="500" font-size="15" fill="#475569">for keeping the coin.</text>
+    <rect x="28" y="530" width="384" height="96" rx="16" fill="#FFF1EA" stroke="#C2410C"/>
+    <text x="48" y="564" font-size="18" fill="#C2410C">Not FDIC-insured</text>
+    <text x="48" y="590" font-size="15" fill="#475569">Calling it insured or government-backed</text>
+    <text x="48" y="612" font-size="15" fill="#475569">is unlawful under the Act.</text>
+    <text x="28" y="664" font-size="15" fill="#14213D">Takes effect January 18, 2027.</text>
+  </g>
+</svg>

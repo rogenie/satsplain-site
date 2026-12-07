@@ -1,0 +1,185 @@
+---
+title: "What is a stablecoin? How the $1 backing works"
+description: "A stablecoin is a crypto token meant to stay at $1 because an issuer holds reserves and promises to swap it back. What backs it, and what it is not."
+slug: what-is-a-stablecoin
+pillar: crypto-basics
+tags:
+  - stablecoins
+  - beginners
+  - basics
+publishDate: 2026-12-07
+updatedDate: 2026-12-07
+author: Satsplain Research Desk
+readingLevel: beginner
+featuredImage: "/images/articles/what-is-a-stablecoin.svg"
+featuredImageAlt: "A gold token marked one dollar on the left, and a stack of reserves on the right: cash, insured bank deposits, and short-term Treasury bills, joined by arrows labeled mint and redeem."
+featuredImageWidth: 800
+featuredImageHeight: 450
+keyTakeaways:
+  - "A stablecoin is a crypto token designed to stay worth $1 because its issuer holds reserves and promises to swap each token back for a dollar."
+  - "Under the GENIUS Act, which takes effect January 18, 2027, payment stablecoin issuers must hold at least $1 of cash, insured deposits, or short-term Treasuries per token and publish the reserve mix monthly."
+  - "Stablecoins are not FDIC-insured, and most people can only sell them on a market, where the price can slip. USDC traded as low as 86 cents in March 2023."
+faq:
+  - question: "Are stablecoins FDIC insured?"
+    answer: "No. The GENIUS Act says payment stablecoins are not subject to FDIC deposit insurance and makes it unlawful to represent them as federally insured or backed by the US government. The Congressional Research Service summary says they are not federally insured."
+  - question: "Can a stablecoin lose its value?"
+    answer: "Its market price can drop below $1. A Federal Reserve note says USDC traded as low as 86 cents in March 2023, after Circle could not withdraw $3.3 billion of reserves from Silicon Valley Bank. It fully recovered once redemptions resumed on March 13."
+  - question: "How do stablecoins keep their value?"
+    answer: "The issuer holds reserves and swaps tokens for dollars one-for-one. The GENIUS Act requires at least $1 of permitted reserves, such as cash, insured deposits, and Treasury bills maturing in 93 days or less, for every $1 of payment stablecoins."
+  - question: "Do stablecoins pay interest?"
+    answer: "Not from the issuer, under the GENIUS Act. The Act bars permitted issuers from paying holders any form of interest or yield just for holding, using, or keeping a payment stablecoin."
+  - question: "Is a stablecoin the same as a dollar in the bank?"
+    answer: "No. A bank deposit can be FDIC-insured. A payment stablecoin cannot be. The Kansas City Fed compares stablecoins to a digital form of cash, and most people can only sell them on a market rather than redeem them with the issuer."
+sources:
+  - title: "What are stablecoins? A beginner's guide"
+    url: "https://www.kansascityfed.org/ten/what-are-stablecoins-a-beginners-guide/"
+    publisher: "Federal Reserve Bank of Kansas City, TEN magazine"
+    accessed: "2026-12-07"
+  - title: "Statement on Stablecoins"
+    url: "https://www.sec.gov/newsroom/speeches-statements/statement-stablecoins-040425"
+    publisher: "U.S. Securities and Exchange Commission, Division of Corporation Finance"
+    accessed: "2026-12-07"
+  - title: "S. 1582, GENIUS Act (bill text)"
+    url: "https://www.congress.gov/119/bills/s1582/BILLS-119s1582es.htm"
+    publisher: "Congress.gov"
+    accessed: "2026-12-07"
+  - title: "Stablecoin Legislation: An Overview of S. 1582, GENIUS Act of 2025"
+    url: "https://www.congress.gov/crs_external_products/IN/PDF/IN12553/IN12553.1.pdf"
+    publisher: "Congressional Research Service"
+    accessed: "2026-12-07"
+  - title: "GENIUS Act Regulations: Final Rule (OCC Bulletin 2026-50)"
+    url: "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
+    publisher: "Office of the Comptroller of the Currency"
+    accessed: "2026-12-07"
+  - title: "OCC Advances U.S. Digital Asset Leadership with Final Rule to Implement GENIUS Act"
+    url: "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html"
+    publisher: "Office of the Comptroller of the Currency"
+    accessed: "2026-12-07"
+  - title: "Primary and Secondary Markets for Stablecoins"
+    url: "https://www.federalreserve.gov/econres/notes/feds-notes/primary-and-secondary-markets-for-stablecoins-20240223.html"
+    publisher: "Board of Governors of the Federal Reserve System, FEDS Notes"
+    accessed: "2026-12-07"
+  - title: "In the Shadow of Bank Runs: Lessons from the Silicon Valley Bank Failure and Its Impact on Stablecoins"
+    url: "https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html"
+    publisher: "Board of Governors of the Federal Reserve System, FEDS Notes"
+    accessed: "2026-12-07"
+  - title: "Digital assets"
+    url: "https://www.irs.gov/filing/digital-assets"
+    publisher: "Internal Revenue Service"
+    accessed: "2026-12-07"
+  - title: "Buy a Ledger on Amazon: How to Know It's Safe"
+    url: "https://www.ledger.com/academy/buying-a-ledger-from-a-third-party"
+    publisher: "Ledger Academy"
+    accessed: "2026-12-07"
+draft: false
+---
+
+import Figure from '../../components/Figure.astro';
+import WalletPicks from '../../components/WalletPicks.astro';
+
+You open a crypto app. Next to bitcoin, there is a coin that has been worth $1.00 all week.
+
+It does not move. That is the point of it.
+
+So what is it, and who is keeping it at a dollar? The [Kansas City Fed](https://www.kansascityfed.org/ten/what-are-stablecoins-a-beginners-guide/) says stablecoins are meant to be "stable," unlike most cryptocurrencies, and are typically backed one-for-one by highly liquid reserves. This page shows where that dollar comes from, and the two places it can slip.
+
+## What is a stablecoin?
+
+A stablecoin is a crypto token designed to hold a steady value, usually $1, because a company called the issuer holds reserves and promises to swap each token back for a dollar. The token lives on a blockchain like other crypto. The dollar sits with the issuer.
+
+The [SEC's 2025 staff statement](https://www.sec.gov/newsroom/speeches-statements/statement-stablecoins-040425) describes the dollar-backed kind this way: the issuer mints and redeems tokens one-for-one with US dollars, and the reserve holds low-risk, readily liquid assets so it can pay every redemption on demand.
+
+That statement is a staff view. It says itself that it has no legal force. It also leaves out algorithmic stablecoins and stablecoins that pay yield.
+
+Bitcoin has no issuer and no reserve. If that difference is new, [What is Bitcoin?](/articles/what-is-bitcoin/) covers the other side.
+
+## How does a stablecoin keep its value at $1?
+
+Through a reserve and a swap: for every token in circulation, the issuer is supposed to hold at least a dollar of safe assets and trade them back on request. When the market price drifts, the issuer's direct customers can trade the gap, which a [Fed note](https://www.federalreserve.gov/econres/notes/feds-notes/primary-and-secondary-markets-for-stablecoins-20240223.html) calls arbitrage.
+
+The new US law spells out the reserve. The [GENIUS Act](https://www.congress.gov/119/bills/s1582/BILLS-119s1582es.htm) requires payment stablecoin issuers to keep reserves on at least a one-to-one basis, limited to:
+
+- US coins and currency.
+- Deposits at insured banks and credit unions.
+- Treasury bills, notes, or bonds with 93 days or less left to maturity.
+- Overnight repurchase agreements and government money market funds.
+
+Issuers must publish the monthly makeup of their reserves on their website. A registered public accounting firm examines those reports each month. The same text bars issuers from paying holders interest just for holding the coin.
+
+<Figure
+  src="/diagrams/what-is-a-stablecoin-backing.svg"
+  width={440}
+  height={700}
+  alt="Four boxes listing what the GENIUS Act requires behind each payment stablecoin: at least one dollar of cash, insured deposits, short-term Treasury bills, or similar reserves; a monthly reserve report examined by an accounting firm; no interest for holding; and no FDIC insurance. A footer gives the January 18, 2027 start date."
+  caption="The reserve rules in the GENIUS Act text. Each line matches a sentence above."
+/>
+
+## When do the new stablecoin rules start?
+
+The GENIUS Act and the OCC rule that carries it out both take effect on January 18, 2027. The law was enacted on July 18, 2025, and the OCC, which charters national banks, finalized its main rule in October 2026.
+
+The [OCC's bulletin](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html) gives both dates. Its [October 21 news release](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html) says the rule sets standards for reserves, redemption, and risk management, and that anti-money-laundering rules will come in a separate rulemaking with the Treasury.
+
+A later deadline matters for apps. The [Act's text](https://www.congress.gov/119/bills/s1582/BILLS-119s1582es.htm) says that starting three years after enactment, a digital asset service provider may not offer or sell a payment stablecoin to people in the US unless a permitted issuer made it, with some exceptions.
+
+Until the effective date, a coin's label is not proof that it meets these rules.
+
+## Are stablecoins FDIC insured?
+
+No. A payment stablecoin is not a bank deposit, and the GENIUS Act says it cannot be covered by FDIC deposit insurance. It is also unlawful under the Act to tell people a stablecoin is federally insured or backed by the US government.
+
+The [Congressional Research Service](https://www.congress.gov/crs_external_products/IN/PDF/IN12553/IN12553.1.pdf) puts it in one line: payment stablecoins "are not securities or commodities and are not federally insured."
+
+What the law gives holders instead is a place in line. The same CRS summary says the bill gives stablecoin holders priority over all other claims against the issuer in bankruptcy. Priority is not a guarantee. It is a better seat if something goes wrong.
+
+If an app or a stranger says a stablecoin is "insured like a bank account," treat that as a red flag. The patterns are in [Crypto scams to avoid](/articles/crypto-scams-to-avoid/).
+
+## Can a stablecoin drop below $1?
+
+Yes, on the market. The $1 swap is often open only to approved customers, so most people sell to other traders, and that price can slip. In March 2023, USDC traded as low as 86 cents after its issuer could not reach part of its reserves.
+
+The [Federal Reserve's note on primary and secondary markets](https://www.federalreserve.gov/econres/notes/feds-notes/primary-and-secondary-markets-for-stablecoins-20240223.html) explains the two doors. Fiat-backed issuers tend to mint and burn only with institutional customers. Retail traders rely on secondary markets, mostly exchanges. The SEC statement describes the same setup: where only designated intermediaries can redeem, everyone else can buy and sell only on the secondary market.
+
+Here is what that looked like under stress. A [2025 Fed note on the Silicon Valley Bank failure](https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html) says Circle announced it could not withdraw $3.3 billion of USDC reserves from the bank. At the trough, USDC traded at 86 cents. It fully recovered once Circle began processing redemptions on Monday, March 13.
+
+Stable is the design. It is not a promise about the price on your screen at every minute.
+
+<Figure
+  src="/diagrams/what-is-a-stablecoin-two-prices.svg"
+  width={440}
+  height={660}
+  alt="Two doors to a stablecoin. Door one, the issuer, is often open only to approved customers and pays one dollar. Door two, the market, is where most people trade at whatever the next buyer pays. A red box notes that in March 2023 USDC fell to 86 cents on the market and recovered when redemptions resumed."
+  caption="Redemption at $1 and the price on an exchange are two different things, per the Fed notes cited above."
+/>
+
+## Where do you keep a stablecoin?
+
+In a crypto wallet, like any other token, either one a company runs for you or one you control with your own keys. The token is a blockchain asset. The [SEC statement](https://www.sec.gov/newsroom/speeches-statements/statement-stablecoins-040425) defines crypto assets as those generated, issued, or transferred using a blockchain.
+
+That means the same custody choice applies. An app can hold it. You can hold it. Each one fails differently, and [Cold wallet vs hot wallet](/articles/cold-wallet-vs-hot-wallet/) walks through how. If you hold it yourself, the [seed phrase](/articles/what-is-a-seed-phrase/) is what controls it.
+
+None of this needs a device. A free phone wallet, or leaving the coins with a regulated company, are both complete choices.
+
+If you do want a hardware wallet, [Ledger's buying guide](https://www.ledger.com/academy/buying-a-ledger-from-a-third-party) says to buy only from its official storefront or an authorized reseller, to check the "Sold by" line, and warns that unauthorized resellers also operate on Amazon.
+
+<WalletPicks />
+
+## Do you owe tax on stablecoins?
+
+Possibly, because the IRS treats stablecoins as digital assets, which are property, not currency. Selling, swapping, or spending one is a transaction you report, even when the price barely moved.
+
+The [IRS digital assets page](https://www.irs.gov/filing/digital-assets) lists stablecoins among its examples of digital assets says digital assets are property, not currency, for US tax purposes, and says to report digital asset transactions whether or not they result in a gain or loss. Our [Form 1099-DA guide](/articles/form-1099-da-explained/) covers the broker form, including its small-amount rule for certain stablecoin sales.
+
+Keep the date, amount, and dollar value of each trade. That is record-keeping, not tax advice.
+
+## What should you read next?
+
+How to buy any crypto, stablecoins included, without guessing. You now know what backs the coin. The next page covers the company, the fee, and the website you type in yourself.
+
+<p class="next-step"><a href="/articles/how-to-buy-crypto-safely/">Next: how to buy crypto safely for the first time</a></p>
+
+That is the next stop on the [start-here path](/start-here/).
+
+## A note on advice
+
+This page is general education, not financial advice. It is not a recommendation to buy, sell, or hold any stablecoin or other asset, and it does not rank issuers. Read the [full disclaimer](/disclaimer/).
