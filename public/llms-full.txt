@@ -10,7 +10,7 @@ US agencies and big tech urged a faster move to post-quantum encryption. What th
 
 Key takeaways:
 
-- On Dec. 2, 2026, three US government offices said AI companies had disclosed discoveries affecting some cryptography in use, and that the advances are not an immediate and widespread threat.
+- On Dec. 2, 2026, three US government offices said "SI companies" had disclosed discoveries affecting "some cryptography currently in use," and that the advances do not present an immediate and widespread threat.
 - The statement named no algorithm. Nothing made public shows Bitcoin's security has been broken.
 - Bitcoin's signatures rest on elliptic-curve math. A large enough quantum computer could, in theory, work out a private key from a visible public key.
 - Coins whose public key is already on the blockchain are the ones a future attacker would look at first. A Bitcoin fix exists only as a draft proposal.
@@ -100,7 +100,7 @@ Key takeaways:
 
 - A spot bitcoin ETF, as the SEC describes it, is a fund that holds bitcoin and sells you shares. You do not directly own the coins.
 - The fund's custodian holds the keys. You do not get a seed phrase, and you cannot send the bitcoin from a wallet of your own.
-- These products are often called ETFs, but the SEC says the spot versions are not registered as Investment Company Act ETFs.
+- These products are often called ETFs, but the SEC says the spot versions aren't registered under the Investment Company Act of 1940.
 - A sponsor fee reduces, over time, the amount of bitcoin each share represents. Coin holders do not pay that fee.
 - The SEC calls bitcoin highly speculative, including when you get exposure through one of these funds. This page does not pick a side.
 
@@ -220,6 +220,48 @@ Sources:
 - Securing your wallet (bitcoin.org): https://bitcoin.org/en/secure-your-wallet
 - Bitcoin FAQ (bitcoin.org): https://bitcoin.org/en/faq
 - Some things you need to know (bitcoin.org): https://bitcoin.org/en/you-need-to-know
+
+## What is a stablecoin? How the $1 backing works
+
+https://satsplain.com/articles/what-is-a-stablecoin/
+
+A stablecoin is a crypto token meant to stay at $1 because an issuer holds reserves and promises to swap it back. What backs it, and what it is not.
+
+Key takeaways:
+
+- A stablecoin is a crypto token designed to stay worth $1 because its issuer holds reserves and promises to swap each token back for a dollar.
+- Under the GENIUS Act, which takes effect January 18, 2027, payment stablecoin issuers must hold at least $1 of cash, insured deposits, or short-term Treasuries per token and publish the reserve mix monthly.
+- Stablecoins are not FDIC-insured, and most people can only sell them on a market, where the price can slip. USDC traded as low as 86 cents in March 2023.
+
+Common questions:
+
+Q: Are stablecoins FDIC insured?
+A: No. The GENIUS Act says payment stablecoins are not subject to FDIC deposit insurance and makes it unlawful to represent them as federally insured or backed by the US government. The Congressional Research Service summary says they are not federally insured.
+
+Q: Can a stablecoin lose its value?
+A: Its market price can drop below $1. A Federal Reserve note says USDC traded as low as 86 cents in March 2023, after Circle could not withdraw $3.3 billion of reserves from Silicon Valley Bank. It fully recovered once redemptions resumed on March 13.
+
+Q: How do stablecoins keep their value?
+A: The issuer holds reserves and swaps tokens for dollars one-for-one. The GENIUS Act requires at least $1 of permitted reserves, such as cash, insured deposits, and Treasury bills maturing in 93 days or less, for every $1 of payment stablecoins.
+
+Q: Do stablecoins pay interest?
+A: Not from the issuer, under the GENIUS Act. The Act bars permitted issuers from paying holders any form of interest or yield just for holding, using, or keeping a payment stablecoin.
+
+Q: Is a stablecoin the same as a dollar in the bank?
+A: No. A bank deposit can be FDIC-insured. A payment stablecoin cannot be. The Kansas City Fed compares stablecoins to a digital form of cash, and most people can only sell them on a market rather than redeem them with the issuer.
+
+Sources:
+
+- What are stablecoins? A beginner's guide (Federal Reserve Bank of Kansas City, TEN magazine): https://www.kansascityfed.org/ten/what-are-stablecoins-a-beginners-guide/
+- Statement on Stablecoins (U.S. Securities and Exchange Commission, Division of Corporation Finance): https://www.sec.gov/newsroom/speeches-statements/statement-stablecoins-040425
+- S. 1582, GENIUS Act (bill text) (Congress.gov): https://www.congress.gov/119/bills/s1582/BILLS-119s1582es.htm
+- Stablecoin Legislation: An Overview of S. 1582, GENIUS Act of 2025 (Congressional Research Service): https://www.congress.gov/crs_external_products/IN/PDF/IN12553/IN12553.1.pdf
+- GENIUS Act Regulations: Final Rule (OCC Bulletin 2026-50) (Office of the Comptroller of the Currency): https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html
+- OCC Advances U.S. Digital Asset Leadership with Final Rule to Implement GENIUS Act (Office of the Comptroller of the Currency): https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html
+- Primary and Secondary Markets for Stablecoins (Board of Governors of the Federal Reserve System, FEDS Notes): https://www.federalreserve.gov/econres/notes/feds-notes/primary-and-secondary-markets-for-stablecoins-20240223.html
+- In the Shadow of Bank Runs: Lessons from the Silicon Valley Bank Failure and Its Impact on Stablecoins (Board of Governors of the Federal Reserve System, FEDS Notes): https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html
+- Digital assets (Internal Revenue Service): https://www.irs.gov/filing/digital-assets
+- Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 
 ## Cold wallet vs hot wallet: is crypto safer offline?
 
