@@ -507,7 +507,7 @@ Yes, you can buy crypto on Cash App, PayPal and Venmo. The app holds it for you,
 
 Key takeaways:
 
-- When you buy crypto on Cash App, PayPal or Venmo, the company holds it for you in a pooled account until you withdraw it to a wallet you control.
+- When you buy crypto on Cash App, PayPal or Venmo, the company holds it for you until you withdraw it to a wallet you control. PayPal's terms say it pools customer coins and you do not own a specific coin.
 - None of the three treats a crypto balance as a bank deposit: each says it is not FDIC-insured, and PayPal and Cash App say SIPC does not cover it either.
 - All three let you send crypto to an outside wallet, but transfers cannot be reversed, carry a network fee, and must use the same network as the receiving wallet.
 
