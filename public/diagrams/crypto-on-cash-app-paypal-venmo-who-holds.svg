@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="660" viewBox="0 0 440 660" role="img">
+  <title>What you actually have when you buy crypto in Cash App, PayPal or Venmo</title>
+  <desc>Three facts from the apps' own terms: the company holds the coins, and PayPal pools them; the balance is not FDIC or SIPC protected; and you need to withdraw to a wallet you control to hold the keys yourself.</desc>
+  <rect width="440" height="660" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#F2A541"/>
+  <text x="28" y="48" fill="#14213D" font-family="Georgia, serif" font-size="25">What you own in the app</text>
+  <text x="28" y="76" fill="#475569" font-family="Georgia, serif" font-size="15">From the apps' own terms and disclosures</text>
+  <g font-family="Georgia, serif">
+    <rect x="28" y="100" width="384" height="160" rx="16" fill="#FFFFFF" stroke="#14213D"/>
+    <text x="48" y="134" font-size="19" fill="#14213D">1. The company holds it</text>
+    <text x="48" y="162" font-size="15" fill="#475569">PayPal pools customer coins in omnibus</text>
+    <text x="48" y="186" font-size="15" fill="#475569">accounts. You do not own a specific coin.</text>
+    <text x="48" y="210" font-size="15" fill="#475569">Cash App calls yours a "Hosted Balance."</text>
+    <text x="48" y="234" font-size="15" fill="#475569">Venmo's provider is PayPal Digital.</text>
+    <rect x="28" y="280" width="384" height="140" rx="16" fill="#FFF1EA" stroke="#C2410C"/>
+    <text x="48" y="314" font-size="19" fill="#C2410C">2. No FDIC or SIPC cover</text>
+    <text x="48" y="342" font-size="15" fill="#0F172A">All three say crypto balances are not</text>
+    <text x="48" y="366" font-size="15" fill="#0F172A">FDIC-insured. PayPal and Cash App add</text>
+    <text x="48" y="390" font-size="15" fill="#0F172A">that SIPC does not cover them either.</text>
+    <rect x="28" y="440" width="384" height="180" rx="16" fill="#FFFFFF" stroke="#14213D"/>
+    <text x="48" y="474" font-size="19" fill="#14213D">3. Your keys only after you withdraw</text>
+    <text x="48" y="502" font-size="15" fill="#475569">All three let you send crypto to an</text>
+    <text x="48" y="526" font-size="15" fill="#475569">outside wallet. Then you hold the keys,</text>
+    <text x="48" y="550" font-size="15" fill="#475569">and the seed phrase is your only backup.</text>
+    <rect x="48" y="568" width="190" height="36" rx="10" fill="#2A9D8F"/>
+    <text x="143" y="592" text-anchor="middle" font-size="15" fill="#FFFFFF">Your choice, not required</text>
+  </g>
+</svg>
