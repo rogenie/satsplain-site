@@ -499,3 +499,44 @@ Sources:
 - California Recovers Over $4.8 Million for Scam Victims of Major Crypto ATM Company CoinFlip (California Department of Financial Protection and Innovation): https://dfpi.ca.gov/press_release/california-recovers-over-4-8-million-for-scam-victims-of-major-crypto-atm-company-coinflip/
 - ReportFraud.ftc.gov (Federal Trade Commission): https://reportfraud.ftc.gov/
 
+## Crypto on Cash App, PayPal or Venmo: who holds it?
+
+https://satsplain.com/articles/crypto-on-cash-app-paypal-venmo/
+
+Yes, you can buy crypto on Cash App, PayPal and Venmo. The app holds it for you, it is not FDIC-insured, and you can move it to your own wallet.
+
+Key takeaways:
+
+- When you buy crypto on Cash App, PayPal or Venmo, the company holds it for you in a pooled account until you withdraw it to a wallet you control.
+- None of the three treats a crypto balance as a bank deposit: each says it is not FDIC-insured, and PayPal and Cash App say SIPC does not cover it either.
+- All three let you send crypto to an outside wallet, but transfers cannot be reversed, carry a network fee, and must use the same network as the receiving wallet.
+
+Common questions:
+
+Q: Can you buy crypto on Venmo?
+A: Yes. Venmo's crypto FAQ says US customers can buy, sell, transfer, and hold Bitcoin, Ethereum, Litecoin, Bitcoin Cash, Solana, and Chainlink, plus PayPal's stablecoin PYUSD. Purchases are limited to $20,000 a week, and since May 19, 2026 the service is provided by PayPal Digital, Inc., doing business as Venmo Digital.
+
+Q: Is it safe to buy crypto on PayPal?
+A: It depends on which risk you mean. PayPal's crypto terms say it pools customer coins in omnibus accounts, that you do not own a specific coin, and that crypto is not covered by FDIC or SIPC insurance. The SEC says that if a custodian is hacked, shuts down, or goes bankrupt, you may lose access to your crypto.
+
+Q: Can you transfer crypto from PayPal to a wallet?
+A: Yes. PayPal's terms allow sending crypto to an external wallet you own and control. Its help page caps weekly crypto transfers at $25,000 and says crypto transfers cannot be cancelled or reversed.
+
+Q: Does Cash App charge a fee to buy bitcoin?
+A: On market buys of under $2,000, yes. Cash App's fee page lists 2% for $1 to $499, 1.5% for $500 to $999, 0.9% for $1,000 to $1,999, and 0% from $2,000, plus a spread of 0% to 0.75%. Standard-speed withdrawals have no Cash App fee.
+
+Q: Is bitcoin on Cash App FDIC insured?
+A: No. Cash App's bitcoin disclosures say virtual currency holdings are not protected by the FDIC or SIPC.
+
+Sources:
+
+- PayPal Cryptocurrencies Terms and Conditions (PayPal): https://paypal.com/us/legalhub/cryptocurrencies-tnc
+- How do I transfer my crypto? (PayPal Help Center): https://www.paypal.com/us/cshelp/article/cryptocurrency-on-paypal-faq-help822
+- Cryptocurrency FAQ (Venmo Help Center): https://help.venmo.com/hc/en-us/articles/360063753053-Cryptocurrency-FAQ
+- Crypto Transfers (Venmo Help Center): https://help.venmo.com/hc/en-us/articles/16145303480595-Crypto-Transfers
+- Bitcoin and Stablecoin Disclosures (Cash App): https://cash.app/legal/us/en-us/bitcoin-disclosures
+- Bitcoin fees (Cash App): https://cash.app/bitcoin/fees
+- Stablecoins are now available on Cash App (Cash App): https://cash.app/press/cash-app-stablecoins-all-customers
+- Crypto Asset Custody Basics for Retail Investors (Investor Bulletin) (U.S. Securities and Exchange Commission, Investor.gov): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
+- Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
+

@@ -17,6 +17,7 @@ Satsplain is an independent research desk. Articles are researched and drafted w
 - [How to buy crypto safely for the first time](https://satsplain.com/articles/how-to-buy-crypto-safely/): How to buy crypto safely for the first time: check that the company is registered, read the real fee, and decide who holds the keys before you pay.
 - [What is Bitcoin? A plain‑English guide for beginners](https://satsplain.com/articles/what-is-bitcoin/): What is Bitcoin? A plain-English guide for beginners: what you actually hold, what a satoshi is, how a transfer works, and the risks regulators name.
 - [Crypto ATM scams: the phone script, and the one rule that stops it](https://satsplain.com/articles/crypto-atm-scams/): Someone says your money is in danger and sends you to a Bitcoin ATM. How the script works, who it targets, and what to do, from FBI and CFTC alerts.
+- [Crypto on Cash App, PayPal or Venmo: who holds it?](https://satsplain.com/articles/crypto-on-cash-app-paypal-venmo/): Yes, you can buy crypto on Cash App, PayPal and Venmo. The app holds it for you, it is not FDIC-insured, and you can move it to your own wallet.
 
 ## Site
 
