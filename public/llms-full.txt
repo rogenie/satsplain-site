@@ -48,6 +48,48 @@ Sources:
 - CAFC Bulletin: Cryptocurrency Wallet Fraud (Canadian Anti-Fraud Centre, posted by the New Brunswick Financial and Consumer Services Commission): https://fcnb.ca/en/news-alerts/cafc-bulletin-cryptocurrency-wallet-fraud
 - Bitcoin slid on a cryptography warning that never said which systems were at risk (CoinDesk): https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk
 
+## How to cash out crypto: sell first, then move the cash
+
+https://satsplain.com/articles/how-to-cash-out-crypto/
+
+Cashing out crypto is two steps: sell it for dollars in the app, then transfer the cash to your bank. What it costs, how long it takes, and the tax rule.
+
+Key takeaways:
+
+- To cash out crypto to a bank, you sell it for US dollars inside the app or exchange that holds it, then transfer that cash balance to your linked bank account; Coinbase says crypto other than USDC cannot be sold directly to your bank.
+- Speed is a choice: PayPal's standard bank transfer has no fee and typically takes 1 to 3 business days, while instant transfers take minutes and charge a fee.
+- Selling crypto for dollars is a reportable sale: the IRS says you recognize a capital gain or loss, and brokers report gross proceeds on Form 1099-DA for sales on or after Jan. 1, 2025.
+
+Common questions:
+
+Q: Can you cash out crypto directly to a bank account?
+A: Usually not in one step. Coinbase says you need a USD or USDC balance to cash out to a US bank and that other crypto cannot be directly sold to your bank, so you sell first and then transfer the dollars.
+
+Q: How long does it take to cash out crypto to a bank?
+A: It depends on the transfer speed you choose. PayPal says standard bank transfers typically complete in 1 to 3 business days with no fee, and instant transfers typically complete within minutes for a fee. Coinbase says its instant cashouts typically take about 30 minutes but can take up to 24 hours.
+
+Q: Do you pay taxes when you cash out crypto?
+A: Selling crypto for US dollars is a sale the IRS says you must report. You recognize a capital gain or loss equal to the difference between what you received and your basis, and it is short-term if you held the crypto one year or less and long-term if you held it more than one year.
+
+Q: Is moving crypto between my own wallets taxable?
+A: No. The IRS says transferring digital assets between wallets or accounts you own is a non-taxable event, except for any digital assets you use or that are withheld to pay a transaction fee.
+
+Q: Why do I have to pay a fee to withdraw my crypto?
+A: If a site says you must send a fee or taxes before you can withdraw, treat it as a scam warning sign. The FBI says victims of crypto investment schemes are told to pay a fee or taxes to withdraw, and advises not to pay any additional fees or taxes to withdraw your money.
+
+Sources:
+
+- Sell crypto and cash out your balance (Coinbase Help): https://help.coinbase.com/en/coinbase/trading-and-funding/buying-selling-or-converting-crypto/how-do-i-sell-or-cash-out-my-digital-currency
+- Instant cashouts (Coinbase Help): https://help.coinbase.com/en/coinbase/getting-started/add-a-payment-method/instant-cashout
+- How to Withdraw Funds from Your PayPal Account (PayPal Help Center): https://www.paypal.com/us/cshelp/article/how-long-does-it-take-to-transfer-money-faq1189
+- PayPal Cryptocurrencies Terms and Conditions (PayPal): https://paypal.com/us/legalhub/cryptocurrencies-tnc
+- Bitcoin fees (Cash App): https://cash.app/bitcoin/fees
+- Digital assets (Internal Revenue Service): https://www.irs.gov/filing/digital-assets
+- Frequently asked questions on digital asset transactions (Internal Revenue Service): https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-digital-asset-transactions
+- What To Know About Cryptocurrency and Scams (Federal Trade Commission, Consumer Advice): https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-scams
+- The FBI Warns of a Spike in Cryptocurrency Investment Schemes (I-031423-PSA) (FBI Internet Crime Complaint Center): https://www.ic3.gov/PSA/2023/psa230314
+- Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
+
 ## What is a seed phrase? The words that control your crypto
 
 https://satsplain.com/articles/what-is-a-seed-phrase/

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="640" viewBox="0 0 440 640" role="img">
+  <title>Four steps to cash out crypto to a bank account</title>
+  <desc>Step one, sell the crypto for US dollars in the app. Step two, pick standard or instant transfer to your linked bank or card. Step three, read the fee and the price on the confirm screen before it expires. Step four, save the date, the amount and the dollar value for taxes.</desc>
+  <rect width="440" height="640" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#2A9D8F"/>
+  <text x="28" y="48" fill="#14213D" font-family="Georgia, serif" font-size="25">From coins to your bank</text>
+  <text x="28" y="76" fill="#475569" font-family="Georgia, serif" font-size="15">Four steps inside the app you bought with</text>
+  <g font-family="Georgia, serif">
+    <circle cx="58" cy="132" r="22" fill="#14213D"/><text x="58" y="139" text-anchor="middle" font-size="19" fill="#FFFFFF">1</text>
+    <text x="96" y="128" font-size="19" fill="#14213D">Sell for US dollars</text>
+    <text x="96" y="152" font-size="15" fill="#475569">Most crypto cannot go straight</text>
+    <text x="96" y="174" font-size="15" fill="#475569">to a bank. It becomes cash first.</text>
+    <circle cx="58" cy="252" r="22" fill="#14213D"/><text x="58" y="259" text-anchor="middle" font-size="19" fill="#FFFFFF">2</text>
+    <text x="96" y="248" font-size="19" fill="#14213D">Pick the speed</text>
+    <text x="96" y="272" font-size="15" fill="#475569">Standard: no fee at PayPal, 1 to 3</text>
+    <text x="96" y="294" font-size="15" fill="#475569">business days. Instant: minutes, a fee.</text>
+    <circle cx="58" cy="372" r="22" fill="#14213D"/><text x="58" y="379" text-anchor="middle" font-size="19" fill="#FFFFFF">3</text>
+    <text x="96" y="368" font-size="19" fill="#14213D">Read the confirm screen</text>
+    <text x="96" y="392" font-size="15" fill="#475569">The fee, the spread and a price</text>
+    <text x="96" y="414" font-size="15" fill="#475569">that is only valid for a short time.</text>
+    <circle cx="58" cy="492" r="22" fill="#14213D"/><text x="58" y="499" text-anchor="middle" font-size="19" fill="#FFFFFF">4</text>
+    <text x="96" y="488" font-size="19" fill="#14213D">Save the record</text>
+    <text x="96" y="512" font-size="15" fill="#475569">Date, amount, dollar value. The sale</text>
+    <text x="96" y="534" font-size="15" fill="#475569">goes on your tax return.</text>
+    <rect x="28" y="566" width="384" height="52" rx="16" fill="#E6F4F1" stroke="#2A9D8F"/>
+    <text x="220" y="598" text-anchor="middle" font-size="16" fill="#14213D">A real platform takes its fee from the sale.</text>
+  </g>
+</svg>
