@@ -1,0 +1,203 @@
+---
+title: "What is a crypto wallet address? Check the middle too"
+description: "A wallet address is a public string that tells a blockchain where to send coins. Checksums catch typos, not lookalikes, and sends typically can't be reversed."
+slug: what-is-a-crypto-wallet-address
+pillar: crypto-basics
+tags:
+  - wallets
+  - sending
+  - scams
+  - beginners
+publishDate: 2026-12-14
+updatedDate: 2026-12-14
+author: Satsplain Research Desk
+readingLevel: beginner
+featuredImage: "/images/articles/what-is-a-crypto-wallet-address.svg"
+featuredImageAlt: "Two crypto addresses stacked on top of each other. Their first characters and last characters match, highlighted in teal, while the middle characters differ, highlighted in orange. A label says the real address is on top and a lookalike is below, and a note says to check the middle too."
+featuredImageWidth: 800
+featuredImageHeight: 450
+keyTakeaways:
+  - "A crypto wallet address is a public string of letters and numbers, like an account number, that tells a blockchain where to send coins; you can share it, but the FTC says crypto payments typically are not reversible."
+  - "Bitcoin's bc1 addresses carry a checksum that catches any mistake in up to 4 characters, so the bigger risk is a valid address that belongs to someone else, such as a lookalike planted in your transaction history."
+  - "Before you send: get the address fresh from the recipient, check every character including the middle, match the network, and consider a small test send first."
+howTo:
+  name: "How to check a crypto wallet address before you send"
+  description: "Five checks before you send crypto: a fresh address, every character, the network, a small test, and a second look at addresses strangers give you."
+  steps:
+    - name: "Get the address fresh"
+      text: "Copy it from the recipient or from the receive screen of the account it belongs to, not from your transaction history."
+    - name: "Check every character"
+      text: "Compare the start, the end and the middle. Lookalike addresses usually match the start and the end."
+    - name: "Match the network"
+      text: "Send on the network the receiving account names. Coinbase says it cannot recover funds sent on the wrong network."
+    - name: "Send a small test first"
+      text: "For a large amount, send a small amount and confirm it arrived. You pay the network fee twice."
+    - name: "Question addresses from strangers"
+      text: "If someone you do not know gave you the address or a QR code, stop and check who they are before you pay."
+faq:
+  - question: "Is it safe to share my crypto wallet address?"
+    answer: "An address lets people send crypto to you. Spending needs your private key, and ethereum.org says you cannot derive a private key from public keys. Your seed phrase is the secret; the address is not."
+  - question: "Can a crypto transaction be reversed?"
+    answer: "Usually not. The FTC says cryptocurrency payments typically are not reversible and that you can usually only get your money back if the person you paid sends it back. The CFTC says a transfer to an address cannot be reversed, no matter how large the value."
+  - question: "What happens if you send crypto to the wrong address?"
+    answer: "If the address is valid, the coins go to whoever controls it, and you can usually only get them back if that person returns them. Coinbase says it cannot recover funds sent on the wrong network."
+  - question: "What is address poisoning in crypto?"
+    answer: "A scammer creates an address whose first and last characters match one you have used, then sends a zero-value or tiny transaction so it shows up in your history. They hope you copy it by mistake next time. Trezor and MetaMask say not to copy addresses from your transaction history."
+sources:
+  - title: "What To Know About Cryptocurrency and Scams"
+    url: "https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams"
+    publisher: "Federal Trade Commission, Consumer Advice"
+    accessed: "2026-12-14"
+  - title: "Pause Before You Pay: Unusual Money Transfer Instructions May Signal Fraud"
+    url: "https://www.cftc.gov/sites/default/files/2026/08/PaymentMethodsAdvisory082026.pdf"
+    publisher: "Commodity Futures Trading Commission"
+    accessed: "2026-12-14"
+  - title: "Ethereum accounts"
+    url: "https://ethereum.org/developers/docs/accounts/"
+    publisher: "ethereum.org"
+    accessed: "2026-12-14"
+  - title: "BIP 173: Base32 address format for native v0-16 witness outputs"
+    url: "https://github.com/bitcoin/bips/blob/master/bip-0173.mediawiki"
+    publisher: "Bitcoin Improvement Proposals"
+    accessed: "2026-12-14"
+  - title: "ERC-55: Mixed-case checksum address encoding"
+    url: "https://github.com/ethereum/ercs/blob/master/ERCS/erc-55.md"
+    publisher: "Ethereum Request for Comments"
+    accessed: "2026-12-14"
+  - title: "What are address poisoning attacks and how to avoid them"
+    url: "https://trezor.io/support/a/address-poisoning-attacks"
+    publisher: "Trezor Support"
+    accessed: "2026-12-14"
+  - title: "Address poisoning scams"
+    url: "https://support.metamask.com/stay-safe/protect-yourself/wallet-and-hardware/address-poisoning-scams"
+    publisher: "MetaMask Help Center"
+    accessed: "2026-12-14"
+  - title: "Send and receive troubleshooting"
+    url: "https://help.coinbase.com/en/coinbase/trading-and-funding/cryptocurrency-trading-pairs/send-and-receive-troubleshooting"
+    publisher: "Coinbase Help"
+    accessed: "2026-12-14"
+  - title: "Best Practices To Securely Buy Your Ledger Signer"
+    url: "https://www.ledger.com/academy/buying-a-ledger-from-a-third-party"
+    publisher: "Ledger Academy"
+    accessed: "2026-12-14"
+draft: false
+---
+
+import Figure from '../../components/Figure.astro';
+import WalletPicks from '../../components/WalletPicks.astro';
+
+You tap Send. The app asks for an address.
+
+You paste a long string of letters and numbers. It looks right. The first few characters match. So do the last few.
+
+That is the moment this guide is about. The FTC's [crypto scams page](https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams) says "Cryptocurrency payments typically are not reversible." So the address is the one thing worth reading slowly. Here is what it is, what it protects you from, and what it does not.
+
+## What is a crypto wallet address?
+
+A crypto wallet address is a public string of letters and numbers that tells a blockchain where to send coins, much like an account number you can hand out. Anyone with your address can send you crypto. Nobody can spend from it with the address alone, because spending needs your private key, which stays secret.
+
+The FTC puts it simply: "A digital wallet has a wallet address, which is usually a long string of numbers and letters." See its [crypto basics page](https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams).
+
+Where does the string come from? On Ethereum, [ethereum.org](https://ethereum.org/developers/docs/accounts/) explains that an account is a pair of keys, one public and one private. "You get a public address for your account by taking the last 20 bytes of the Keccak-256 hash of the public key." A hash is a one-way math step.
+
+It also says "you cannot derive a private key from public keys," and "You need a private key to sign messages and transactions."
+
+So the address is safe to share. The secret is your private key and the seed phrase that backs it up. [What is a seed phrase?](/articles/what-is-a-seed-phrase/) explains why nobody should ever see that one.
+
+## What does a crypto wallet address look like?
+
+It depends on the network. A newer Bitcoin address usually starts with bc1 and uses only lowercase letters and digits. An Ethereum address starts with 0x followed by 40 characters of 0 to 9 and a to f, for 42 characters in all. Coins on different networks use different address formats.
+
+Here are real examples from the specifications. [BIP 173](https://github.com/bitcoin/bips/blob/master/bip-0173.mediawiki), the Bitcoin standard for bc1 addresses, lists this one:
+
+`bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4`
+
+The "bc" part says it is Bitcoin mainnet. The "1" is a separator. The last six characters are a checksum, a built-in error check.
+
+[ethereum.org](https://ethereum.org/developers/docs/accounts/) says an Ethereum account has "a 42-character address" and gives this example:
+
+`0x5e97870f263700f46aa00d967821199b9bc5a120`
+
+You may also see the same kind of address with some letters in capitals. That is not a typo. [ERC-55](https://github.com/ethereum/ercs/blob/master/ERCS/erc-55.md) uses the mix of upper and lower case as a checksum.
+
+<Figure
+  src="/diagrams/what-is-a-crypto-wallet-address-anatomy.svg"
+  width={440}
+  height={620}
+  alt="Two example addresses broken into parts. A Bitcoin bc1 address: bc means Bitcoin, 1 is a separator, the middle is the data, and the last six characters are a checksum. An Ethereum address: 0x, then 40 characters made from the last 20 bytes of a hash of the public key, with capital letters used as a checksum in ERC-55."
+  caption="The Bitcoin example is from BIP 173 and the Ethereum example is from ERC-55, both cited above."
+/>
+
+## Can a crypto transfer be reversed?
+
+Usually not. Once a transfer is confirmed, there is no bank to call and no chargeback button. The FTC says that once you pay with crypto, you can usually only get your money back if the person you paid sends it back. The CFTC says a transfer to an address cannot be reversed, no matter how large.
+
+The FTC's [crypto page](https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams) says: "Once you pay with cryptocurrency, you can usually only get your money back if the person you paid sends it back."
+
+The CFTC's [Pause Before You Pay advisory](https://www.cftc.gov/sites/default/files/2026/08/PaymentMethodsAdvisory082026.pdf) is blunter: "Your transfer to an address cannot be reversed, no matter how large the value being sent." It adds that "detecting the wallet owner's true identity can be difficult or even impossible."
+
+The network matters too. Coinbase's [send and receive troubleshooting page](https://help.coinbase.com/en/coinbase/trading-and-funding/cryptocurrency-trading-pairs/send-and-receive-troubleshooting) says: "If the transaction was sent on the incorrect network, Coinbase will not be able to recover the funds."
+
+Sent is not the same word as safe. The checks happen before you tap Send.
+
+## Does one wrong character send crypto to the wrong place?
+
+Usually not, because most modern addresses carry a checksum that makes a typo fail instead of sending. The checksum in a bc1 Bitcoin address catches any mistake in up to 4 characters. The real danger is a valid address that is not the one you meant, which no checksum can catch.
+
+[BIP 173](https://github.com/bitcoin/bips/blob/master/bip-0173.mediawiki) says its checksum detects "any error affecting at most 4 characters," with less than a 1 in 10<sup>9</sup> chance of missing larger errors. A wallet that checks it will refuse the address.
+
+For Ethereum, [ERC-55](https://github.com/ethereum/ercs/blob/master/ERCS/erc-55.md) says a mistyped mixed-case address has a 0.0247% chance of passing the check. That is about 1 in 4,000. It works only when the wallet reads the capital letters.
+
+But a checksum answers one question: is this a well-formed address? It cannot tell you whose address it is.
+
+A real address that belongs to a scammer passes every check. So does your friend's old address, or an address on the wrong network. That is the gap scammers use.
+
+## What is address poisoning?
+
+Address poisoning is a scam where someone makes a lookalike address and plants it in your transaction history, hoping you copy it next time. The lookalike usually matches the first and last characters of an address you have used. The scammer sends a zero-value or tiny transfer from it so it appears in your list.
+
+[MetaMask's help page](https://support.metamask.com/stay-safe/protect-yourself/wallet-and-hardware/address-poisoning-scams) says scammers use a "vanity" address generator to make an address that usually matches the start and end of yours or a contact's. They hope you will "inadvertently copy their address from your transaction history and paste it elsewhere." The planted transfer is often "a transfer of zero tokens."
+
+[Trezor's support page](https://trezor.io/support/a/address-poisoning-attacks) describes the same pattern: "fake 0-value transactions," sometimes worthless tokens that imitate popular ones like USDC, and lookalike addresses that are "easy to copy by mistake." Its advice is to "carefully check every character of the address."
+
+That is why this guide's headline says the middle. Matching the first four and last four characters is exactly what the lookalike is built to pass.
+
+<Figure
+  src="/diagrams/what-is-a-crypto-wallet-address-poisoning.svg"
+  width={440}
+  height={640}
+  alt="How address poisoning works in three steps. One, you send to a real address. Two, a scammer creates a lookalike with the same first and last characters and sends you a zero-value transfer so it appears in your history. Three, next time you copy from history and pick the lookalike by mistake. A footer says to get addresses fresh and check the middle characters."
+  caption="The pattern comes from the MetaMask and Trezor pages cited above."
+/>
+
+More scam patterns, and where to report them, are in [Crypto scams to avoid](/articles/crypto-scams-to-avoid/).
+
+## How do you send crypto to the right address?
+
+Get the address fresh from the person or account you are paying, check every character, send on the network the receiving account names, and send a small test first when the amount is large. If a stranger gave you the address or a QR code, stop: the CFTC says to treat an address you did not create with skepticism.
+
+1. **Get the address fresh.** Copy it from the recipient, or from the receive screen of your own account. [MetaMask](https://support.metamask.com/stay-safe/protect-yourself/wallet-and-hardware/address-poisoning-scams) and [Trezor](https://trezor.io/support/a/address-poisoning-attacks) both say not to copy addresses from your transaction history, even your own. MetaMask suggests saving addresses you use often as contacts.
+2. **Check every character.** Start, end and middle.
+3. **Match the network.** Use the network the receiving account names. Coinbase [cannot recover funds](https://help.coinbase.com/en/coinbase/trading-and-funding/cryptocurrency-trading-pairs/send-and-receive-troubleshooting) sent on the wrong one.
+4. **Send a small test first** for a large amount. Trezor notes this means paying the network fee twice.
+5. **Question addresses from strangers.** The CFTC's [advisory](https://www.cftc.gov/sites/default/files/2026/08/PaymentMethodsAdvisory082026.pdf) warns about "a specific crypto wallet address or QR code supplied by the scammer," and says: "If you have not created the crypto wallet address yourself and it has been provided to you, treat it with skepticism."
+
+Sending from a payment app? [Crypto on Cash App, PayPal or Venmo](/articles/crypto-on-cash-app-paypal-venmo/) covers which apps let you send to an outside address at all.
+
+A hardware wallet adds one more place to check. Trezor's advice is to verify the address on the device's own screen before you confirm. The device shows you what you are about to approve. It cannot tell you whether that address is the right person, so the five checks above still apply. [Cold wallet vs hot wallet](/articles/cold-wallet-vs-hot-wallet/) explains what a device does and does not protect.
+
+If you are deciding on one, [Ledger's buying guide](https://www.ledger.com/academy/buying-a-ledger-from-a-third-party) recommends buying from Ledger or an authorized reseller, using the "Sold by" information on the product page to check against its official list, and warns that unauthorized resellers operate on marketplaces including Amazon.
+
+<WalletPicks heading="Want to check addresses on a screen you control?" />
+
+## What should you read next?
+
+Learn the common crypto scam scripts, so an address or QR code from a stranger stands out the moment you see it. That guide covers the patterns the FTC and FBI see most, and where to report one.
+
+<p class="next-step"><a href="/articles/crypto-scams-to-avoid/">Next: crypto scams to avoid</a></p>
+
+That is part of the [start-here path](/start-here/).
+
+## A note on advice
+
+This page is general education, not financial advice. It is not a recommendation to buy, sell, or hold any crypto, and it does not rank or endorse any wallet, app, or exchange. Read the [full disclaimer](/disclaimer/).

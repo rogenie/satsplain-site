@@ -305,6 +305,44 @@ Sources:
 - Digital assets (Internal Revenue Service): https://www.irs.gov/filing/digital-assets
 - Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 
+## What is a crypto wallet address? Check the middle too
+
+https://satsplain.com/articles/what-is-a-crypto-wallet-address/
+
+A wallet address is a public string that tells a blockchain where to send coins. Checksums catch typos, not lookalikes, and sends typically can't be reversed.
+
+Key takeaways:
+
+- A crypto wallet address is a public string of letters and numbers, like an account number, that tells a blockchain where to send coins; you can share it, but the FTC says crypto payments typically are not reversible.
+- Bitcoin's bc1 addresses carry a checksum that catches any mistake in up to 4 characters, so the bigger risk is a valid address that belongs to someone else, such as a lookalike planted in your transaction history.
+- Before you send: get the address fresh from the recipient, check every character including the middle, match the network, and consider a small test send first.
+
+Common questions:
+
+Q: Is it safe to share my crypto wallet address?
+A: An address lets people send crypto to you. Spending needs your private key, and ethereum.org says you cannot derive a private key from public keys. Your seed phrase is the secret; the address is not.
+
+Q: Can a crypto transaction be reversed?
+A: Usually not. The FTC says cryptocurrency payments typically are not reversible and that you can usually only get your money back if the person you paid sends it back. The CFTC says a transfer to an address cannot be reversed, no matter how large the value.
+
+Q: What happens if you send crypto to the wrong address?
+A: If the address is valid, the coins go to whoever controls it, and you can usually only get them back if that person returns them. Coinbase says it cannot recover funds sent on the wrong network.
+
+Q: What is address poisoning in crypto?
+A: A scammer creates an address whose first and last characters match one you have used, then sends a zero-value or tiny transaction so it shows up in your history. They hope you copy it by mistake next time. Trezor and MetaMask say not to copy addresses from your transaction history.
+
+Sources:
+
+- What To Know About Cryptocurrency and Scams (Federal Trade Commission, Consumer Advice): https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams
+- Pause Before You Pay: Unusual Money Transfer Instructions May Signal Fraud (Commodity Futures Trading Commission): https://www.cftc.gov/sites/default/files/2026/08/PaymentMethodsAdvisory082026.pdf
+- Ethereum accounts (ethereum.org): https://ethereum.org/developers/docs/accounts/
+- BIP 173: Base32 address format for native v0-16 witness outputs (Bitcoin Improvement Proposals): https://github.com/bitcoin/bips/blob/master/bip-0173.mediawiki
+- ERC-55: Mixed-case checksum address encoding (Ethereum Request for Comments): https://github.com/ethereum/ercs/blob/master/ERCS/erc-55.md
+- What are address poisoning attacks and how to avoid them (Trezor Support): https://trezor.io/support/a/address-poisoning-attacks
+- Address poisoning scams (MetaMask Help Center): https://support.metamask.com/stay-safe/protect-yourself/wallet-and-hardware/address-poisoning-scams
+- Send and receive troubleshooting (Coinbase Help): https://help.coinbase.com/en/coinbase/trading-and-funding/cryptocurrency-trading-pairs/send-and-receive-troubleshooting
+- Best Practices To Securely Buy Your Ledger Signer (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
+
 ## Cold wallet vs hot wallet: is crypto safer offline?
 
 https://satsplain.com/articles/cold-wallet-vs-hot-wallet/
