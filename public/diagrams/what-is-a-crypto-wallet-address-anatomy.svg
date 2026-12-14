@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="620" viewBox="0 0 440 620" role="img">
+  <title>The parts of a Bitcoin bc1 address and an Ethereum 0x address</title>
+  <desc>A Bitcoin address from BIP 173: bc means Bitcoin mainnet, 1 is the separator, the middle is the data, and the last six characters are a checksum. An Ethereum address from ERC-55: 0x, then 40 characters made from the last 20 bytes of a hash of the public key; ERC-55 uses capital letters as a checksum.</desc>
+  <rect width="440" height="620" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#2A9D8F"/>
+  <text x="28" y="48" fill="#14213D" font-family="Georgia, serif" font-size="25">Reading an address</text>
+  <text x="28" y="76" fill="#475569" font-family="Georgia, serif" font-size="15">Each network has its own format</text>
+  <text x="28" y="124" fill="#14213D" font-family="Georgia, serif" font-size="19">Bitcoin (bc1)</text>
+  <rect x="28" y="138" width="384" height="58" rx="12" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+  <text x="40" y="164" font-family="Menlo, Consolas, monospace" font-size="13.5"><tspan fill="#1F756A" font-weight="bold">bc</tspan><tspan fill="#C2410C" font-weight="bold">1</tspan><tspan fill="#14213D">qw508d6qejxtdg4y5r3zarvary0c5</tspan></text>
+  <text x="40" y="184" font-family="Menlo, Consolas, monospace" font-size="13.5"><tspan fill="#14213D">xw7k</tspan><tspan fill="#B45309" font-weight="bold">v8f3t4</tspan><tspan fill="#475569">  (last 6 = checksum)</tspan></text>
+  <g font-family="Georgia, serif" font-size="15" fill="#14213D">
+    <circle cx="40" cy="222" r="6" fill="#1F756A"/><text x="56" y="227">bc: Bitcoin mainnet</text>
+    <circle cx="40" cy="248" r="6" fill="#C2410C"/><text x="56" y="253">1: separator</text>
+    <circle cx="40" cy="274" r="6" fill="#B45309"/><text x="56" y="279">Last six characters: the checksum</text>
+    <text x="56" y="301" fill="#475569">Catches any mistake in up to 4 characters</text>
+  </g>
+  <text x="28" y="356" fill="#14213D" font-family="Georgia, serif" font-size="19">Ethereum (0x)</text>
+  <rect x="28" y="370" width="384" height="58" rx="12" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+  <text x="40" y="396" font-family="Menlo, Consolas, monospace" font-size="13.5"><tspan fill="#1F756A" font-weight="bold">0x</tspan><tspan fill="#14213D">5aAeb6053F3E94C9b9A09f33669435</tspan></text>
+  <text x="40" y="416" font-family="Menlo, Consolas, monospace" font-size="13.5" fill="#14213D">E7Ef1BeAed</text>
+  <g font-family="Georgia, serif" font-size="15" fill="#14213D">
+    <circle cx="40" cy="454" r="6" fill="#1F756A"/><text x="56" y="459">0x: marks a hex address</text>
+    <circle cx="40" cy="480" r="6" fill="#14213D"/><text x="56" y="485">40 characters from the last 20 bytes</text>
+    <text x="56" y="507" fill="#475569">of a hash of the public key (42 in all)</text>
+    <circle cx="40" cy="533" r="6" fill="#B45309"/><text x="56" y="538">Capital letters: the ERC-55 checksum</text>
+  </g>
+  <rect x="28" y="560" width="384" height="40" rx="12" fill="#14213D"/>
+  <text x="220" y="586" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="15">A checksum says "well formed," not "whose."</text>
+</svg>

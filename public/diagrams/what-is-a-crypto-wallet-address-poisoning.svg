@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="640" viewBox="0 0 440 640" role="img">
+  <title>How address poisoning works, in three steps</title>
+  <desc>Step one, you send to a real address. Step two, a scammer makes a lookalike with the same first and last characters and sends you a zero-value transfer, so it shows up in your history. Step three, next time you copy from history and pick the lookalike by mistake. The fix: get addresses fresh and check the middle.</desc>
+  <rect width="440" height="640" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#C2410C"/>
+  <text x="28" y="48" fill="#14213D" font-family="Georgia, serif" font-size="25">How address poisoning works</text>
+  <text x="28" y="76" fill="#475569" font-family="Georgia, serif" font-size="15">The pattern MetaMask and Trezor describe</text>
+  <g font-family="Georgia, serif">
+    <circle cx="58" cy="132" r="22" fill="#14213D"/><text x="58" y="139" text-anchor="middle" font-size="19" fill="#FFFFFF">1</text>
+    <text x="96" y="128" font-size="19" fill="#14213D">You send to a real address</text>
+    <text x="96" y="154" font-size="15" fill="#1F756A" font-family="Menlo, Consolas, monospace">0x5e97…c5a120</text>
+    <circle cx="58" cy="232" r="22" fill="#C2410C"/><text x="58" y="239" text-anchor="middle" font-size="19" fill="#FFFFFF">2</text>
+    <text x="96" y="228" font-size="19" fill="#14213D">A lookalike shows up</text>
+    <text x="96" y="252" font-size="15" fill="#475569">Same first and last characters.</text>
+    <text x="96" y="274" font-size="15" fill="#475569">It sends you a zero-value transfer</text>
+    <text x="96" y="296" font-size="15" fill="#475569">so it lands in your history.</text>
+    <text x="96" y="322" font-size="15" fill="#C2410C" font-family="Menlo, Consolas, monospace">0x5e97…c5a120</text>
+    <circle cx="58" cy="382" r="22" fill="#C2410C"/><text x="58" y="389" text-anchor="middle" font-size="19" fill="#FFFFFF">3</text>
+    <text x="96" y="378" font-size="19" fill="#14213D">You copy from history</text>
+    <text x="96" y="402" font-size="15" fill="#475569">Both entries look the same at a</text>
+    <text x="96" y="424" font-size="15" fill="#475569">glance. The wrong one is picked,</text>
+    <text x="96" y="446" font-size="15" fill="#475569">and the send cannot be reversed.</text>
+  </g>
+  <rect x="28" y="490" width="384" height="126" rx="16" fill="#FFFFFF" stroke="#1F756A" stroke-width="3"/>
+  <text x="48" y="524" fill="#14213D" font-family="Georgia, serif" font-size="19">The fix</text>
+  <text x="48" y="552" fill="#14213D" font-family="Georgia, serif" font-size="15">Get the address fresh from the recipient.</text>
+  <text x="48" y="576" fill="#14213D" font-family="Georgia, serif" font-size="15">Never copy it from your history.</text>
+  <text x="48" y="600" fill="#14213D" font-family="Georgia, serif" font-size="15">Check every character, middle included.</text>
+</svg>
