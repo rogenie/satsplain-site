@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="620" viewBox="0 0 440 620" role="img">
+  <title>What the person receiving a crypto gift needs from you</title>
+  <desc>A note card with four lines to fill in: the date you bought the crypto, what you paid for it, the date of the gift, and its value on the gift day. Below it, two outcomes: with the note, their basis and holding period carry over from you; without any record of your basis, the IRS says their basis is zero.</desc>
+  <rect width="440" height="620" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#2A9D8F"/>
+  <text x="28" y="48" fill="#14213D" font-family="Georgia, serif" font-size="25">The basis note</text>
+  <text x="28" y="76" fill="#475569" font-family="Georgia, serif" font-size="15">Tuck it in with the gift</text>
+  <g font-family="Georgia, serif">
+    <rect x="28" y="100" width="384" height="250" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <text x="52" y="146" font-size="17" fill="#14213D">Date I bought it:</text>
+    <line x1="230" y1="150" x2="390" y2="150" stroke="#475569"/>
+    <text x="52" y="200" font-size="17" fill="#14213D">What I paid:</text>
+    <line x1="230" y1="204" x2="390" y2="204" stroke="#475569"/>
+    <text x="52" y="254" font-size="17" fill="#14213D">Date of the gift:</text>
+    <line x1="230" y1="258" x2="390" y2="258" stroke="#475569"/>
+    <text x="52" y="308" font-size="17" fill="#14213D">Value on gift day:</text>
+    <line x1="230" y1="312" x2="390" y2="312" stroke="#475569"/>
+    <rect x="28" y="376" width="384" height="96" rx="16" fill="#E6F4F1" stroke="#2A9D8F"/>
+    <text x="220" y="410" text-anchor="middle" font-size="17" fill="#14213D">With the note</text>
+    <text x="220" y="438" text-anchor="middle" font-size="15" fill="#14213D">Your basis and holding time</text>
+    <text x="220" y="460" text-anchor="middle" font-size="15" fill="#14213D">carry over to them.</text>
+    <rect x="28" y="494" width="384" height="96" rx="16" fill="#FFF1EA" stroke="#C2410C"/>
+    <text x="220" y="528" text-anchor="middle" font-size="17" fill="#C2410C">Without any record</text>
+    <text x="220" y="556" text-anchor="middle" font-size="15" fill="#14213D">The IRS says their basis is zero.</text>
+  </g>
+</svg>

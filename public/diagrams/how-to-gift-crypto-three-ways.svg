@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="640" viewBox="0 0 440 640" role="img">
+  <title>Three ways to give someone crypto</title>
+  <desc>Way one, send inside the same app to their account by email, phone or username; at Coinbase these off-chain sends are instant and free. Way two, send on-chain to a wallet address they created; on-chain sends cannot be reversed, so test first. Way three, give a new hardware wallet they set up themselves; a real one never comes with a recovery phrase already filled in.</desc>
+  <rect width="440" height="640" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#2A9D8F"/>
+  <text x="28" y="48" fill="#14213D" font-family="Georgia, serif" font-size="25">Three ways to give crypto</text>
+  <text x="28" y="76" fill="#475569" font-family="Georgia, serif" font-size="15">Each one ends with the keys in their hands</text>
+  <g font-family="Georgia, serif">
+    <circle cx="58" cy="132" r="22" fill="#14213D"/><text x="58" y="139" text-anchor="middle" font-size="19" fill="#FFFFFF">1</text>
+    <text x="96" y="128" font-size="19" fill="#14213D">Send inside the same app</text>
+    <text x="96" y="152" font-size="15" fill="#475569">To their email, phone or username.</text>
+    <text x="96" y="174" font-size="15" fill="#475569">Coinbase: instant, no fee, off-chain.</text>
+    <circle cx="58" cy="252" r="22" fill="#14213D"/><text x="58" y="259" text-anchor="middle" font-size="19" fill="#FFFFFF">2</text>
+    <text x="96" y="248" font-size="19" fill="#14213D">Send to their wallet address</text>
+    <text x="96" y="272" font-size="15" fill="#475569">One they created. On-chain sends</text>
+    <text x="96" y="294" font-size="15" fill="#475569">cannot be reversed. Test small first.</text>
+    <circle cx="58" cy="372" r="22" fill="#14213D"/><text x="58" y="379" text-anchor="middle" font-size="19" fill="#FFFFFF">3</text>
+    <text x="96" y="368" font-size="19" fill="#14213D">Give a new hardware wallet</text>
+    <text x="96" y="392" font-size="15" fill="#475569">Sealed. They set it up and write</text>
+    <text x="96" y="414" font-size="15" fill="#475569">their own recovery phrase.</text>
+    <rect x="28" y="470" width="384" height="132" rx="16" fill="#FFF1EA" stroke="#C2410C"/>
+    <text x="220" y="506" text-anchor="middle" font-size="17" fill="#C2410C">Skip this one</text>
+    <text x="220" y="536" text-anchor="middle" font-size="15" fill="#14213D">Setting up a wallet for them and handing</text>
+    <text x="220" y="560" text-anchor="middle" font-size="15" fill="#14213D">over the phrase. You still know it, so</text>
+    <text x="220" y="584" text-anchor="middle" font-size="15" fill="#14213D">you could still move the coins.</text>
+  </g>
+</svg>

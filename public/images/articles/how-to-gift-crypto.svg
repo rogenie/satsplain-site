@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img">
+  <title>Gifting crypto: send it to their own account, then hand over a basis note</title>
+  <desc>A gift box labeled your crypto has an arrow labeled send to a box labeled their own account or wallet. Beside it sits a note card labeled basis note listing date you bought, what you paid, gift date and value on gift day. A line at the bottom says the IRS 2026 annual exclusion is 19,000 dollars per person.</desc>
+  <rect width="800" height="450" rx="28" fill="#FAF8F3"/>
+  <rect width="800" height="10" fill="#2A9D8F"/>
+  <text x="40" y="64" fill="#14213D" font-family="Georgia, serif" font-size="32">A crypto gift has two parts</text>
+  <text x="40" y="98" fill="#475569" font-family="Georgia, serif" font-size="18">The coins go to their account. Your cost basis goes with them, on paper.</text>
+  <g font-family="Georgia, serif">
+    <rect x="60" y="190" width="140" height="120" rx="8" fill="#F2A541" stroke="#14213D" stroke-width="3"/>
+    <rect x="50" y="170" width="160" height="34" rx="6" fill="#F2A541" stroke="#14213D" stroke-width="3"/>
+    <rect x="120" y="170" width="20" height="140" fill="#2A9D8F" stroke="#14213D" stroke-width="2"/>
+    <text x="130" y="340" text-anchor="middle" font-size="19" fill="#14213D">Your crypto</text>
+    <path d="M222 250 L300 250" stroke="#14213D" stroke-width="4"/>
+    <path d="M300 238 L320 250 L300 262 Z" fill="#14213D"/>
+    <text x="268" y="228" text-anchor="middle" font-size="17" fill="#14213D">Send</text>
+    <rect x="330" y="190" width="170" height="120" rx="18" fill="#FFFFFF" stroke="#14213D" stroke-width="3"/>
+    <text x="415" y="242" text-anchor="middle" font-size="18" fill="#14213D">Their own</text>
+    <text x="415" y="268" text-anchor="middle" font-size="18" fill="#14213D">account or wallet</text>
+    <rect x="540" y="150" width="220" height="200" rx="14" fill="#E6F4F1" stroke="#2A9D8F" stroke-width="2"/>
+    <text x="650" y="184" text-anchor="middle" font-size="19" fill="#14213D">Basis note</text>
+    <text x="560" y="220" font-size="16" fill="#475569">Date you bought</text>
+    <text x="560" y="250" font-size="16" fill="#475569">What you paid</text>
+    <text x="560" y="280" font-size="16" fill="#475569">Date of the gift</text>
+    <text x="560" y="310" font-size="16" fill="#475569">Value on gift day</text>
+    <rect x="160" y="378" width="480" height="46" rx="14" fill="#FFFFFF" stroke="#14213D"/>
+    <text x="400" y="407" text-anchor="middle" font-size="16" fill="#14213D">IRS annual exclusion for 2026: $19,000 per person</text>
+  </g>
+</svg>

@@ -620,3 +620,38 @@ Sources:
 - Crypto Asset Custody Basics for Retail Investors (Investor Bulletin) (U.S. Securities and Exchange Commission, Investor.gov): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
 - Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 
+## How to gift crypto: the $19,000 rule and the basis note
+
+https://satsplain.com/articles/how-to-gift-crypto/
+
+To gift crypto, send it to their own account or wallet and pass on what you paid. The IRS's $19,000 annual exclusion, who pays, and the record they need.
+
+Key takeaways:
+
+- To gift crypto, send it to an account or wallet the person controls and give them a written note of what you paid and when; the IRS says they take over your basis, and a gift under the $19,000 annual exclusion for 2026 generally needs no gift tax return.
+- The person who gives pays any gift tax, not the person who receives: the IRS says the donor is responsible, and the recipient has no income until they sell, exchange or otherwise dispose of the crypto.
+- Without any record of your basis, the IRS says the recipient's basis is zero, so a one-line note with the purchase date and price can save them tax later.
+
+Common questions:
+
+Q: Is gifting crypto taxable?
+A: Gifts can fall under the federal gift tax, which the IRS says the donor is responsible for paying. The annual exclusion is $19,000 per recipient for 2026, and the IRS says you generally must file Form 709 only when gifts to one person in a year go over that amount. Gifts to a spouse who is a U.S. citizen do not need a gift tax return.
+
+Q: How much crypto can I gift without paying taxes?
+A: The IRS lists an annual exclusion of $19,000 per recipient for 2026. Above that, you generally file Form 709 by April 15 of the next year. The IRS also lists a separate basic exclusion amount of $15,000,000 for gifts made in 2026.
+
+Q: Does the person receiving crypto as a gift pay taxes?
+A: Not when they receive it. The IRS says someone who receives digital assets as a bona fide gift does not recognize income until they sell, exchange, or otherwise dispose of them.
+
+Q: What is the cost basis of gifted crypto?
+A: For figuring a gain, the IRS says the recipient's basis equals the donor's basis plus any gift tax the donor paid. For a loss, it is the lower of the donor's basis or the fair market value when the gift was received. With no documentation of the donor's basis, the basis is zero.
+
+Sources:
+
+- Frequently asked questions on digital asset transactions (Internal Revenue Service): https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-digital-asset-transactions
+- Frequently asked questions on gift taxes (Internal Revenue Service): https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes
+- Instructions for Form 709 (2025) (Internal Revenue Service): https://www.irs.gov/instructions/i709
+- Digital assets (Internal Revenue Service): https://www.irs.gov/filing/digital-assets
+- Steps to send crypto (Coinbase Help): https://help.coinbase.com/en/coinbase/getting-started/getting-started-with-coinbase/send-and-receive
+- Best Practices To Securely Buy Your Ledger Signer (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
+
