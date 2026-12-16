@@ -20,6 +20,7 @@ Satsplain is an independent research desk. Articles are researched and drafted w
 - [What is Bitcoin? A plain‑English guide for beginners](https://satsplain.com/articles/what-is-bitcoin/): What is Bitcoin? A plain-English guide for beginners: what you actually hold, what a satoshi is, how a transfer works, and the risks regulators name.
 - [Crypto ATM scams: the phone script, and the one rule that stops it](https://satsplain.com/articles/crypto-atm-scams/): Someone says your money is in danger and sends you to a Bitcoin ATM. How the script works, who it targets, and what to do, from FBI and CFTC alerts.
 - [Crypto on Cash App, PayPal or Venmo: who holds it?](https://satsplain.com/articles/crypto-on-cash-app-paypal-venmo/): Yes, you can buy crypto on Cash App, PayPal and Venmo. The app holds it for you, it is not FDIC-insured, and you can move it to your own wallet.
+- [How to gift crypto: the $19,000 rule and the basis note](https://satsplain.com/articles/how-to-gift-crypto/): To gift crypto, send it to their own account or wallet and pass on what you paid. The IRS's $19,000 annual exclusion, who pays, and the record they need.
 
 ## Site
 
