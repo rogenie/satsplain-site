@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img">
+  <title>Where to store a seed phrase: a hidden home safe, a bank box, or both</title>
+  <desc>A paper seed phrase card in the middle with two arrows. One points to a house with a hidden safe, labeled you control who gets in. The other points to a bank vault box, labeled harder to break into, but not insured. Below, crossed-out icons for a photo, a cloud file and a password manager.</desc>
+  <rect width="800" height="450" rx="28" fill="#FAF8F3"/>
+  <rect width="800" height="10" fill="#2A9D8F"/>
+  <text x="40" y="62" fill="#14213D" font-family="Georgia, serif" font-size="32">One paper phrase, two private places</text>
+  <text x="40" y="94" fill="#475569" font-family="Georgia, serif" font-size="18">bitcoin.org: a backup in a single location is a single point of failure.</text>
+  <g font-family="Georgia, serif">
+    <rect x="320" y="140" width="160" height="150" rx="12" fill="#FFFFFF" stroke="#14213D" stroke-width="3"/>
+    <text x="400" y="172" text-anchor="middle" font-size="18" fill="#14213D">Seed phrase</text>
+    <line x1="342" y1="196" x2="458" y2="196" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="342" y1="218" x2="458" y2="218" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="342" y1="240" x2="458" y2="240" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="342" y1="262" x2="430" y2="262" stroke="#94A3B8" stroke-width="2"/>
+    <path d="M312 215 L230 215" stroke="#14213D" stroke-width="4"/>
+    <path d="M232 203 L212 215 L232 227 Z" fill="#14213D"/>
+    <path d="M488 215 L570 215" stroke="#14213D" stroke-width="4"/>
+    <path d="M568 203 L588 215 L568 227 Z" fill="#14213D"/>
+    <path d="M60 200 L130 140 L200 200 Z" fill="#F2A541" stroke="#14213D" stroke-width="3"/>
+    <rect x="72" y="200" width="116" height="90" fill="#FFFFFF" stroke="#14213D" stroke-width="3"/>
+    <rect x="108" y="228" width="44" height="40" rx="4" fill="#E6F4F1" stroke="#2A9D8F" stroke-width="2"/>
+    <circle cx="130" cy="248" r="6" fill="#2A9D8F"/>
+    <text x="130" y="320" text-anchor="middle" font-size="18" fill="#14213D">Hidden home safe</text>
+    <text x="130" y="344" text-anchor="middle" font-size="15" fill="#475569">You control who gets in</text>
+    <path d="M600 180 L670 145 L740 180 Z" fill="#14213D"/>
+    <rect x="610" y="180" width="120" height="110" fill="#FFFFFF" stroke="#14213D" stroke-width="3"/>
+    <rect x="630" y="200" width="36" height="30" rx="3" fill="#E2E8F0" stroke="#14213D"/>
+    <rect x="674" y="200" width="36" height="30" rx="3" fill="#F2A541" stroke="#14213D"/>
+    <rect x="630" y="240" width="36" height="30" rx="3" fill="#E2E8F0" stroke="#14213D"/>
+    <rect x="674" y="240" width="36" height="30" rx="3" fill="#E2E8F0" stroke="#14213D"/>
+    <text x="670" y="320" text-anchor="middle" font-size="18" fill="#14213D">Bank box</text>
+    <text x="670" y="344" text-anchor="middle" font-size="15" fill="#475569">Harder to break into,</text>
+    <text x="670" y="364" text-anchor="middle" font-size="15" fill="#475569">but not FDIC-insured</text>
+    <rect x="196" y="380" width="420" height="48" rx="14" fill="#FFFFFF" stroke="#C2410C"/>
+    <text x="222" y="410" font-size="16" fill="#C2410C">Not online:</text>
+    <path d="M318 398 l12 12 M330 398 l-12 12" stroke="#C2410C" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="336" y="410" font-size="16" fill="#0F172A">photo</text>
+    <path d="M394 398 l12 12 M406 398 l-12 12" stroke="#C2410C" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="412" y="410" font-size="16" fill="#0F172A">cloud</text>
+    <path d="M466 398 l12 12 M478 398 l-12 12" stroke="#C2410C" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="484" y="410" font-size="16" fill="#0F172A">password app</text>
+  </g>
+</svg>

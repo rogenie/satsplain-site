@@ -90,6 +90,45 @@ Sources:
 - The FBI Warns of a Spike in Cryptocurrency Investment Schemes (I-031423-PSA) (FBI Internet Crime Complaint Center): https://www.ic3.gov/PSA/2023/psa230314
 - Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 
+## Where to store a seed phrase: home, bank box or both?
+
+https://satsplain.com/articles/where-to-store-a-seed-phrase/
+
+Wallet makers disagree on a home safe or a bank box. Why one place is a single point of failure, what each place risks, and why no copy goes online.
+
+Key takeaways:
+
+- Store a seed phrase on paper, offline, in a private place you control, and consider a second copy in a second place, because bitcoin.org says a backup that depends on a single location is a single point of failure.
+- Wallet makers disagree about the best single place: Trezor says a hidden safe at home is one of the only ways to control who has access, while Ledger says not to keep it in a safe at home because a bank vault is much more secure.
+- A bank safe deposit box is not a deposit account, so the FDIC does not insure what is in it, and who can open it after you die depends on state law.
+- No copy goes online: Trezor says never store a wallet backup digitally, and Ledger says storing it online, even encrypted, defeats the purpose of a hardware wallet.
+
+Common questions:
+
+Q: Should I keep my seed phrase in a safe deposit box?
+A: It is one option. Ledger says a bank vault is much more secure than a safe at home. The FDIC says a safe deposit box is not a deposit account and its contents are not FDIC-insured, and who can open it after you die depends on state law.
+
+Q: Is a home safe a good place for a seed phrase?
+A: Trezor says a hidden safe at home is one of the only ways to control who has access to your backup. Ledger says not to keep it in a safe at home. The FDIC says a burglar could more easily open a home safe than get into a bank box, and that no home safe or bank box is completely protected from fire, flood or theft.
+
+Q: Can I store my seed phrase in a password manager?
+A: Wallet makers say no digital copy. Trezor says never store a wallet backup digitally, and Ledger says storing the recovery phrase online, even encrypted, completely defeats the purpose of using a hardware wallet. The Canadian Anti-Fraud Centre says not to keep it in an email, cloud account, online document or photograph.
+
+Q: Should I keep more than one copy of my seed phrase?
+A: bitcoin.org says to consider keeping copies in more than one physical place, because a backup that depends on a single location is a single point of failure. Each extra copy is also one more place someone could find it, so each one needs to be private.
+
+Sources:
+
+- Securing your wallet (bitcoin.org): https://bitcoin.org/en/secure-your-wallet
+- Keeping your wallet backup safe (Trezor): https://trezor.io/guides/backups-recovery/general-standards/keeping-your-wallet-backup-safe
+- Security Tips for Hardware Wallets (Ledger Academy): https://www.ledger.com/academy/hardwarewallet/best-practices-when-using-a-hardware-wallet
+- Five Things to Know About Safe Deposit Boxes, Home Safes and Your Valuables (Federal Deposit Insurance Corporation): https://www.fdic.gov/consumer-resource-center/2018-safe-deposit-boxes-home-safes-and-your-valuables
+- Why and How to Know What's FDIC-Insured and What Isn't (Federal Deposit Insurance Corporation): https://fdic.gov/consumers/consumer/news/cnsum18/insured.html
+- Safe Deposit Box Missing Items (Office of the Comptroller of the Currency, HelpWithMyBank.gov): https://helpwithmybank.gov/help-topics/branch-services/safe-deposit-boxes/safe-deposit-box-missing-items.html
+- CAFC Bulletin: Cryptocurrency Wallet Fraud (Canadian Anti-Fraud Centre, posted by the New Brunswick Financial and Consumer Services Commission): https://fcnb.ca/en/news-alerts/cafc-bulletin-cryptocurrency-wallet-fraud
+- Crypto Asset Custody Basics for Retail Investors (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
+- Best Practices To Securely Buy Your Ledger Signer (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
+
 ## What is a seed phrase? The words that control your crypto
 
 https://satsplain.com/articles/what-is-a-seed-phrase/
