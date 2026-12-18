@@ -1,0 +1,184 @@
+---
+title: "Where to store a seed phrase: home, bank box or both?"
+description: "Wallet makers disagree on a home safe or a bank box. Why one place is a single point of failure, what each place risks, and why no copy goes online."
+slug: where-to-store-a-seed-phrase
+pillar: wallets-and-security
+tags:
+  - seed-phrase
+  - security
+  - wallets
+  - beginners
+publishDate: 2026-12-18
+updatedDate: 2026-12-18
+author: Satsplain Research Desk
+readingLevel: beginner
+featuredImage: "/images/articles/where-to-store-a-seed-phrase.svg"
+featuredImageAlt: "A paper seed phrase card in the middle with two arrows. One points to a house with a hidden safe, labeled you control who gets in. The other points to a bank vault box, labeled harder to break into, but not insured. Below, crossed-out icons for a photo, a cloud file and a password manager."
+featuredImageWidth: 800
+featuredImageHeight: 450
+keyTakeaways:
+  - "Store a seed phrase on paper, offline, in a private place you control, and consider a second copy in a second place, because bitcoin.org says a backup that depends on a single location is a single point of failure."
+  - "Wallet makers disagree about the best single place: Trezor says a hidden safe at home is one of the only ways to control who has access, while Ledger says not to keep it in a safe at home because a bank vault is much more secure."
+  - "A bank safe deposit box is not a deposit account, so the FDIC does not insure what is in it, and who can open it after you die depends on state law."
+  - "No copy goes online: Trezor says never store a wallet backup digitally, and Ledger says storing it online, even encrypted, defeats the purpose of a hardware wallet."
+faq:
+  - question: "Should I keep my seed phrase in a safe deposit box?"
+    answer: "It is one option. Ledger says a bank vault is much more secure than a safe at home. The FDIC says a safe deposit box is not a deposit account and its contents are not FDIC-insured, and who can open it after you die depends on state law."
+  - question: "Is a home safe a good place for a seed phrase?"
+    answer: "Trezor says a hidden safe at home is one of the only ways to control who has access to your backup. Ledger says not to keep it in a safe at home. The FDIC says a burglar could more easily open a home safe than get into a bank box, and that no home safe or bank box is completely protected from fire, flood or theft."
+  - question: "Can I store my seed phrase in a password manager?"
+    answer: "Wallet makers say no digital copy. Trezor says never store a wallet backup digitally, and Ledger says storing the recovery phrase online, even encrypted, completely defeats the purpose of using a hardware wallet. The Canadian Anti-Fraud Centre says not to keep it in an email, cloud account, online document or photograph."
+  - question: "Should I keep more than one copy of my seed phrase?"
+    answer: "bitcoin.org says to consider keeping copies in more than one physical place, because a backup that depends on a single location is a single point of failure. Each extra copy is also one more place someone could find it, so each one needs to be private."
+sources:
+  - title: "Securing your wallet"
+    url: "https://bitcoin.org/en/secure-your-wallet"
+    publisher: "bitcoin.org"
+    accessed: "2026-12-18"
+  - title: "Keeping your wallet backup safe"
+    url: "https://trezor.io/guides/backups-recovery/general-standards/keeping-your-wallet-backup-safe"
+    publisher: "Trezor"
+    accessed: "2026-12-18"
+  - title: "Security Tips for Hardware Wallets"
+    url: "https://www.ledger.com/academy/hardwarewallet/best-practices-when-using-a-hardware-wallet"
+    publisher: "Ledger Academy"
+    accessed: "2026-12-18"
+  - title: "Five Things to Know About Safe Deposit Boxes, Home Safes and Your Valuables"
+    url: "https://www.fdic.gov/consumer-resource-center/2018-safe-deposit-boxes-home-safes-and-your-valuables"
+    publisher: "Federal Deposit Insurance Corporation"
+    accessed: "2026-12-18"
+  - title: "Why and How to Know What's FDIC-Insured and What Isn't"
+    url: "https://fdic.gov/consumers/consumer/news/cnsum18/insured.html"
+    publisher: "Federal Deposit Insurance Corporation"
+    accessed: "2026-12-18"
+  - title: "Safe Deposit Box Missing Items"
+    url: "https://helpwithmybank.gov/help-topics/branch-services/safe-deposit-boxes/safe-deposit-box-missing-items.html"
+    publisher: "Office of the Comptroller of the Currency, HelpWithMyBank.gov"
+    accessed: "2026-12-18"
+  - title: "CAFC Bulletin: Cryptocurrency Wallet Fraud"
+    url: "https://fcnb.ca/en/news-alerts/cafc-bulletin-cryptocurrency-wallet-fraud"
+    publisher: "Canadian Anti-Fraud Centre, posted by the New Brunswick Financial and Consumer Services Commission"
+    accessed: "2026-12-18"
+  - title: "Crypto Asset Custody Basics for Retail Investors"
+    url: "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0"
+    publisher: "SEC Office of Investor Education and Assistance"
+    accessed: "2026-12-18"
+  - title: "Best Practices To Securely Buy Your Ledger Signer"
+    url: "https://www.ledger.com/academy/buying-a-ledger-from-a-third-party"
+    publisher: "Ledger Academy"
+    accessed: "2026-12-18"
+draft: false
+safetyKitCta: true
+---
+
+import Figure from '../../components/Figure.astro';
+import WalletPicks from '../../components/WalletPicks.astro';
+import SafetyKitCTA from '../../components/SafetyKitCTA.astro';
+
+You wrote the words down. Twelve or twenty-four of them, in order, on paper.
+
+Now the paper is on your desk, and you are wondering where it should live.
+
+A drawer feels too easy. A bank feels too far. And two wallet makers give opposite answers about a home safe.
+
+This guide lays out what each place protects against, what it does not, and why the official advice points to more than one place. The [SEC](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0) explains why this matters: if you lose your private key, you permanently lose access to the crypto in your wallet, and the seed phrase is how a wallet restores it.
+
+## Where is the safest place to store a seed phrase?
+
+On paper, offline, in a private place you control, and ideally in a second private place too. No single spot is perfect. [bitcoin.org](https://bitcoin.org/en/secure-your-wallet) says single points of failure are bad for security, and suggests keeping copies in more than one physical place so that no single event stops you from recovering your wallet.
+
+That is the mechanism this whole page rests on. A house can burn. A bank box can be hard to reach. Two private places, far enough apart that one fire, flood or burglary cannot reach both, cover each other's weak spot.
+
+The tradeoff is real: every copy is a complete key to the wallet. Two copies are two places someone could find it. So each place has to be private, not just safe.
+
+If you have not made a checked paper copy yet, start with [How to back up a seed phrase](/articles/how-to-back-up-a-seed-phrase/). This page picks up once the words are on paper.
+
+<Figure
+  src="/diagrams/where-to-store-a-seed-phrase-places.svg"
+  width={440}
+  height={860}
+  alt="Three storage options compared. A hidden safe at home: you control who gets in, but a burglar can reach it and fire or water can damage it. A bank safe deposit box: harder to break into, but the contents are not FDIC-insured and access after death depends on state law. A second private place: one event is less likely to destroy both copies, but it is one more place to keep private."
+  caption="Each place covers a different risk. bitcoin.org suggests more than one physical place."
+/>
+
+## Is a home safe a good place for a seed phrase?
+
+It can be, if the safe is hidden. [Trezor's backup guide](https://trezor.io/guides/backups-recovery/general-standards/keeping-your-wallet-backup-safe) says a hidden safe at your house is one of the only ways to control who has access to your backup. It also says a visible safe attracts attention, so keep it out of sight of guests, housemates and cleaners.
+
+Not everyone agrees. [Ledger's security tips](https://www.ledger.com/academy/hardwarewallet/best-practices-when-using-a-hardware-wallet) say: "Do not keep your Recovery sheet in a safe at home. A bank vault is much more secure."
+
+The [FDIC](https://www.fdic.gov/consumer-resource-center/2018-safe-deposit-boxes-home-safes-and-your-valuables) leans the same way as Ledger. It says a home safe isn't a true replacement for a bank's safe deposit box, because a burglar could more easily break into your home and open the safe.
+
+Trezor names the other side of that risk. If your crypto could be linked to your home address, it suggests a multi-share backup or a multisig setup rather than relying on one copy at home.
+
+So a home safe gives you control. It does not give you distance.
+
+## Should you keep a seed phrase in a bank safe deposit box?
+
+It is a reasonable second place, as long as you know what the bank does not promise. The [FDIC](https://fdic.gov/consumers/consumer/news/cnsum18/insured.html) says a safe deposit box is not a deposit account under federal law. It is "strictly a well-secured storage space rented by an institution to a customer," and its contents are not FDIC-insured.
+
+Three more facts from regulators:
+
+1. **Missing items are not automatic refunds.** The OCC's [HelpWithMyBank](https://helpwithmybank.gov/help-topics/branch-services/safe-deposit-boxes/safe-deposit-box-missing-items.html) says your remedies generally depend on state law or the safe-deposit agreement. Read yours.
+2. **Joint renters can take things.** The [FDIC](https://www.fdic.gov/consumer-resource-center/2018-safe-deposit-boxes-home-safes-and-your-valuables) says you can rent a box jointly with people you want to give unrestricted access, and the bank likely isn't responsible for what they remove without your permission.
+3. **Access after death varies.** The same FDIC page asks who has access to your box if you die. Its answer: "That depends on state law."
+
+The FDIC's insurance page also suggests asking your insurance agent whether a homeowner's or renter's policy covers a safe deposit box. A seed phrase is a sheet of paper, so the real loss is the access, not the paper.
+
+## Does a safe protect a seed phrase from fire and water?
+
+Not completely. The [FDIC](https://www.fdic.gov/consumer-resource-center/2018-safe-deposit-boxes-home-safes-and-your-valuables) says no safe deposit box or home safe is completely protected from theft, fire, flood or other loss or damage. It suggests water-safe plastic storage bags for items that water could ruin.
+
+[Trezor](https://trezor.io/guides/backups-recovery/general-standards/keeping-your-wallet-backup-safe) says sunlight, fire or water might damage a wallet backup, depending on what it is written on, and mentions house fires and hurricanes.
+
+This is the other reason a second copy matters. A sealed bag can help with a leak. It cannot help if the only copy was in the room that burned.
+
+[Ledger](https://www.ledger.com/academy/hardwarewallet/best-practices-when-using-a-hardware-wallet) also says what to do if a copy is ever destroyed: immediately move your crypto to a newly set up hardware wallet. A second copy means you still have the words while you do that.
+
+## Can you store a seed phrase in a password manager or the cloud?
+
+No. Trezor, Ledger and the Canadian Anti-Fraud Centre all say to keep the words out of digital storage. [Trezor](https://trezor.io/guides/backups-recovery/general-standards/keeping-your-wallet-backup-safe) says: "Never store your wallet backup digitally." Ledger says storing it online, even encrypted, completely defeats the purpose of a hardware wallet.
+
+A password manager that syncs your vault to other devices keeps the words online. That is the copy [Ledger's security tips](https://www.ledger.com/academy/hardwarewallet/best-practices-when-using-a-hardware-wallet) rule out, encrypted or not. They also say never to take a picture of the recovery sheet, because a phone can upload it to cloud storage automatically.
+
+The [Canadian Anti-Fraud Centre](https://fcnb.ca/en/news-alerts/cafc-bulletin-cryptocurrency-wallet-fraud) puts it in one line: "Do not store it in an email, cloud account, online document or photograph."
+
+<Figure
+  src="/diagrams/where-to-store-a-seed-phrase-offline.svg"
+  width={440}
+  height={640}
+  alt="A checklist titled keep the words offline. Crossed out: phone photo, cloud file or email, password manager or notes app. Checked: paper in a private place, a second paper copy in a second private place. A footer says no legitimate support team will ask for the words."
+  caption="Offline rules from Trezor, Ledger and the Canadian Anti-Fraud Centre."
+/>
+
+## Do you need a hardware wallet to store a seed phrase safely?
+
+No. The seed phrase is the backup whether your wallet is a free phone app or a hardware device, and the storage rules on this page are the same for both. A device does not replace the paper copy.
+
+The [SEC's custody bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0) notes that the physical devices for cold wallets can be lost, damaged or stolen. That is why the written phrase, not the device, is what you protect. Our [cold vs hot wallet guide](/articles/cold-wallet-vs-hot-wallet/) explains the tradeoff in more detail.
+
+If you are choosing a device, [Ledger's buying guide](https://www.ledger.com/academy/buying-a-ledger-from-a-third-party) recommends buying from Ledger or an authorized reseller, checking the "Sold by" line against its official list, and warns that unauthorized resellers operate on marketplaces including Amazon. It also says a genuine device never arrives with a recovery phrase already set.
+
+<WalletPicks heading="Want your keys off your phone?" />
+
+## Who should know where your seed phrase is?
+
+Someone you trust should know how to find it, even if they never see the words. The [FDIC](https://www.fdic.gov/consumer-resource-center/2018-safe-deposit-boxes-home-safes-and-your-valuables) says access to a safe deposit box after you die depends on state law, and the [SEC](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0) says losing the key means losing access permanently.
+
+That leaves a gap: a phrase nobody can find is as lost as a phrase that burned. Telling someone where the paper is kept is different from giving them the words.
+
+What nobody outside that circle should ever get is the words themselves. The SEC says never share your private keys or seed phrases. The [Canadian Anti-Fraud Centre](https://fcnb.ca/en/news-alerts/cafc-bulletin-cryptocurrency-wallet-fraud) says no police service, government agency, financial institution, wallet provider or legitimate support service will ask you to send it. More of that pattern is in [Crypto scams to avoid](/articles/crypto-scams-to-avoid/).
+
+## What should you read next?
+
+If the words are not on paper yet, read [How to back up a seed phrase](/articles/how-to-back-up-a-seed-phrase/) first. It covers writing them in order and checking the copy against the screen, the step every storage plan depends on.
+
+If you want the basics of what the words do, [What is a seed phrase?](/articles/what-is-a-seed-phrase/) explains it. Both sit in the [Wallets and security](/pillars/wallets-and-security/) hub.
+
+<p class="next-step"><a href="/articles/how-to-back-up-a-seed-phrase/">Next: how to back up a seed phrase</a></p>
+
+<SafetyKitCTA />
+
+## A note on advice
+
+This page is general education, not financial advice. It is not a recommendation to buy, sell or hold any asset, or to use any wallet, bank, safe or backup product. A paper copy, checked and stored privately, is a complete backup. Read the [full disclaimer](/disclaimer/).

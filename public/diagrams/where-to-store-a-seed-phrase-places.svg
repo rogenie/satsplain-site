@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="860" viewBox="0 0 440 860" role="img">
+  <title>Three places for a paper seed phrase, compared</title>
+  <desc>A hidden safe at home: you control who gets in, but a burglar can reach it and fire or water can damage it. A bank safe deposit box: harder to break into, but contents are not FDIC-insured and access after death depends on state law. A second private place: one event is less likely to destroy both copies, but it is one more place to keep private.</desc>
+  <rect width="440" height="860" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#2A9D8F"/>
+  <text x="28" y="50" fill="#14213D" font-family="Georgia, serif" font-size="24">What each place covers</text>
+  <text x="28" y="78" fill="#475569" font-family="Georgia, serif" font-size="15">No single place is perfect. Two cover each other.</text>
+  <g font-family="Georgia, serif">
+    <rect x="24" y="104" width="392" height="216" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+    <rect x="24" y="104" width="10" height="216" rx="4" fill="#F2A541"/>
+    <text x="52" y="142" fill="#14213D" font-size="20">Hidden safe at home</text>
+    <text x="52" y="176" fill="#2A9D8F" font-size="16">+ You control who gets in (Trezor)</text>
+    <text x="52" y="204" fill="#2A9D8F" font-size="16">+ You can reach it any time</text>
+    <text x="52" y="238" fill="#C2410C" font-size="16">- Easier for a burglar to open (FDIC)</text>
+    <text x="52" y="266" fill="#C2410C" font-size="16">- Fire, water, sunlight can damage it</text>
+    <text x="52" y="300" fill="#475569" font-size="14">Ledger says use a bank vault instead.</text>
+  </g>
+  <g font-family="Georgia, serif">
+    <rect x="24" y="340" width="392" height="230" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+    <rect x="24" y="340" width="10" height="230" rx="4" fill="#14213D"/>
+    <text x="52" y="378" fill="#14213D" font-size="20">Bank safe deposit box</text>
+    <text x="52" y="412" fill="#2A9D8F" font-size="16">+ Harder to break into (FDIC, Ledger)</text>
+    <text x="52" y="440" fill="#2A9D8F" font-size="16">+ Away from your home</text>
+    <text x="52" y="474" fill="#C2410C" font-size="16">- Not a deposit: not FDIC-insured</text>
+    <text x="52" y="502" fill="#C2410C" font-size="16">- Joint renters can remove items</text>
+    <text x="52" y="530" fill="#C2410C" font-size="16">- Access after death: state law</text>
+    <text x="52" y="556" fill="#475569" font-size="14">Read your safe-deposit agreement.</text>
+  </g>
+  <g font-family="Georgia, serif">
+    <rect x="24" y="590" width="392" height="190" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+    <rect x="24" y="590" width="10" height="190" rx="4" fill="#2A9D8F"/>
+    <text x="52" y="628" fill="#14213D" font-size="20">Both: two private places</text>
+    <text x="52" y="662" fill="#2A9D8F" font-size="16">+ One fire or flood is less likely</text>
+    <text x="52" y="690" fill="#2A9D8F" font-size="16">   to destroy both copies</text>
+    <text x="52" y="724" fill="#C2410C" font-size="16">- Each copy is a full key</text>
+    <text x="52" y="752" fill="#C2410C" font-size="16">- Two places to keep private</text>
+  </g>
+  <text x="28" y="826" fill="#475569" font-family="Georgia, serif" font-size="14">Sources: bitcoin.org, Trezor, Ledger, FDIC, OCC.</text>
+</svg>
