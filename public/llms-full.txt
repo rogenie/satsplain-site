@@ -382,6 +382,46 @@ Sources:
 - Send and receive troubleshooting (Coinbase Help): https://help.coinbase.com/en/coinbase/trading-and-funding/cryptocurrency-trading-pairs/send-and-receive-troubleshooting
 - Best Practices To Securely Buy Your Ledger Signer (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 
+## Pig butchering scams: the fake profits, then the fee
+
+https://satsplain.com/articles/pig-butchering-scam/
+
+A wrong-number text becomes a friend, then a crypto coach. How the fake profit screen works, why withdrawals need a fee, and what to do, per FinCEN and the FBI.
+
+Key takeaways:
+
+- A pig butchering scam is a long con in which a stranger builds your trust, steers you onto a crypto investment site that shows fabricated returns, then demands taxes or fees when you try to withdraw, according to FinCEN.
+- The rising balance is the trap: FinCEN says the profits are fabricated, and the SEC says fraudsters send fake screenshots and manipulate accounts to show false earnings.
+- A fee or tax you must pay before you can withdraw is the tell. The FBI says it is a final attempt to take more money from victims.
+- The FBI's 2025 report lists 61,559 complaints and $7.228 billion in losses from crypto investment fraud, the largest loss category that year.
+- If you already sent money, stop sending, contact your bank, and report at ic3.gov with the full transaction details. Anyone who offers to recover it for a fee is a second scam.
+
+Common questions:
+
+Q: What is a pig butchering scam?
+A: It is a crypto investment scam in which a stranger builds trust over time, then steers the target onto a fake investment website or app. FinCEN says the name comes from fattening a hog before slaughter, and that the scammers call their victims pigs.
+
+Q: Why is it called pig butchering?
+A: FinCEN says the scams resemble the practice of fattening a hog before slaughter, and that the scammers refer to their victims as pigs. The CFTC says the gangs call it sha zhu pan.
+
+Q: How do you know if it's a pig butchering scam?
+A: The CFTC lists six warning signs: a new online friend moves you to a private messaging app, never meets in person, claims to be rich from crypto or currency trading, recommends a trading site that only accepts crypto, tells you to send funds to their wallet or a particular platform, and you make a lot of money quickly or easily.
+
+Q: Can you get your money back from a pig butchering scam?
+A: Often not. The SEC says that if money was sent in crypto, you likely will never see it again. The FBI still says to file a complaint at ic3.gov regardless of the amount lost, and to contact your financial institution right away. The FBI also warns that victims are targeted by recovery scams.
+
+Q: Why do they ask for a fee before I can withdraw?
+A: Because the fee is the last part of the scam. FinCEN says the scammer may demand purported taxes or early withdrawal fees, and the FBI says victims are charged taxes and fees as a final attempt to take money from them.
+
+Sources:
+
+- FinCEN Alert on Prevalent Virtual Currency Investment Scam Commonly Known as "Pig Butchering" (FIN-2023-Alert005) (Financial Crimes Enforcement Network, U.S. Department of the Treasury): https://www.fincen.gov/sites/default/files/shared/FinCEN_Alert_Pig_Butchering_FINAL_508c.pdf
+- FinCEN Identifies Nearly $13 Billion Linked to Suspected Digital Asset Scams Operated by Overseas Scam Centers (Financial Crimes Enforcement Network, U.S. Department of the Treasury): https://www.fincen.gov/news/news-releases/fincen-identifies-nearly-13-billion-linked-suspected-digital-asset-scams
+- 2025 IC3 Annual Report (FBI Internet Crime Complaint Center): https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf
+- Customer Advisory: Six Warning Signs of Online Financial Romance Frauds (U.S. Commodity Futures Trading Commission): https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RomanceScam.html
+- Relationship Investment Scams: Investor Alert (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/relationship-investment-scams-investor-alert
+- Best Practices To Securely Buy Your Ledger Signer (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
+
 ## Cold wallet vs hot wallet: is crypto safer offline?
 
 https://satsplain.com/articles/cold-wallet-vs-hot-wallet/
