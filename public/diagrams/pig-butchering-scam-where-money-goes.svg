@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="620" viewBox="0 0 440 620" role="img">
+  <title>What the scam app shows compared with where the crypto went</title>
+  <desc>Two panels. The top panel, what the app shows: a balance that rose from your deposit to a much larger number, with a note that the scammer controls the screen. The bottom panel, where the crypto went: an arrow from your exchange account to a wallet address the scammer gave you, labeled their wallet, not yours.</desc>
+  <rect width="440" height="620" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#2A9D8F"/>
+  <text x="28" y="48" fill="#14213D" font-family="Georgia, serif" font-size="25">The screen is not the money</text>
+  <text x="28" y="76" fill="#475569" font-family="Georgia, serif" font-size="15">FinCEN: the returns shown are fabricated</text>
+  <g font-family="Georgia, serif">
+    <rect x="24" y="100" width="392" height="220" rx="18" fill="#FFFFFF" stroke="#14213D" stroke-width="3"/>
+    <text x="44" y="134" font-size="19" fill="#14213D">What the app shows</text>
+    <line x1="52" y1="270" x2="392" y2="270" stroke="#CBD5E1" stroke-width="2"/>
+    <polyline points="56,262 120,250 184,232 248,208 312,176 380,146" fill="none" stroke="#2A9D8F" stroke-width="5"/>
+    <circle cx="56" cy="262" r="6" fill="#14213D"/>
+    <text x="60" y="294" font-size="14" fill="#475569">your deposit</text>
+    <text x="388" y="294" text-anchor="end" font-size="14" fill="#475569">"profit"</text>
+    <text x="44" y="166" font-size="15" fill="#C2410C">The scammer controls this number.</text>
+    <rect x="24" y="344" width="392" height="200" rx="18" fill="#FFF1EA" stroke="#C2410C" stroke-width="3"/>
+    <text x="44" y="378" font-size="19" fill="#C2410C">Where the crypto went</text>
+    <rect x="44" y="404" width="132" height="76" rx="12" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <text x="110" y="436" text-anchor="middle" font-size="15" fill="#0F172A">Your exchange</text>
+    <text x="110" y="458" text-anchor="middle" font-size="15" fill="#0F172A">account</text>
+    <path d="M182 442 L250 442" stroke="#C2410C" stroke-width="4"/>
+    <path d="M244 433 L258 442 L244 451 Z" fill="#C2410C"/>
+    <rect x="264" y="404" width="132" height="76" rx="12" fill="#FFFFFF" stroke="#C2410C" stroke-width="2"/>
+    <text x="330" y="436" text-anchor="middle" font-size="15" fill="#0F172A">Address they</text>
+    <text x="330" y="458" text-anchor="middle" font-size="15" fill="#0F172A">gave you</text>
+    <text x="220" y="516" text-anchor="middle" font-size="16" fill="#14213D">Their wallet, not yours.</text>
+    <rect x="24" y="560" width="392" height="40" rx="12" fill="#14213D"/>
+    <text x="220" y="586" text-anchor="middle" font-size="15" fill="#FFFFFF">A sent transfer usually cannot be pulled back.</text>
+  </g>
+</svg>

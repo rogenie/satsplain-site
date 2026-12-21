@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="700" viewBox="0 0 440 700" role="img">
+  <title>Four stages of a pig butchering scam</title>
+  <desc>Four stages of a pig butchering scam, top to bottom. One, a wrong-number text or a friendly message on social media or a dating site. Two, the chat moves to a private app and trust builds over time. Three, they steer you to a crypto trading site, and the balance shows fabricated gains. Four, when you try to withdraw, you are told to pay taxes or fees first.</desc>
+  <rect width="440" height="700" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#2A9D8F"/>
+  <text x="28" y="48" fill="#14213D" font-family="Georgia, serif" font-size="25">How the script runs</text>
+  <text x="28" y="76" fill="#475569" font-family="Georgia, serif" font-size="15">From FinCEN, CFTC and SEC alerts</text>
+  <g font-family="Georgia, serif">
+    <rect x="24" y="100" width="392" height="112" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <circle cx="62" cy="156" r="22" fill="#2A9D8F"/><text x="62" y="163" text-anchor="middle" font-size="20" fill="#FFFFFF">1</text>
+    <text x="100" y="140" font-size="18" fill="#14213D">First contact</text>
+    <text x="100" y="166" font-size="15" fill="#0F172A">A "wrong number" text, or a message</text>
+    <text x="100" y="188" font-size="15" fill="#0F172A">on social media or a dating site.</text>
+    <path d="M220 214 L220 232" stroke="#14213D" stroke-width="3"/><path d="M213 228 L220 238 L227 228 Z" fill="#14213D"/>
+    <rect x="24" y="240" width="392" height="112" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <circle cx="62" cy="296" r="22" fill="#2A9D8F"/><text x="62" y="303" text-anchor="middle" font-size="20" fill="#FFFFFF">2</text>
+    <text x="100" y="280" font-size="18" fill="#14213D">Trust</text>
+    <text x="100" y="306" font-size="15" fill="#0F172A">The chat moves to a private app.</text>
+    <text x="100" y="328" font-size="15" fill="#0F172A">Trust builds over time.</text>
+    <path d="M220 354 L220 372" stroke="#14213D" stroke-width="3"/><path d="M213 368 L220 378 L227 368 Z" fill="#14213D"/>
+    <rect x="24" y="380" width="392" height="112" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <circle cx="62" cy="436" r="22" fill="#2A9D8F"/><text x="62" y="443" text-anchor="middle" font-size="20" fill="#FFFFFF">3</text>
+    <text x="100" y="420" font-size="18" fill="#14213D">The "investment"</text>
+    <text x="100" y="446" font-size="15" fill="#0F172A">A trading site they picked shows</text>
+    <text x="100" y="468" font-size="15" fill="#0F172A">gains that were fabricated.</text>
+    <path d="M220 494 L220 512" stroke="#14213D" stroke-width="3"/><path d="M213 508 L220 518 L227 508 Z" fill="#14213D"/>
+    <rect x="24" y="520" width="392" height="112" rx="16" fill="#FFF1EA" stroke="#C2410C" stroke-width="3"/>
+    <circle cx="62" cy="576" r="22" fill="#C2410C"/><text x="62" y="583" text-anchor="middle" font-size="20" fill="#FFFFFF">4</text>
+    <text x="100" y="560" font-size="18" fill="#C2410C">The fee</text>
+    <text x="100" y="586" font-size="15" fill="#0F172A">To withdraw, you must pay "taxes"</text>
+    <text x="100" y="608" font-size="15" fill="#0F172A">or fees first. Stop here.</text>
+    <text x="220" y="668" text-anchor="middle" font-size="15" fill="#475569">Step 4 is the tell. Do not pay to get money out.</text>
+  </g>
+</svg>
