@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img">
+  <title>Crypto tax if you didn't sell</title>
+  <desc>Two cards. The first, usually no tax by itself, lists bought and held, moved between your own wallets, and the price went up or down. The second, can count with no cash out, lists swapped coin for coin, got staking rewards, and paid with crypto.</desc>
+  <rect width="800" height="450" rx="28" fill="#FAF8F3"/>
+  <rect width="800" height="10" fill="#2A9D8F"/>
+  <g font-family="Georgia, serif">
+    <text x="40" y="64" fill="#14213D" font-size="32">You didn't sell. Does it count?</text>
+    <text x="40" y="98" fill="#475569" font-size="18">Tax follows what you did, not whether cash hit your bank.</text>
+    <rect x="40" y="128" width="348" height="270" rx="16" fill="#E6F4F1" stroke="#2A9D8F" stroke-width="2"/>
+    <text x="64" y="168" fill="#14213D" font-size="22">Usually no tax by itself</text>
+    <line x1="64" y1="184" x2="364" y2="184" stroke="#2A9D8F"/>
+    <g fill="#2A9D8F"><circle cx="74" cy="222" r="7"/><circle cx="74" cy="282" r="7"/><circle cx="74" cy="342" r="7"/></g>
+    <g fill="#14213D" font-size="19">
+      <text x="96" y="228">Bought and held</text>
+      <text x="96" y="288">Moved between your wallets</text>
+      <text x="96" y="348">The price went up or down</text>
+    </g>
+    <rect x="412" y="128" width="348" height="270" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <rect x="412" y="128" width="348" height="56" rx="16" fill="#F2A541" stroke="#14213D" stroke-width="2"/>
+    <text x="436" y="165" fill="#14213D" font-size="22">Can count, with no cash out</text>
+    <g fill="#14213D"><circle cx="446" cy="222" r="7"/><circle cx="446" cy="282" r="7"/><circle cx="446" cy="342" r="7"/></g>
+    <g fill="#14213D" font-size="19">
+      <text x="468" y="228">Swapped coin for coin</text>
+      <text x="468" y="288">Got staking rewards</text>
+      <text x="468" y="348">Paid for something in crypto</text>
+    </g>
+    <text x="40" y="430" fill="#475569" font-size="15">Based on the IRS digital assets page. General education, not tax advice.</text>
+  </g>
+</svg>

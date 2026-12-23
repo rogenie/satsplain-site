@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="700" viewBox="0 0 440 700" role="img">
+  <title>Three questions to ask if you did not sell</title>
+  <desc>Three questions, top to bottom. One, did you swap, spend or pay a fee in crypto? If yes, that can be a gain or loss. Two, did you receive crypto from staking, mining, an airdrop or work? If yes, that is generally income. Three, did you only buy with dollars, hold, or move coins between your own wallets? Then it is generally not taxable by itself.</desc>
+  <rect width="440" height="700" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#2A9D8F"/>
+  <g font-family="Georgia, serif">
+    <text x="28" y="48" fill="#14213D" font-size="25">Three questions to ask</text>
+    <text x="28" y="76" fill="#475569" font-size="15">From the IRS digital assets page</text>
+    <rect x="24" y="100" width="392" height="170" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <circle cx="60" cy="138" r="20" fill="#F2A541" stroke="#14213D"/><text x="60" y="145" text-anchor="middle" font-size="19" fill="#14213D">1</text>
+    <text x="94" y="134" font-size="17" fill="#14213D">Did you swap it, spend it,</text>
+    <text x="94" y="158" font-size="17" fill="#14213D">or pay a fee with it?</text>
+    <rect x="44" y="184" width="352" height="66" rx="10" fill="#FDF1DE"/>
+    <text x="60" y="212" font-size="16" fill="#14213D">Yes: this can be a gain or a loss,</text>
+    <text x="60" y="234" font-size="16" fill="#14213D">even with no dollars received.</text>
+    <rect x="24" y="290" width="392" height="170" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <circle cx="60" cy="328" r="20" fill="#F2A541" stroke="#14213D"/><text x="60" y="335" text-anchor="middle" font-size="19" fill="#14213D">2</text>
+    <text x="94" y="324" font-size="17" fill="#14213D">Did you receive any? Staking,</text>
+    <text x="94" y="348" font-size="17" fill="#14213D">mining, an airdrop, or pay?</text>
+    <rect x="44" y="374" width="352" height="66" rx="10" fill="#FDF1DE"/>
+    <text x="60" y="402" font-size="16" fill="#14213D">Yes: generally income, at its dollar</text>
+    <text x="60" y="424" font-size="16" fill="#14213D">value when you received it.</text>
+    <rect x="24" y="480" width="392" height="170" rx="16" fill="#FFFFFF" stroke="#2A9D8F" stroke-width="2"/>
+    <circle cx="60" cy="518" r="20" fill="#2A9D8F"/><text x="60" y="525" text-anchor="middle" font-size="19" fill="#FFFFFF">3</text>
+    <text x="94" y="514" font-size="17" fill="#14213D">Did you only buy with dollars, hold,</text>
+    <text x="94" y="538" font-size="17" fill="#14213D">or move it between your wallets?</text>
+    <rect x="44" y="564" width="352" height="66" rx="10" fill="#E6F4F1"/>
+    <text x="60" y="592" font-size="16" fill="#14213D">Yes, only that: generally not taxable</text>
+    <text x="60" y="614" font-size="16" fill="#14213D">by itself.</text>
+    <text x="220" y="680" text-anchor="middle" font-size="14" fill="#475569">One year can have a yes to more than one.</text>
+  </g>
+</svg>
