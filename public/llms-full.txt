@@ -734,3 +734,39 @@ Sources:
 - Steps to send crypto (Coinbase Help): https://help.coinbase.com/en/coinbase/getting-started/getting-started-with-coinbase/send-and-receive
 - Best Practices To Securely Buy Your Ledger Signer (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 
+## Crypto tax if you didn't sell: swaps and rewards count
+
+https://satsplain.com/articles/crypto-tax-if-you-didnt-sell/
+
+Holding crypto generally isn't taxed. But a coin-for-coin swap, a staking reward, or paying with crypto can be, even if no dollars reached your bank.
+
+Key takeaways:
+
+- If you only bought crypto with dollars and held it, the IRS says that generally is not taxable by itself, but swapping coins, receiving staking rewards, or paying with crypto can be, even if you never sold for dollars.
+- In June 2026 the U.S. Tax Court held that staking rewards were income in the year received, even though the holder chose not to sell them.
+- A price drop is not a loss you can claim while you still hold the coin and it still has value, according to a 2023 IRS legal memo.
+
+Common questions:
+
+Q: Do I have to report crypto on my taxes if I only bought and held?
+A: You still answer the digital asset question on your return. The IRS says you generally answer No if your only activity was holding digital assets in a wallet or account, or buying them with U.S. dollars without selling, exchanging, or otherwise disposing of them.
+
+Q: Is swapping one crypto for another a taxable event?
+A: It can be. The IRS says exchanging digital assets for other digital assets that differ materially produces a capital gain or loss, measured in U.S. dollars, even though no cash is paid out.
+
+Q: Do I pay taxes on staking rewards if I don't sell them?
+A: Generally yes. Revenue Ruling 2023-14 says rewards are included in gross income in the year you gain dominion and control over them, meaning you can sell, exchange, or otherwise dispose of them. The Tax Court reached the same result in June 2026 without relying on that ruling.
+
+Q: Can I claim a loss if my crypto dropped but I still have it?
+A: Generally not from the price drop alone. A 2023 IRS Chief Counsel memo concluded that a holder whose coin fell below one cent, but still had value and had not been sold or abandoned, had no deductible loss.
+
+Sources:
+
+- Digital assets (Internal Revenue Service): https://www.irs.gov/filing/digital-assets
+- Frequently asked questions on digital asset transactions (Internal Revenue Service): https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-digital-asset-transactions
+- Revenue Ruling 2023-14 (Internal Revenue Service): https://www.irs.gov/pub/irs-drop/rr-23-14.pdf
+- Paschall v. Commissioner, T.C. Memo. 2026-46 (United States Tax Court (copy hosted by the IRS)): https://www.irs.gov/pub/irs-sbse/united-states-tc-memo-2026-46.pdf
+- Judicial and Administrative Developments in the Tax Treatment of Digital Assets (R49334) (Congressional Research Service, via EveryCRSReport): https://www.everycrsreport.com/files/2026-09-21_R49334_2c53a6b3d37b81c187f98e1c340c945b0ae6740c.html
+- Chief Counsel Advice 202302011 (IRS Office of Chief Counsel): https://www.irs.gov/pub/irs-wd/202302011.pdf
+- Historic Digital Asset Tax Legislation Advances (House Committee on Ways and Means): https://waysandmeans.house.gov/2026/09/16/historic-digital-asset-tax-legislation-advances-to-keep-america-the-crypto-capital-of-the-world/
+

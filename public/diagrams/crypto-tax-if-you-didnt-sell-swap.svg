@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="620" viewBox="0 0 440 620" role="img">
+  <title>How a coin-for-coin swap becomes a gain</title>
+  <desc>A made-up example. You paid 500 dollars for coin A. You swap it for coin B when it is worth 800 dollars. The gain is 300 dollars, though no cash reached your bank. Your starting cost for coin B is 800 dollars. Fees are left out.</desc>
+  <rect width="440" height="620" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#2A9D8F"/>
+  <g font-family="Georgia, serif">
+    <text x="28" y="48" fill="#14213D" font-size="25">A swap, in dollars</text>
+    <text x="28" y="76" fill="#475569" font-size="15">Made-up numbers, fees left out</text>
+    <rect x="28" y="100" width="384" height="84" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <text x="52" y="134" font-size="16" fill="#475569">You bought coin A for</text>
+    <text x="52" y="166" font-size="25" fill="#14213D">$500</text>
+    <path d="M220 186 V206" stroke="#14213D" stroke-width="3"/><path d="M212 202 L220 214 L228 202 Z" fill="#14213D"/>
+    <rect x="28" y="218" width="384" height="84" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <text x="52" y="252" font-size="16" fill="#475569">You swap it for coin B, worth</text>
+    <text x="52" y="284" font-size="25" fill="#14213D">$800</text>
+    <path d="M220 304 V324" stroke="#14213D" stroke-width="3"/><path d="M212 320 L220 332 L228 320 Z" fill="#14213D"/>
+    <rect x="28" y="336" width="384" height="110" rx="16" fill="#F2A541" stroke="#14213D" stroke-width="2"/>
+    <text x="52" y="370" font-size="16" fill="#14213D">$800 minus $500: your gain is</text>
+    <text x="52" y="402" font-size="25" fill="#14213D">$300</text>
+    <text x="52" y="430" font-size="15" fill="#14213D">Cash that reached your bank: $0</text>
+    <rect x="28" y="470" width="384" height="110" rx="16" fill="#E6F4F1" stroke="#2A9D8F" stroke-width="2"/>
+    <text x="52" y="504" font-size="16" fill="#14213D">Your starting cost for coin B is</text>
+    <text x="52" y="536" font-size="25" fill="#14213D">$800</text>
+    <text x="52" y="564" font-size="15" fill="#14213D">Write it down. The next sale uses it.</text>
+  </g>
+</svg>
