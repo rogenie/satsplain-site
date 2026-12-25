@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img">
+<title>SIM swap: when your number moves, so do your codes</title>
+<desc>Your phone shows no service while the thief's phone receives your login code. Two fixes: lock the number, and drop text codes.</desc>
+<rect width="800" height="450" rx="28" fill="#FAF8F3"/>
+<rect width="800" height="8" fill="#2A9D8F"/>
+<g font-family="Georgia, serif">
+<text x="40" y="62" fill="#14213D" font-size="32">When your number moves, so do your codes</text>
+<g stroke="#14213D" stroke-width="3"><rect x="110" y="94" width="150" height="232" rx="22" fill="#FFFFFF"/><rect x="540" y="94" width="150" height="232" rx="22" fill="#FFFFFF"/></g>
+<text x="185" y="130" text-anchor="middle" font-size="18" fill="#14213D">Your phone</text>
+<g fill="#CBD5E1"><rect x="150" y="196" width="12" height="16"/><rect x="169" y="186" width="12" height="26"/><rect x="188" y="176" width="12" height="36"/><rect x="207" y="166" width="12" height="46"/></g>
+<path d="M144 220 L226 158" stroke="#C2410C" stroke-width="5"/>
+<text x="185" y="260" text-anchor="middle" font-size="19" fill="#C2410C">No Service</text>
+<text x="615" y="130" text-anchor="middle" font-size="18" fill="#C2410C">Thief's phone</text>
+<rect x="556" y="162" width="118" height="82" rx="12" fill="#FFF1EA" stroke="#C2410C" stroke-width="2"/>
+<text x="615" y="192" text-anchor="middle" font-size="15" fill="#0F172A">Your code is</text>
+<text x="615" y="224" text-anchor="middle" font-size="24" fill="#14213D">••••••</text>
+<path d="M286 210 H498" stroke="#14213D" stroke-width="4"/><path d="M494 198 L516 210 L494 222 Z" fill="#14213D"/>
+<rect x="322" y="156" width="148" height="38" rx="19" fill="#F2A541" stroke="#14213D" stroke-width="2"/><text x="396" y="181" text-anchor="middle" font-size="18" fill="#14213D">your number</text>
+<rect x="40" y="350" width="348" height="68" rx="16" fill="#E6F4F1" stroke="#2A9D8F" stroke-width="2"/><rect x="412" y="350" width="348" height="68" rx="16" fill="#E6F4F1" stroke="#2A9D8F" stroke-width="2"/>
+<text x="214" y="380" text-anchor="middle" font-size="19" fill="#14213D">1. Lock the number</text><text x="214" y="404" text-anchor="middle" font-size="15" fill="#475569">free, in your carrier's app</text>
+<text x="586" y="380" text-anchor="middle" font-size="19" fill="#14213D">2. Drop text codes</text><text x="586" y="404" text-anchor="middle" font-size="15" fill="#475569">use a passkey, key or app</text>
+</g>
+</svg>

@@ -1,0 +1,219 @@
+---
+title: "SIM swap crypto theft: lock your number, drop text codes"
+description: "A SIM swap sends your text codes to a thief's phone. How it reaches crypto accounts, the free lock US carriers must now offer, and what to use instead of SMS."
+slug: sim-swap-crypto
+pillar: wallets-and-security
+tags:
+  - security
+  - safety
+  - beginners
+  - sim-swap
+publishDate: 2026-12-25
+updatedDate: 2026-12-25
+author: Satsplain Research Desk
+readingLevel: beginner
+featuredImage: "/images/articles/sim-swap-crypto.svg"
+featuredImageAlt: "Two phones side by side. The left phone, yours, shows no service. The right phone, the thief's, shows a text with a login code arriving. An arrow labeled your number moves from left to right. A band below lists two fixes: lock the number with your carrier, and move login codes off text messages."
+featuredImageWidth: 800
+featuredImageHeight: 450
+keyTakeaways:
+  - "A SIM swap moves your phone number to a thief's device, so your text-message login codes go to them. To protect a crypto account, lock your number with your carrier and replace text codes with a passkey, security key or authenticator app."
+  - "US wireless carriers must now offer a free lock that blocks SIM changes. Federal rules required compliance by December 17, 2026, and by December 18 for a matching lock on moving your number to another carrier."
+  - "Coinbase calls text messages its default sign-in method and \"the least secure option.\""
+  - "The first sign is often a phone that suddenly loses calls, texts and data. Contact your carrier right away, then change your passwords."
+  - "The FBI logged 971 SIM swap complaints and about $17.4 million in reported losses in 2025, all types of accounts included."
+faq:
+  - question: "What is a SIM swap in crypto?"
+    answer: "It is when a criminal gets your mobile carrier to move your phone number to a SIM they control, then uses the texts sent to your number to reset passwords and sign in to your accounts, including crypto accounts. The FBI says the criminal receives the victim's calls, texts and other data."
+  - question: "Is an authenticator app safer than SMS for crypto?"
+    answer: "Against a SIM swap, yes. The FTC says text message verification may not stop a SIM swap and suggests an authentication app or a security key. An app code can still be typed into a fake website, and NIST says one-time codes are not phishing-resistant."
+  - question: "How do I know if I have been SIM swapped?"
+    answer: "The FTC describes two possible signs: your phone suddenly loses data, texts and calls, or your provider tells you that your SIM was activated on a new device when you did not ask for it. Contact your provider right away."
+  - question: "Can I stop a SIM swap from happening?"
+    answer: "You can make it much harder. US carriers must offer a free account lock, and under the federal rule the carrier may not carry out a SIM change until the customer turns the lock off. The lock does not protect against phishing or a stolen password."
+  - question: "Can a SIM swap steal crypto from a hardware wallet?"
+    answer: "Not through your phone number alone. A private key is what authorizes a transaction, and a hardware wallet does not use text codes to sign. If your seed phrase is saved in an email or cloud account that resets by text, the thief could reach it there."
+sources:
+  - title: "47 CFR 64.2010: Safeguards on the disclosure of customer proprietary network information"
+    url: "https://www.law.cornell.edu/cfr/text/47/64.2010"
+    publisher: "Federal Communications Commission rule, via Cornell Legal Information Institute"
+    accessed: "2026-12-25"
+  - title: "47 CFR 52.37: Number portability requirements for wireless providers"
+    url: "https://www.law.cornell.edu/cfr/text/47/52.37"
+    publisher: "Federal Communications Commission rule, via Cornell Legal Information Institute"
+    accessed: "2026-12-25"
+  - title: "Criminals Increasing SIM Swap Schemes to Steal Millions of Dollars from US Public"
+    url: "https://www.ic3.gov/PSA/2022/PSA220208"
+    publisher: "FBI Internet Crime Complaint Center"
+    accessed: "2026-12-25"
+  - title: "2025 IC3 Annual Report"
+    url: "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf"
+    publisher: "FBI Internet Crime Complaint Center"
+    accessed: "2026-12-25"
+  - title: "SIM Swap Scams: How to Protect Yourself"
+    url: "https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself"
+    publisher: "Federal Trade Commission"
+    accessed: "2026-12-25"
+  - title: "Digital Identity Guidelines, SP 800-63B-4: Authenticators"
+    url: "https://pages.nist.gov/800-63-4/sp800-63b/authenticators"
+    publisher: "National Institute of Standards and Technology"
+    accessed: "2026-12-25"
+  - title: "Set up 2-factor authentication (2FA)"
+    url: "https://help.coinbase.com/en/coinbase/getting-started/getting-started-with-coinbase/passkeys"
+    publisher: "Coinbase Help"
+    accessed: "2026-12-25"
+  - title: "Learn About AT&T Wireless Account Lock"
+    url: "https://www.att.com/support/article/wireless/000102016/"
+    publisher: "AT&T Support"
+    accessed: "2026-12-25"
+  - title: "SIM Protection"
+    url: "https://www.t-mobile.com/support/plans-features/sim-protection/"
+    publisher: "T-Mobile Support"
+    accessed: "2026-12-25"
+  - title: "My Verizon app: Enable or disable SIM Protection and Number Lock"
+    url: "https://www.verizon.com/support/knowledge-base-309293/"
+    publisher: "Verizon Support"
+    accessed: "2026-12-25"
+  - title: "Crypto Asset Custody Basics for Retail Investors: Investor Bulletin"
+    url: "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0"
+    publisher: "SEC Office of Investor Education and Assistance"
+    accessed: "2026-12-25"
+  - title: "Best Practices To Securely Buy Your Ledger Signer"
+    url: "https://www.ledger.com/academy/buying-a-ledger-from-a-third-party"
+    publisher: "Ledger Academy"
+    accessed: "2026-12-25"
+draft: false
+---
+
+import Figure from '../../components/Figure.astro';
+import WalletPicks from '../../components/WalletPicks.astro';
+
+Your phone says "No Service." You restart it. Still nothing.
+
+It could be an outage. It could also mean your number now rings on someone else's phone, and so do your login codes.
+
+That is a SIM swap. If your crypto app texts you a code to sign in, your phone number is part of your lock. The [FTC](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) warns that text message verification may not stop this. Two settings do most of the work instead, and this page walks through both.
+
+## What is a SIM swap?
+
+A SIM swap is when a criminal gets your mobile carrier to move your phone number onto a SIM they control. Your phone goes quiet. Theirs starts getting your calls and texts. The [FBI](https://www.ic3.gov/PSA/2022/PSA220208) says criminals do it by impersonating you, paying off a carrier employee, or hacking a carrier's systems.
+
+Your SIM is the card, physical or built in, that ties your number to your phone.
+
+People really do switch phones, so carriers move numbers all day. The [FTC](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) describes the usual trick: the scammer calls your provider, says your phone was lost or damaged, and asks for a new SIM to be activated on a phone they own.
+
+There is a close cousin called port-out fraud. There, your number is moved to a different carrier. The result is the same.
+
+## How does a SIM swap reach your crypto account?
+
+Through the text messages. Once a thief has your number, they can ask your email or crypto app to reset the password, and the code goes to them. The [FBI](https://www.ic3.gov/PSA/2022/PSA220208) says criminals request password resets on a victim's email and other accounts, then use the texted login codes to get in.
+
+Notice what did not happen. Nobody broke the blockchain. Nobody guessed your password. The account simply trusted your phone number.
+
+Email matters as much as the crypto app. If your email resets by text, a thief can use it to reset almost everything else.
+
+And a crypto transfer usually cannot be pulled back once it is sent. Our guide to [crypto wallet addresses](/articles/what-is-a-crypto-wallet-address/) explains why.
+
+<Figure
+  src="/diagrams/sim-swap-crypto-path.svg"
+  width={440}
+  height={700}
+  alt="Four steps of a SIM swap, top to bottom. One, the thief contacts your carrier and pretends to be you. Two, your number moves to their SIM and your phone loses service. Three, they ask for a password reset and the text code goes to them. Four, they sign in to your email or crypto account. Notes show that a carrier lock blocks step two, and dropping text codes blocks step three."
+  caption="The path the FBI describes, and where each of the two settings breaks it."
+/>
+
+## Is text message 2FA safe for crypto?
+
+It is the weakest common choice. A text code protects you if someone only has your password, but it goes wherever your phone number goes. [Coinbase](https://help.coinbase.com/en/coinbase/getting-started/getting-started-with-coinbase/passkeys) says text message is its default method and "the least secure option."
+
+The US standards agency agrees that texts need care. [NIST](https://pages.nist.gov/800-63-4/sp800-63b/authenticators) labels codes sent over the phone network "restricted," and says services should consider warning signs such as a SIM change or a number transfer before sending one.
+
+So should you turn text codes off today? Not first. Add the stronger method, check that it works, and then remove texts. The [SEC](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0) advises strong passwords and multi-factor authentication for online crypto accounts, and a text code is still a second step while you switch.
+
+## What is the best 2FA for crypto instead of SMS?
+
+A passkey or a security key, if your app offers one. An authenticator app is the next step down, and still a real step up from texts. None of the three depends on your phone number, so moving your number to another SIM does not hand over the login.
+
+Here is what each one does:
+
+- **Passkey.** Your phone or computer signs you in, usually with your face, fingerprint or screen lock. [Coinbase](https://help.coinbase.com/en/coinbase/getting-started/getting-started-with-coinbase/passkeys) says passkeys are generated on your device.
+- **Security key.** A small physical key you plug in or tap. Coinbase lists two security keys as its highest-security setup.
+- **Authenticator app.** An app such as Google Authenticator or Duo shows a code that keeps changing.
+
+The app has one gap. You can still be fooled into typing its code on a fake website. [NIST](https://pages.nist.gov/800-63-4/sp800-63b/authenticators) puts it plainly: "OTP authentication is not phishing-resistant." OTP means one-time password, the code you type.
+
+Whichever you choose, set up a backup method too. Coinbase suggests one so that losing a device does not lock you out.
+
+Do your email account first, then your crypto app.
+
+<Figure
+  src="/diagrams/sim-swap-crypto-methods.svg"
+  width={440}
+  height={640}
+  alt="Three login methods compared. Text message code: follows your phone number, so a SIM swap sends it to the thief. Authenticator app code: stays on your device, so a SIM swap does not move it, but it can be typed into a fake site. Passkey or security key: stays with your device or key, does not follow your number, and there is no code to type."
+  caption="What a SIM swap changes for each login method. Based on FTC, NIST and Coinbase guidance."
+/>
+
+## How do you lock your number with your carrier?
+
+Turn on the free lock in your carrier's app. A [federal rule](https://www.law.cornell.edu/cfr/text/47/64.2010) says wireless carriers must offer customers a no-cost lock on SIM changes, and may not carry out a change until the customer turns the lock off. The one exception is a line separation request, a legal process for survivors of abuse. Carriers had to comply by December 17, 2026.
+
+A [companion rule](https://www.law.cornell.edu/cfr/text/47/52.37) covers moving your number to another carrier. That one required compliance by December 18, 2026.
+
+Offered is not the same as switched on. Check yours.
+
+- **AT&T:** In the AT&T app, tap the person icon, then **Wireless account lock**. [AT&T](https://www.att.com/support/article/wireless/000102016/) says it is free and blocks SIM and eSIM swaps and number transfers. Prepaid has its own path in the same app.
+- **T-Mobile:** In T-Life, open **Manage**, tap the gear icon, then **Security**, then **SIM Protection**. [T-Mobile](https://www.t-mobile.com/support/plans-features/sim-protection/) has a separate free add-on called Port Out Protection, which you add to each line.
+- **Verizon:** In the My Verizon app, tap **Me**, then **Edit profile and settings**, and find **Security**. Turn on both **SIM Protection** and **Number Lock**. [Verizon](https://www.verizon.com/support/knowledge-base-309293/) says the first blocks changes that need a new SIM and the second blocks transfers to another carrier.
+
+On another carrier? Look for "SIM lock," "account lock" or "port protection" in the app, or ask support for the free lock.
+
+Menus move, so the names may shift. When you buy a new phone, you turn the lock off, switch, and turn it back on.
+
+The same [rule](https://www.law.cornell.edu/cfr/text/47/64.2010) also says carriers must notify you right away about a SIM change request, before it is carried out. If you get that message and did not ask for a change, treat it as real and contact your carrier. Use the number on your bill, not a link in the text.
+
+## Can a SIM swap empty a wallet you control yourself?
+
+Not through your phone number alone. In a wallet you control, a private key approves each transaction, not a text code. The [SEC](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0) says a private key "allows you to authorize transactions." Your phone number is not part of that.
+
+There is one side door. If a photo or note of your seed phrase sits in your email or cloud storage, and that account resets by text, a thief could find it there. Paper avoids that. [Where to store a seed phrase](/articles/where-to-store-a-seed-phrase/) covers the options.
+
+Holding your own keys is a tradeoff, not an upgrade for everyone. No company can reset a lost seed phrase for you. [Cold wallet vs hot wallet](/articles/cold-wallet-vs-hot-wallet/) lays out both sides. If you keep crypto in an app, the two settings above are the fix, and they cost nothing.
+
+Thinking about a hardware wallet anyway? [Ledger's buying guide](https://www.ledger.com/academy/buying-a-ledger-from-a-third-party) recommends buying from Ledger or an authorized reseller, checking the "Sold by" line against its official list, and warns that unauthorized resellers operate on marketplaces including Amazon.
+
+<WalletPicks heading="Want keys that don't depend on a phone number?" />
+
+## How common are SIM swaps?
+
+Less common than many scams, but costly when they land. The FBI's [2025 report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf) lists 971 SIM swap complaints and $17,366,758 in reported losses for the year. Of those, 121 complaints and $4,405,259 in losses involved cryptocurrency.
+
+The same report shows the numbers coming down: 1,075 complaints in 2023 and 982 in 2024.
+
+Those are only the cases people reported to the FBI. So this is not a reason to panic. It is a reason to spend a few minutes in two settings menus.
+
+The [FBI](https://www.ic3.gov/PSA/2022/PSA220208) adds one habit that costs nothing: do not post about your crypto on social media or forums.
+
+## What should you do if your phone suddenly loses service?
+
+Contact your carrier right away from another phone or over Wi-Fi, and ask whether your SIM or number was changed. The [FTC](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) says a sudden loss of data, texts and calls can be a sign of a SIM swap. If it was one, getting your number back comes first.
+
+1. **Call your carrier.** Ask them to return your number to you and lock the account. Under the [federal rule](https://www.law.cornell.edu/cfr/text/47/64.2010), carriers must investigate promptly and take reasonable steps to fix it, at no cost to you.
+2. **Change your passwords,** starting with email, then your crypto and bank accounts.
+3. **Tell your crypto app and your bank.** The [FBI](https://www.ic3.gov/PSA/2022/PSA220208) says to ask them to watch your accounts for suspicious logins and transactions.
+4. **Ask your carrier for documentation** of the fraud. The rule says they must provide it if you request it.
+5. **Report it** at ic3.gov and to local police or your FBI field office. If you think the thief has your Social Security, card or bank number, the FTC points to IdentityTheft.gov.
+
+Anyone who then offers to recover your crypto for a fee may be running a second scam. [Crypto scams to avoid](/articles/crypto-scams-to-avoid/) covers that pitch.
+
+## What should you read next?
+
+Check the rest of your account setup next. [How to buy crypto safely](/articles/how-to-buy-crypto-safely/) walks through choosing an app and securing it before any money goes in.
+
+<p class="next-step"><a href="/articles/how-to-buy-crypto-safely/">Next: check your app before you add money</a></p>
+
+More guides live in [Wallets and Security](/pillars/wallets-and-security/).
+
+## A note on advice
+
+This page is general education, not financial advice. It is not a recommendation to buy, sell or hold any asset, or to use any app, carrier, wallet or product. Carrier menus and rules can change, so check your carrier's own page. Read the [full disclaimer](/disclaimer/).
