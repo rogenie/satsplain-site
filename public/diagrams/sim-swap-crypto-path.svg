@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="700" viewBox="0 0 440 700" role="img">
+<title>How a SIM swap reaches an account</title>
+<desc>Four steps: the thief contacts your carrier, your number moves to their SIM, the text code goes to them, and they sign in. A carrier lock blocks step two. Dropping text codes blocks step three.</desc>
+<rect width="440" height="700" rx="28" fill="#FAF8F3"/>
+<rect width="440" height="8" fill="#2A9D8F"/>
+<g font-family="Georgia, serif">
+<text x="28" y="48" fill="#14213D" font-size="25">How a SIM swap gets in</text>
+<text x="28" y="76" fill="#475569" font-size="15">And where two settings stop it</text>
+<rect x="24" y="98" width="392" height="100" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+<circle cx="62" cy="148" r="22" fill="#1F756A"/><text x="62" y="155" text-anchor="middle" font-size="20" fill="#FFFFFF">1</text>
+<text x="100" y="132" font-size="18" fill="#14213D">The call</text>
+<text x="100" y="157" font-size="15" fill="#0F172A">The thief contacts your carrier</text>
+<text x="100" y="178" font-size="15" fill="#0F172A">and pretends to be you.</text>
+<path d="M220 200 V212" stroke="#14213D" stroke-width="3"/><path d="M213 209 L220 219 L227 209 Z" fill="#14213D"/>
+<rect x="24" y="222" width="392" height="136" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+<circle cx="62" cy="290" r="22" fill="#1F756A"/><text x="62" y="297" text-anchor="middle" font-size="20" fill="#FFFFFF">2</text>
+<text x="100" y="256" font-size="18" fill="#14213D">The swap</text>
+<text x="100" y="281" font-size="15" fill="#0F172A">Your number moves to their SIM.</text>
+<text x="100" y="302" font-size="15" fill="#0F172A">Your phone loses service.</text>
+<rect x="100" y="324" width="300" height="25" rx="12" fill="#E6F4F1" stroke="#2A9D8F"/><text x="250" y="341" text-anchor="middle" font-size="14" fill="#14213D">A carrier lock blocks this step</text>
+<path d="M220 360 V372" stroke="#14213D" stroke-width="3"/><path d="M213 369 L220 379 L227 369 Z" fill="#14213D"/>
+<rect x="24" y="382" width="392" height="136" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+<circle cx="62" cy="450" r="22" fill="#1F756A"/><text x="62" y="457" text-anchor="middle" font-size="20" fill="#FFFFFF">3</text>
+<text x="100" y="416" font-size="18" fill="#14213D">The code</text>
+<text x="100" y="441" font-size="15" fill="#0F172A">They ask for a password reset.</text>
+<text x="100" y="462" font-size="15" fill="#0F172A">The text code goes to them.</text>
+<rect x="100" y="484" width="300" height="25" rx="12" fill="#E6F4F1" stroke="#2A9D8F"/><text x="250" y="501" text-anchor="middle" font-size="14" fill="#14213D">No text codes, nothing to catch</text>
+<path d="M220 520 V532" stroke="#14213D" stroke-width="3"/><path d="M213 529 L220 539 L227 529 Z" fill="#14213D"/>
+<rect x="24" y="542" width="392" height="100" rx="16" fill="#FFF1EA" stroke="#C2410C" stroke-width="2"/>
+<circle cx="62" cy="592" r="22" fill="#C2410C"/><text x="62" y="599" text-anchor="middle" font-size="20" fill="#FFFFFF">4</text>
+<text x="100" y="576" font-size="18" fill="#C2410C">The account</text>
+<text x="100" y="601" font-size="15" fill="#0F172A">They sign in to your email</text>
+<text x="100" y="622" font-size="15" fill="#0F172A">or crypto account.</text>
+<text x="220" y="674" text-anchor="middle" font-size="14" fill="#475569">Steps from the FBI. Lock from FCC rules.</text>
+</g>
+</svg>
