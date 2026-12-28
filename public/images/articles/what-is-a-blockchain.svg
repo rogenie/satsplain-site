@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img">
+  <title>One edited entry breaks the link between two blocks</title>
+  <desc>Three blocks in a row. Block 1 was edited from 5 to 50, so its fingerprint changed to db034028. Block 2 still stores c96e0b51, so the link is broken. Block 3 stores the fingerprint of block 2.</desc>
+  <rect width="800" height="450" rx="28" fill="#FAF8F3"/>
+  <rect width="800" height="10" fill="#2A9D8F"/>
+  <text x="40" y="64" fill="#14213D" font-family="Georgia, serif" font-size="32" >Change one entry. The chain shows it.</text>
+  <text x="40" y="98" fill="#475569" font-family="Georgia, serif" font-size="18" >Each block stores a fingerprint of the block before it.</text>
+  <rect x="40" y="140" width="208" height="220" rx="14" fill="#FFFFFF" stroke="#C2410C" stroke-width="2"/>
+  <text x="58" y="174" fill="#14213D" font-family="Georgia, serif" font-size="20" >Block 1 (edited)</text>
+  <text x="58" y="206" fill="#C2410C" font-family="Georgia, serif" font-size="16" >A pays B <tspan font-weight="bold">50</tspan>, was 5</text>
+  <text x="58" y="246" fill="#475569" font-family="Georgia, serif" font-size="14" >Previous block</text>
+  <text x="58" y="270" fill="#14213D" font-family="Menlo, Consolas, monospace" font-size="18" >none</text>
+  <text x="58" y="308" fill="#475569" font-family="Georgia, serif" font-size="14" >Fingerprint now</text>
+  <text x="58" y="332" fill="#C2410C" font-family="Menlo, Consolas, monospace" font-size="18" >db034028</text>
+  <rect x="296" y="140" width="208" height="220" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+  <text x="314" y="174" fill="#14213D" font-family="Georgia, serif" font-size="20" >Block 2</text>
+  <text x="314" y="206" fill="#14213D" font-family="Georgia, serif" font-size="16" >B pays C 2</text>
+  <text x="314" y="246" fill="#475569" font-family="Georgia, serif" font-size="14" >Stores for block 1</text>
+  <text x="314" y="270" fill="#C2410C" font-family="Menlo, Consolas, monospace" font-size="18" >c96e0b51</text>
+  <text x="314" y="308" fill="#475569" font-family="Georgia, serif" font-size="14" >Its fingerprint</text>
+  <text x="314" y="332" fill="#1F756A" font-family="Menlo, Consolas, monospace" font-size="18" >69eafa17</text>
+  <rect x="552" y="140" width="208" height="220" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+  <text x="570" y="174" fill="#14213D" font-family="Georgia, serif" font-size="20" >Block 3</text>
+  <text x="570" y="206" fill="#14213D" font-family="Georgia, serif" font-size="16" >Later payments</text>
+  <text x="570" y="246" fill="#475569" font-family="Georgia, serif" font-size="14" >Stores for block 2</text>
+  <text x="570" y="270" fill="#1F756A" font-family="Menlo, Consolas, monospace" font-size="18" >69eafa17</text>
+  <text x="570" y="308" fill="#475569" font-family="Georgia, serif" font-size="14" >Then more blocks</text>
+  <text x="570" y="332" fill="#14213D" font-family="Menlo, Consolas, monospace" font-size="18" >…</text>
+  <path d="M250 250 h14 M282 250 h12" stroke="#C2410C" stroke-width="4"/>
+  <path d="M265 240 l16 20 M281 240 l-16 20" stroke="#C2410C" stroke-width="4"/>
+  <path d="M506 250 h44" stroke="#1F756A" stroke-width="4"/>
+  <text x="40" y="408" fill="#14213D" font-family="Georgia, serif" font-size="19" >Block 2 still holds the old fingerprint, so the edit stands out.</text>
+</svg>
