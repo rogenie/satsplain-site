@@ -468,6 +468,43 @@ Sources:
 - Relationship Investment Scams: Investor Alert (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/relationship-investment-scams-investor-alert
 - Best Practices To Securely Buy Your Ledger Signer (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 
+## What is a blockchain? How one edit breaks the chain
+
+https://satsplain.com/articles/what-is-a-blockchain/
+
+A blockchain is a shared record kept in linked blocks. See with a real example why changing one old entry shows, and what a blockchain cannot check.
+
+Key takeaways:
+
+- A blockchain is a shared digital record, kept by many computers in linked blocks, where each block stores a fingerprint of the one before it, so changing an old entry breaks the link and shows.
+- Hard to change is not the same as impossible: NIST says blockchains "cannot be considered completely immutable," and the newest blocks are the easiest to replace.
+- A blockchain can check that an entry follows its rules. It cannot check that a person, a price or a promise in the real world is honest.
+
+Common questions:
+
+Q: Is a blockchain the same as Bitcoin?
+A: No. Bitcoin is one network that uses a blockchain. NIST says the technology became widely known in 2009 with the launch of the Bitcoin network, and other networks, such as Ethereum, run blockchains of their own.
+
+Q: Can a blockchain be hacked or changed?
+A: It can be changed in some situations. NIST says a group with more than 51% of the resources used to produce new blocks could build a longer competing chain and replace recent blocks. That can be very expensive on a large network, and the cost rises the further back they reach. Bitcoin.org says the most common weak point is user error, such as lost or stolen wallet keys.
+
+Q: Who owns the blockchain?
+A: It depends on the network. Bitcoin.org says nobody owns the Bitcoin network. NIST says permissioned blockchains are generally run by an owner or a group, which controls who can publish blocks.
+
+Q: Is a blockchain anonymous?
+A: Usually not. The FTC calls a blockchain a public list of every cryptocurrency transaction and says transaction and wallet information can sometimes be used to identify people. Bitcoin.org says plainly that Bitcoin is not anonymous.
+
+Sources:
+
+- NISTIR 8202: Blockchain Technology Overview (National Institute of Standards and Technology): https://csrc.nist.gov/pubs/ir/8202/final
+- Blockchain Technology Overview (full text) (NIST authors, via arXiv): https://arxiv.org/pdf/1906.11078
+- Bitcoin: A Peer-to-Peer Electronic Cash System (Satoshi Nakamoto, via Bitcoin.org): https://bitcoin.org/bitcoin.pdf
+- Bitcoin FAQ (Bitcoin.org): https://bitcoin.org/en/faq
+- Blocks (ethereum.org): https://ethereum.org/developers/docs/blocks/
+- What To Know About Cryptocurrency and Scams (Federal Trade Commission, Consumer Advice): https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams
+- Crypto Assets (U.S. Securities and Exchange Commission, Investor.gov): https://www.investor.gov/additional-resources/spotlight/crypto-assets
+- Best Practices To Securely Buy Your Ledger Signer (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
+
 ## Cold wallet vs hot wallet: is crypto safer offline?
 
 https://satsplain.com/articles/cold-wallet-vs-hot-wallet/

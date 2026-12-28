@@ -1,0 +1,189 @@
+---
+title: "What is a blockchain? How one edit breaks the chain"
+description: "A blockchain is a shared record kept in linked blocks. See with a real example why changing one old entry shows, and what a blockchain cannot check."
+slug: what-is-a-blockchain
+pillar: crypto-basics
+tags:
+  - blockchain
+  - bitcoin
+  - basics
+  - beginners
+publishDate: 2026-12-28
+updatedDate: 2026-12-28
+author: Satsplain Research Desk
+readingLevel: beginner
+featuredImage: "/images/articles/what-is-a-blockchain.svg"
+featuredImageAlt: "Three linked blocks. The payment in block 1 has been edited from 5 to 50, so its fingerprint changed from c96e0b51 to db034028. Block 2 still stores the old fingerprint, so the link between them is shown broken in orange."
+featuredImageWidth: 800
+featuredImageHeight: 450
+keyTakeaways:
+  - "A blockchain is a shared digital record, kept by many computers in linked blocks, where each block stores a fingerprint of the one before it, so changing an old entry breaks the link and shows."
+  - "Hard to change is not the same as impossible: NIST says blockchains \"cannot be considered completely immutable,\" and the newest blocks are the easiest to replace."
+  - "A blockchain can check that an entry follows its rules. It cannot check that a person, a price or a promise in the real world is honest."
+faq:
+  - question: "Is a blockchain the same as Bitcoin?"
+    answer: "No. Bitcoin is one network that uses a blockchain. NIST says the technology became widely known in 2009 with the launch of the Bitcoin network, and other networks, such as Ethereum, run blockchains of their own."
+  - question: "Can a blockchain be hacked or changed?"
+    answer: "It can be changed in some situations. NIST says a group with more than 51% of the resources used to produce new blocks could build a longer competing chain and replace recent blocks. That can be very expensive on a large network, and the cost rises the further back they reach. Bitcoin.org says the most common weak point is user error, such as lost or stolen wallet keys."
+  - question: "Who owns the blockchain?"
+    answer: "It depends on the network. Bitcoin.org says nobody owns the Bitcoin network. NIST says permissioned blockchains are generally run by an owner or a group, which controls who can publish blocks."
+  - question: "Is a blockchain anonymous?"
+    answer: "Usually not. The FTC calls a blockchain a public list of every cryptocurrency transaction and says transaction and wallet information can sometimes be used to identify people. Bitcoin.org says plainly that Bitcoin is not anonymous."
+sources:
+  - title: "NISTIR 8202: Blockchain Technology Overview"
+    url: "https://csrc.nist.gov/pubs/ir/8202/final"
+    publisher: "National Institute of Standards and Technology"
+    accessed: "2026-12-28"
+  - title: "Blockchain Technology Overview (full text)"
+    url: "https://arxiv.org/pdf/1906.11078"
+    publisher: "NIST authors, via arXiv"
+    accessed: "2026-12-28"
+  - title: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+    url: "https://bitcoin.org/bitcoin.pdf"
+    publisher: "Satoshi Nakamoto, via Bitcoin.org"
+    accessed: "2026-12-28"
+  - title: "Bitcoin FAQ"
+    url: "https://bitcoin.org/en/faq"
+    publisher: "Bitcoin.org"
+    accessed: "2026-12-28"
+  - title: "Blocks"
+    url: "https://ethereum.org/developers/docs/blocks/"
+    publisher: "ethereum.org"
+    accessed: "2026-12-28"
+  - title: "What To Know About Cryptocurrency and Scams"
+    url: "https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams"
+    publisher: "Federal Trade Commission, Consumer Advice"
+    accessed: "2026-12-28"
+  - title: "Crypto Assets"
+    url: "https://www.investor.gov/additional-resources/spotlight/crypto-assets"
+    publisher: "U.S. Securities and Exchange Commission, Investor.gov"
+    accessed: "2026-12-28"
+  - title: "Best Practices To Securely Buy Your Ledger Signer"
+    url: "https://www.ledger.com/academy/buying-a-ledger-from-a-third-party"
+    publisher: "Ledger Academy"
+    accessed: "2026-12-28"
+draft: false
+---
+
+import Figure from '../../components/Figure.astro';
+import WalletPicks from '../../components/WalletPicks.astro';
+
+Someone tells you it is safe because "it's on the blockchain."
+
+You nod. You are not sure what that means, or whether it should make you feel better.
+
+It is a fair thing to be unsure about. The phrase gets used as if it settles every question. It settles one: whether an old entry was quietly changed. The US standards agency, [NIST](https://csrc.nist.gov/pubs/ir/8202/final), describes blockchains as "tamper evident and tamper resistant digital ledgers."
+
+This guide shows what that means with a tiny chain you can check yourself. Then it shows where the protection stops.
+
+## What is a blockchain in simple terms?
+
+A blockchain is a shared list of transactions that many computers each keep a copy of. New entries are grouped into blocks, and each block stores a fingerprint of the block before it. Entries are added, not erased, so the list keeps its full history and a changed entry stands out.
+
+Think of a notebook with numbered pages. Many people hold a copy. Nobody rubs anything out. A correction goes on a new page.
+
+NIST's [overview](https://arxiv.org/pdf/1906.11078) names four traits: it is a ledger, it is secure, it is shared, and it can be distributed. In its words, it is "an append only ledger," meaning you can only add to the end.
+
+It also says the technology "became widely known in 2009 with the launch of the Bitcoin network." Bitcoin is one use of a blockchain, not another word for it. [What is Bitcoin?](/articles/what-is-bitcoin/) covers the coin itself.
+
+## How does a blockchain work?
+
+Someone sends a transaction, computers on the network check it against the rules, and one of them publishes a new block that includes it. The other computers accept the block only if everything in it is valid. Then the next block is built on top, and the entry gets harder to change.
+
+The [original Bitcoin paper](https://bitcoin.org/bitcoin.pdf) lists the steps. New transactions are sent to all the computers, called nodes. They accept a block only if every transaction in it is valid "and not already spent."
+
+That last part matters. It is how a network with no bank stops one coin from being spent twice.
+
+Who gets to add the next block? Networks answer that differently:
+
+- **Bitcoin** uses proof of work. Computers compete to solve a puzzle, and a block arrives [about every 10 minutes on average](https://bitcoin.org/en/faq).
+- **Ethereum** uses proof of stake. Time is split into [12-second slots](https://ethereum.org/developers/docs/blocks/), and a randomly chosen validator proposes a block. Validators put up 32 ETH as collateral "against bad behavior."
+
+<Figure
+  src="/diagrams/what-is-a-blockchain-steps.svg"
+  width={440}
+  height={620}
+  alt="How an entry gets onto a blockchain in four steps. One, you sign and send a transaction. Two, computers on the network check it is valid and not already spent. Three, one computer publishes a block that includes it. Four, later blocks are built on top, which makes the entry harder to change."
+  caption="The steps follow the Bitcoin paper and the NIST overview, both cited above."
+/>
+
+## Why is it hard to change a blockchain?
+
+Because each block carries a fingerprint of the one before it. Edit an old entry and that block's fingerprint changes, so the next block no longer matches. To hide the edit, someone would have to rebuild that block and every block after it, faster than the rest of the network adds new ones.
+
+The fingerprint is called a hash. It is a short code worked out from the data. Change the data at all and the code comes out different.
+
+Here is a real one. We ran two sentences through SHA-256, the hash method named in the [Bitcoin paper](https://bitcoin.org/bitcoin.pdf):
+
+- `Wallet A pays Wallet B 5` gives a code starting `c96e0b51`
+- `Wallet A pays Wallet B 50` gives a code starting `db034028`
+
+One extra zero. A completely different fingerprint. Type either sentence into any SHA-256 calculator and you should get the same start.
+
+Now picture block 2 with `c96e0b51` written inside it. Change the 5 to 50 in block 1, and block 2 is pointing at a fingerprint that no longer exists.
+
+That is the chain in blockchain.
+
+The [Bitcoin paper](https://bitcoin.org/bitcoin.pdf) puts the cost this way: "To modify a past block, an attacker would have to redo the proof-of-work of the block and all blocks after it." They would also have to catch up with everyone else, who never stopped adding.
+
+<Figure
+  src="/diagrams/what-is-a-blockchain-edit.svg"
+  width={440}
+  height={640}
+  alt="A two-block example before and after an edit. Before: block 1 says Wallet A pays Wallet B 5, with fingerprint c96e0b51, and block 2 stores c96e0b51, so they match. After the 5 is changed to 50, block 1's fingerprint becomes db034028 while block 2 still stores c96e0b51, so they do not match."
+  caption="Our own example, using real SHA-256 fingerprints cut to their first eight characters. Real blocks hold more data than one sentence."
+/>
+
+## Can a blockchain be hacked or changed?
+
+Yes, in some situations. NIST says blockchains "cannot be considered completely immutable." Someone with more than half of a network's block-making power could replace recent blocks with a longer chain of their own. It is expensive on a large network, and it costs more the further back they reach.
+
+This is often called a 51% attack. NIST's [overview](https://arxiv.org/pdf/1906.11078) says the newest blocks are the weak spot, which is why most people wait for several more blocks before they treat a payment as settled. Bitcoin.org's [FAQ](https://bitcoin.org/en/faq) says six confirmations is often considered enough.
+
+Even then, the power has limits. The [Bitcoin paper](https://bitcoin.org/bitcoin.pdf) says such an attacker "can only try to change one of his own transactions to take back money he recently spent." They could not spend coins from your wallet, because they do not have your key.
+
+So where do people actually lose crypto? Bitcoin.org says the most common weak point is user error, such as lost or stolen wallet keys. The chain can be working perfectly while someone hands over a seed phrase.
+
+## Who controls a blockchain?
+
+It depends on the kind. On an open, or permissionless, blockchain, anyone can take part in publishing blocks, and no single company is in charge. On a permissioned one, an owner or a group decides who can publish. So "it uses a blockchain" does not tell you who holds the power. You have to ask.
+
+Bitcoin is the open kind. "Nobody owns the Bitcoin network much like no one owns the technology behind email," says its [FAQ](https://bitcoin.org/en/faq).
+
+Open does not mean no one has influence. NIST's [overview](https://arxiv.org/pdf/1906.11078) says the idea that nobody controls a blockchain is not strictly true. Developers write the software, publishers choose what goes in blocks, and users decide which version to run.
+
+On a permissioned chain, NIST notes the owner can replace blocks through legitimate means if it chooses. That is closer to a company database with extra record-keeping.
+
+## Is everything on a blockchain true?
+
+No. A blockchain can show that an entry followed the network's rules and has not been changed since. It cannot tell whether the entry matches the real world. NIST says there may be no way to determine if the data going in "reflects real world events." A false record can be stored perfectly.
+
+This is the part worth remembering when a stranger says "check it on the blockchain."
+
+The chain can confirm that coins moved from one address to another. It cannot confirm who owns the address, what was promised, or whether the project is real. And if you were tricked into sending, the record of it is accurate too. The [FTC](https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams) says crypto payments "typically are not reversible."
+
+It is also not private by default. The FTC describes a blockchain as "a public list of every cryptocurrency transaction," and says that information can sometimes be used to identify people.
+
+A real blockchain can carry a fake promise. [Crypto scams to avoid](/articles/crypto-scams-to-avoid/) shows the usual ones.
+
+## Where is your crypto if it is on a blockchain?
+
+The record of your crypto is on the blockchain, and your wallet holds the private key that can move it. The SEC says wallets "do not store crypto assets themselves." So the thing to protect is the key, because the network treats whoever has it as the person allowed to spend.
+
+That is on [Investor.gov's crypto assets page](https://www.investor.gov/additional-resources/spotlight/crypto-assets). It is why losing your phone does not delete your coins, and why a stolen key can empty a wallet without anyone touching your phone.
+
+A wallet app can hold the key, an exchange can hold it for you, or a hardware wallet can keep it on a separate device. [Cold wallet vs hot wallet](/articles/cold-wallet-vs-hot-wallet/) compares them, and [What is a seed phrase?](/articles/what-is-a-seed-phrase/) explains the backup words.
+
+If you are looking at a device, [Ledger's buying guide](https://www.ledger.com/academy/buying-a-ledger-from-a-third-party) recommends buying from Ledger or an authorized reseller, and using the "Sold by" line on the product page to check the seller against its official list.
+
+<WalletPicks heading="Want to hold your own key offline?" />
+
+## What should you read next?
+
+Read what Bitcoin is next, so you can see one real blockchain in use, from tapping send to a settled payment. It is the first stop on the [start-here path](/start-here/), and it explains what you hold when you own a small piece of one.
+
+<p class="next-step"><a href="/articles/what-is-bitcoin/">Next: what is Bitcoin?</a></p>
+
+## A note on advice
+
+This page is general education, not financial advice. It is not a recommendation to buy, sell, or hold any crypto, and it does not rank or endorse any network, wallet, or app. Read the [full disclaimer](/disclaimer/).

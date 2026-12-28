@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="620" viewBox="0 0 440 620" role="img">
+  <title>How an entry gets onto a blockchain, in four steps</title>
+  <desc>You sign and send. Computers check it is valid and not already spent. One computer publishes a block that includes it. Later blocks go on top and make it harder to change.</desc>
+  <rect width="440" height="620" rx="28" fill="#FAF8F3"/>
+  <rect width="440" height="8" fill="#2A9D8F"/>
+  <text x="28" y="48" fill="#14213D" font-family="Georgia, serif" font-size="25" >How an entry gets on the chain</text>
+  <text x="28" y="76" fill="#475569" font-family="Georgia, serif" font-size="15" >From the Bitcoin paper and NIST overview</text>
+  <rect x="28" y="104" width="384" height="96" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+  <circle cx="64" cy="152" r="20" fill="#14213D"/>
+  <text x="64" y="159" fill="#FFFFFF" font-family="Georgia, serif" font-size="19" text-anchor="middle">1</text>
+  <text x="100" y="136" fill="#14213D" font-family="Georgia, serif" font-size="19" >You sign and send</text>
+  <text x="100" y="162" fill="#475569" font-family="Georgia, serif" font-size="15" >A transaction goes out to the</text>
+  <text x="100" y="183" fill="#475569" font-family="Georgia, serif" font-size="15" >network, signed with your key.</text>
+  <path d="M220 201 v14" stroke="#1F756A" stroke-width="3"/>
+  <rect x="28" y="216" width="384" height="96" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+  <circle cx="64" cy="264" r="20" fill="#14213D"/>
+  <text x="64" y="271" fill="#FFFFFF" font-family="Georgia, serif" font-size="19" text-anchor="middle">2</text>
+  <text x="100" y="248" fill="#14213D" font-family="Georgia, serif" font-size="19" >Computers check it</text>
+  <text x="100" y="274" fill="#475569" font-family="Georgia, serif" font-size="15" >Is it valid? Has the coin already</text>
+  <text x="100" y="295" fill="#475569" font-family="Georgia, serif" font-size="15" >been spent?</text>
+  <path d="M220 313 v14" stroke="#1F756A" stroke-width="3"/>
+  <rect x="28" y="328" width="384" height="96" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+  <circle cx="64" cy="376" r="20" fill="#14213D"/>
+  <text x="64" y="383" fill="#FFFFFF" font-family="Georgia, serif" font-size="19" text-anchor="middle">3</text>
+  <text x="100" y="360" fill="#14213D" font-family="Georgia, serif" font-size="19" >A block is published</text>
+  <text x="100" y="386" fill="#475569" font-family="Georgia, serif" font-size="15" >One computer adds a block that</text>
+  <text x="100" y="407" fill="#475569" font-family="Georgia, serif" font-size="15" >includes your transaction.</text>
+  <path d="M220 425 v14" stroke="#1F756A" stroke-width="3"/>
+  <rect x="28" y="440" width="384" height="96" rx="14" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+  <circle cx="64" cy="488" r="20" fill="#14213D"/>
+  <text x="64" y="495" fill="#FFFFFF" font-family="Georgia, serif" font-size="19" text-anchor="middle">4</text>
+  <text x="100" y="472" fill="#14213D" font-family="Georgia, serif" font-size="19" >More blocks go on top</text>
+  <text x="100" y="498" fill="#475569" font-family="Georgia, serif" font-size="15" >Each new one makes your entry</text>
+  <text x="100" y="519" fill="#475569" font-family="Georgia, serif" font-size="15" >harder to change.</text>
+  <rect x="28" y="556" width="384" height="44" rx="12" fill="#14213D" stroke="#14213D" stroke-width="2"/>
+  <text x="220" y="584" fill="#FFFFFF" font-family="Georgia, serif" font-size="15" text-anchor="middle">The newest blocks are the easiest to replace.</text>
+</svg>
