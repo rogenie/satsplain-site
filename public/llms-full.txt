@@ -853,3 +853,48 @@ Sources:
 - Chief Counsel Advice 202302011 (IRS Office of Chief Counsel): https://www.irs.gov/pub/irs-wd/202302011.pdf
 - Historic Digital Asset Tax Legislation Advances (House Committee on Ways and Means): https://waysandmeans.house.gov/2026/09/16/historic-digital-asset-tax-legislation-advances-to-keep-america-the-crypto-capital-of-the-world/
 
+## GENIUS Act starts Jan 18: the rules bind issuers, not you
+
+https://satsplain.com/articles/genius-act-effective-date/
+
+The GENIUS Act takes effect January 18, 2027. What changes for stablecoin issuers and apps, what stays the same for you, and three things to check.
+
+Key takeaways:
+
+- The GENIUS Act takes effect January 18, 2027, and its new duties fall on the companies that issue and sell stablecoins, not on people who hold them.
+- Approval will lag the date. On December 30, 2026, the OCC's public table showed seven issuer applications, all pending, and waivers can last up to 12 months.
+- The bigger date for your app is July 18, 2028, when US platforms generally may offer or sell only payment stablecoins from permitted issuers.
+
+Common questions:
+
+Q: When does the GENIUS Act take effect?
+A: January 18, 2027. That is 18 months after it was enacted on July 18, 2025. The OCC and FDIC rules that carry it out take effect the same day.
+
+Q: Will USDC or USDT be banned on January 18, 2027?
+A: The Act's limits are on issuing and offering stablecoins, not on holding them. From January 18, platforms may offer a foreign issuer's coin only if that issuer can and will comply with lawful orders. A wider limit on what platforms can offer starts July 18, 2028.
+
+Q: Do I have to do anything with my stablecoins before January 18?
+A: The parts of the Act cited here put duties on issuers and platforms, and give holders nothing to file or register. A message telling you to move coins to protect them matches a scam pattern the FTC warns about.
+
+Q: Are stablecoins FDIC insured under the GENIUS Act?
+A: No. The Act says payment stablecoins are not covered by FDIC deposit insurance, and it is unlawful to claim they are. If an issuer fails, holders get a priority claim on its required reserves.
+
+Q: Can I still earn rewards on stablecoins?
+A: The issuer may not pay you interest solely for holding, using, or keeping the coin. The Act's ban names issuers, not exchanges. The OCC says it will judge arrangements with other companies case by case, so check your app's current reward terms.
+
+Sources:
+
+- GENIUS Act Regulations: Final Rule (OCC Bulletin 2026-50) (Office of the Comptroller of the Currency): https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html
+- GENIUS Act: applications, waiver requests and status (Office of the Comptroller of the Currency): https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html
+- GENIUS Act: Waivers and Application Submission Guidance (OCC Bulletin 2026-51) (Office of the Comptroller of the Currency): https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html
+- 12 U.S. Code § 5902, Issuance and treatment of payment stablecoins (Legal Information Institute, Cornell Law School): https://www.law.cornell.edu/uscode/text/12/5902
+- 12 U.S. Code § 5903, Requirements for issuing payment stablecoins (Legal Information Institute, Cornell Law School): https://www.law.cornell.edu/uscode/text/12/5903
+- 12 U.S. Code § 5910, Treatment of payment stablecoin issuers in insolvency proceedings (Legal Information Institute, Cornell Law School): https://www.law.cornell.edu/uscode/text/12/5910
+- FDIC final rule on GENIUS Act requirements, 91 FR 82356 (Federal Register, Federal Deposit Insurance Corporation): https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25361.htm
+- Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor (U.S. Department of the Treasury): https://home.treasury.gov/news/press-releases/sb0721
+- OCC Finalizes GENIUS Act Rule: What You Need to Know (Skadden, Arps, Slate, Meagher & Flom LLP): https://www.skadden.com/insights/publications/2026/10/occ-finalizes-genius-act-rule
+- USDC Terms (Circle): https://www.circle.com/legal/usdc-terms
+- Fees (Tether): https://tether.to/en/fees/
+- Never move your money to “protect it.” That’s a scam (Federal Trade Commission): https://consumer.ftc.gov/consumer-alerts/2024/03/never-move-your-money-protect-it-thats-scam
+- Buy a Ledger on Amazon: How to Know It's Safe (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
+

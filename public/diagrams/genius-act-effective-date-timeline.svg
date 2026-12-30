@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="660" viewBox="0 0 440 660" role="img">
+<title>GENIUS Act timeline</title>
+<desc>July 18, 2025 enacted. January 18, 2027 in effect. Waivers up to 12 months. July 18, 2028 limits on what US platforms may offer.</desc>
+<rect width="440" height="660" rx="28" fill="#FAF8F3"/>
+<rect width="440" height="8" fill="#F2A541"/>
+<g font-family="Georgia, serif">
+<text x="28" y="48" font-size="25" fill="#14213D" >Four dates, one law</text>
+<text x="28" y="76" font-size="15" fill="#475569" >January 18 starts it. It does not finish it.</text>
+<path d="M56 126 V560" stroke="#14213D" stroke-width="3"/>
+<circle cx="56" cy="128" r="11" fill="#FFFFFF" stroke="#14213D" stroke-width="2.5"/>
+<rect x="88" y="100" width="324" height="98" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+<text x="106" y="130" font-size="19" fill="#14213D" >July 18, 2025</text>
+<text x="106" y="155" font-size="16" fill="#1F756A" >The law is enacted</text>
+<text x="106" y="179" font-size="15" fill="#475569" >The 18-month clock starts.</text>
+<circle cx="56" cy="246" r="11" fill="#F2A541" stroke="#14213D" stroke-width="2.5"/>
+<rect x="88" y="218" width="324" height="98" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+<text x="106" y="248" font-size="19" fill="#14213D" >January 18, 2027</text>
+<text x="106" y="273" font-size="16" fill="#1F756A" >The rules take effect</text>
+<text x="106" y="297" font-size="15" fill="#475569" >For issuers under the OCC and FDIC.</text>
+<circle cx="56" cy="364" r="11" fill="#FFFFFF" stroke="#14213D" stroke-width="2.5"/>
+<rect x="88" y="336" width="324" height="120" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+<text x="106" y="366" font-size="19" fill="#14213D" >Up to January 2028</text>
+<text x="106" y="391" font-size="16" fill="#1F756A" >OCC waivers can run</text>
+<text x="106" y="415" font-size="15" fill="#475569" >Up to 12 months for issuers</text>
+<text x="106" y="437" font-size="15" fill="#475569" >that are waiting on approval.</text>
+<circle cx="56" cy="504" r="11" fill="#2A9D8F" stroke="#14213D" stroke-width="2.5"/>
+<rect x="88" y="476" width="324" height="120" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+<text x="106" y="506" font-size="19" fill="#14213D" >July 18, 2028</text>
+<text x="106" y="531" font-size="16" fill="#1F756A" >The limit reaches your app</text>
+<text x="106" y="555" font-size="15" fill="#475569" >US platforms generally may offer</text>
+<text x="106" y="577" font-size="15" fill="#475569" >only permitted issuers&#x27; coins.</text>
+</g>
+</svg>

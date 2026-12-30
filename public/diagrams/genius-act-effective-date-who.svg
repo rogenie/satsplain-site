@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="620" viewBox="0 0 440 620" role="img">
+<title>Who the GENIUS Act binds</title>
+<desc>The issuer needs approval, reserves and monthly reports. The app has limits on which coins it may offer. The holder gets no new form.</desc>
+<rect width="440" height="620" rx="28" fill="#FAF8F3"/>
+<rect width="440" height="8" fill="#2A9D8F"/>
+<g font-family="Georgia, serif">
+<text x="28" y="48" font-size="25" fill="#14213D" >Who the new rules bind</text>
+<text x="28" y="76" font-size="15" fill="#475569" >GENIUS Act, from January 18, 2027</text>
+<rect x="28" y="100" width="384" height="158" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+<text x="48" y="134" font-size="20" fill="#14213D" >The issuer</text>
+<text x="392" y="134" font-size="14" fill="#475569" text-anchor="end">Makes the coin</text>
+<circle cx="56" cy="161" r="5" fill="#2A9D8F"/>
+<text x="72" y="166" font-size="15.5" fill="#0F172A" >Needs approval or a temporary pass</text>
+<circle cx="56" cy="189" r="5" fill="#2A9D8F"/>
+<text x="72" y="194" font-size="15.5" fill="#0F172A" >At least $1 of reserves per $1 of coins</text>
+<circle cx="56" cy="217" r="5" fill="#2A9D8F"/>
+<text x="72" y="222" font-size="15.5" fill="#0F172A" >Monthly reserve report</text>
+<rect x="28" y="276" width="384" height="130" rx="16" fill="#FFFFFF" stroke="#14213D" stroke-width="1.5"/>
+<text x="48" y="310" font-size="20" fill="#14213D" >The app or exchange</text>
+<text x="392" y="310" font-size="14" fill="#475569" text-anchor="end">Offers the coin</text>
+<circle cx="56" cy="337" r="5" fill="#2A9D8F"/>
+<text x="72" y="342" font-size="15.5" fill="#0F172A" >Limits on foreign issuers&#x27; coins</text>
+<circle cx="56" cy="365" r="5" fill="#2A9D8F"/>
+<text x="72" y="370" font-size="15.5" fill="#0F172A" >Wider limit starts July 18, 2028</text>
+<rect x="28" y="424" width="384" height="130" rx="16" fill="#E6F4F1" stroke="#1F756A" stroke-width="1.5"/>
+<text x="48" y="458" font-size="20" fill="#1F756A" >You</text>
+<text x="392" y="458" font-size="14" fill="#475569" text-anchor="end">Hold the coin</text>
+<circle cx="56" cy="485" r="5" fill="#2A9D8F"/>
+<text x="72" y="490" font-size="15.5" fill="#0F172A" >No new form or sign-up in this law</text>
+<circle cx="56" cy="513" r="5" fill="#2A9D8F"/>
+<text x="72" y="518" font-size="15.5" fill="#0F172A" >Your own wallet is left alone</text>
+<text x="28" y="590" font-size="15" fill="#C2410C" >Not FDIC-insured, before or after.</text>
+</g>
+</svg>
