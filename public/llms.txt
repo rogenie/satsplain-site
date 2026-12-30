@@ -26,6 +26,7 @@ Satsplain is an independent research desk. Articles are researched and drafted w
 - [Crypto on Cash App, PayPal or Venmo: who holds it?](https://satsplain.com/articles/crypto-on-cash-app-paypal-venmo/): Yes, you can buy crypto on Cash App, PayPal and Venmo. The app holds it for you, it is not FDIC-insured, and you can move it to your own wallet.
 - [How to gift crypto: the $19,000 rule and the basis note](https://satsplain.com/articles/how-to-gift-crypto/): To gift crypto, send it to their own account or wallet and pass on what you paid. The IRS's $19,000 annual exclusion, who pays, and the record they need.
 - [Crypto tax if you didn't sell: swaps and rewards count](https://satsplain.com/articles/crypto-tax-if-you-didnt-sell/): Holding crypto generally isn't taxed. But a coin-for-coin swap, a staking reward, or paying with crypto can be, even if no dollars reached your bank.
+- [GENIUS Act starts Jan 18: the rules bind issuers, not you](https://satsplain.com/articles/genius-act-effective-date/): The GENIUS Act takes effect January 18, 2027. What changes for stablecoin issuers and apps, what stays the same for you, and three things to check.
 
 ## Site
 
