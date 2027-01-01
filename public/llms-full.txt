@@ -175,6 +175,48 @@ Sources:
 - Crypto Asset Custody Basics for Retail Investors: Investor Bulletin (SEC Office of Investor Education and Assistance): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
 - Best Practices To Securely Buy Your Ledger Signer (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
 
+## What is Ethereum? Why sending a token still costs ETH
+
+https://satsplain.com/articles/what-is-ethereum/
+
+Ethereum is a shared network that runs apps and tokens, and ETH is the coin that pays its fees. See how it differs from Bitcoin and what January 26 changes.
+
+Key takeaways:
+
+- Ethereum is a shared network that runs apps and tokens, and ETH is the coin that pays its fees, which is why sending a different token on Ethereum still costs a little ETH.
+- Bitcoin was built as digital money with a limit of 21 million coins. Ethereum was built to run programs, and ETH has no fixed limit.
+- A network upgrade is scheduled for January 26, 2027. ETH holders do not need to convert anything, and ethereum.org says anyone telling you to "upgrade" your ETH is trying to scam you.
+
+Common questions:
+
+Q: Is Ethereum the same as ETH?
+A: Not quite. Ethereum is the network. Ether, or ETH, is the coin that belongs to it. People often say "Ethereum" for both, and apps do too.
+
+Q: Do I need ETH to send USDC or another token?
+A: On Ethereum, yes, the network fee is paid in ETH. Some wallets can take the fee from another token instead. MetaMask says it offers this on Ethereum's main network.
+
+Q: Is there a limit on how many ETH can exist?
+A: No. ethereum.org says Ethereum does not have a fixed supply cap. New ETH is issued to the validators who run the network, and part of each transaction fee is destroyed. Bitcoin is different: its supply stops at 21 million coins.
+
+Q: Do I need to upgrade my ETH in January 2027?
+A: No. ethereum.org says there is no need to convert or upgrade your ETH for the Glamsterdam upgrade, and that anyone instructing you to do so is trying to scam you.
+
+Q: Who owns Ethereum?
+A: No single person or company runs it. Vitalik Buterin and a small team of co-founders launched it in July 2015, and the Ethereum Foundation still helps fund research, but thousands of independent computers keep the network going.
+
+Sources:
+
+- What is Ethereum? (ethereum.org): https://ethereum.org/what-is-ethereum/
+- What is ether (ETH)? (ethereum.org): https://ethereum.org/what-is-ether/
+- Gas fees (ethereum.org): https://ethereum.org/gas/
+- Ethereum vs Bitcoin: what is the difference? (ethereum.org): https://ethereum.org/ethereum-vs-bitcoin/
+- Introduction to smart contracts (ethereum.org): https://ethereum.org/smart-contracts/
+- Glamsterdam (ethereum.org): https://ethereum.org/roadmap/glamsterdam/
+- Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings (Ethereum Foundation): https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727
+- How to fix insufficient funds error or greyed-out confirm button (MetaMask Help Center): https://support.metamask.com/configure/transactions/how-to-fix-insufficient-funds-error-or-greyed-out-confirm-button
+- Exchange-Traded Products (ETPs) Providing Exposure to Bitcoin and Ether: Investor Bulletin (U.S. Securities and Exchange Commission, Investor.gov): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/exchange-traded-products-etps-providing-exposure-bitcoin-and-ether-investor-bulletin
+- Best Practices To Securely Buy Your Ledger Signer (Ledger Academy): https://www.ledger.com/academy/buying-a-ledger-from-a-third-party
+
 ## What is a seed phrase? The words that control your crypto
 
 https://satsplain.com/articles/what-is-a-seed-phrase/
