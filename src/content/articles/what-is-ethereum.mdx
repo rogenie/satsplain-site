@@ -1,0 +1,212 @@
+---
+title: "What is Ethereum? Why sending a token still costs ETH"
+description: "Ethereum is a shared network that runs apps and tokens, and ETH is the coin that pays its fees. See how it differs from Bitcoin and what January 26 changes."
+slug: what-is-ethereum
+pillar: crypto-basics
+tags:
+  - ethereum
+  - bitcoin
+  - basics
+  - beginners
+publishDate: 2027-01-01
+updatedDate: 2027-01-01
+author: Satsplain Research Desk
+readingLevel: beginner
+featuredImage: "/images/articles/what-is-ethereum.svg"
+featuredImageAlt: "Ethereum drawn as a shelf. On top sit stablecoins, apps and collectibles. Below them is the Ethereum network, which runs them all. At the bottom is a bar that says every action pays its network fee in ETH."
+featuredImageWidth: 800
+featuredImageHeight: 450
+keyTakeaways:
+  - "Ethereum is a shared network that runs apps and tokens, and ETH is the coin that pays its fees, which is why sending a different token on Ethereum still costs a little ETH."
+  - "Bitcoin was built as digital money with a limit of 21 million coins. Ethereum was built to run programs, and ETH has no fixed limit."
+  - "A network upgrade is scheduled for January 26, 2027. ETH holders do not need to convert anything, and ethereum.org says anyone telling you to \"upgrade\" your ETH is trying to scam you."
+faq:
+  - question: "Is Ethereum the same as ETH?"
+    answer: "Not quite. Ethereum is the network. Ether, or ETH, is the coin that belongs to it. People often say \"Ethereum\" for both, and apps do too."
+  - question: "Do I need ETH to send USDC or another token?"
+    answer: "On Ethereum, yes, the network fee is paid in ETH. Some wallets can take the fee from another token instead. MetaMask says it offers this on Ethereum's main network."
+  - question: "Is there a limit on how many ETH can exist?"
+    answer: "No. ethereum.org says Ethereum does not have a fixed supply cap. New ETH is issued to the validators who run the network, and part of each transaction fee is destroyed. Bitcoin is different: its supply stops at 21 million coins."
+  - question: "Do I need to upgrade my ETH in January 2027?"
+    answer: "No. ethereum.org says there is no need to convert or upgrade your ETH for the Glamsterdam upgrade, and that anyone instructing you to do so is trying to scam you."
+  - question: "Who owns Ethereum?"
+    answer: "No single person or company runs it. Vitalik Buterin and a small team of co-founders launched it in July 2015, and the Ethereum Foundation still helps fund research, but thousands of independent computers keep the network going."
+sources:
+  - title: "What is Ethereum?"
+    url: "https://ethereum.org/what-is-ethereum/"
+    publisher: "ethereum.org"
+    accessed: "2027-01-01"
+  - title: "What is ether (ETH)?"
+    url: "https://ethereum.org/what-is-ether/"
+    publisher: "ethereum.org"
+    accessed: "2027-01-01"
+  - title: "Gas fees"
+    url: "https://ethereum.org/gas/"
+    publisher: "ethereum.org"
+    accessed: "2027-01-01"
+  - title: "Ethereum vs Bitcoin: what is the difference?"
+    url: "https://ethereum.org/ethereum-vs-bitcoin/"
+    publisher: "ethereum.org"
+    accessed: "2027-01-01"
+  - title: "Introduction to smart contracts"
+    url: "https://ethereum.org/smart-contracts/"
+    publisher: "ethereum.org"
+    accessed: "2027-01-01"
+  - title: "Glamsterdam"
+    url: "https://ethereum.org/roadmap/glamsterdam/"
+    publisher: "ethereum.org"
+    accessed: "2027-01-01"
+  - title: "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings"
+    url: "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727"
+    publisher: "Ethereum Foundation"
+    accessed: "2027-01-01"
+  - title: "How to fix insufficient funds error or greyed-out confirm button"
+    url: "https://support.metamask.com/configure/transactions/how-to-fix-insufficient-funds-error-or-greyed-out-confirm-button"
+    publisher: "MetaMask Help Center"
+    accessed: "2027-01-01"
+  - title: "Exchange-Traded Products (ETPs) Providing Exposure to Bitcoin and Ether: Investor Bulletin"
+    url: "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/exchange-traded-products-etps-providing-exposure-bitcoin-and-ether-investor-bulletin"
+    publisher: "U.S. Securities and Exchange Commission, Investor.gov"
+    accessed: "2027-01-01"
+  - title: "Best Practices To Securely Buy Your Ledger Signer"
+    url: "https://www.ledger.com/academy/buying-a-ledger-from-a-third-party"
+    publisher: "Ledger Academy"
+    accessed: "2027-01-01"
+draft: false
+---
+
+import Figure from '../../components/Figure.astro';
+import WalletPicks from '../../components/WalletPicks.astro';
+
+You have 50 USDC in your wallet. You try to send 20 to a friend.
+
+The app says no. Not enough ETH.
+
+You never bought ETH. You are not sending ETH. So why does it want some?
+
+MetaMask's [help page](https://support.metamask.com/configure/transactions/how-to-fix-insufficient-funds-error-or-greyed-out-confirm-button) says this error means you do not have enough of the network's own coin to cover the fee. Once you see why, you understand most of what Ethereum is.
+
+## What is Ethereum in simple terms?
+
+Ethereum is a shared computer network that anyone can use to send money, run apps, and create tokens. No single company runs it. Thousands of independent computers keep the same record and run the same programs, and each action on the network pays a small fee in its own coin, called ether, or ETH.
+
+It launched in July 2015, started by a software developer named Vitalik Buterin and a small team of co-founders, according to [ethereum.org](https://ethereum.org/what-is-ethereum/).
+
+The programs are called smart contracts. The name sounds legal. It isn't. A smart contract is code stored on the blockchain that follows "if this then that" logic.
+
+Ethereum.org compares one to a [vending machine](https://ethereum.org/smart-contracts/). Put in the right amount, pick an item, and it comes out. No clerk decides.
+
+That is how other coins can live on Ethereum. A stablecoin there is a smart contract keeping its own list of who holds how much. If the word blockchain is still fuzzy, [What is a blockchain?](/articles/what-is-a-blockchain/) shows one you can check by hand.
+
+<Figure
+  src="/diagrams/what-is-ethereum-fee.svg"
+  width={440}
+  height={640}
+  alt="An example wallet before and after sending 20 USDC on Ethereum. Before: 50 USDC and 0.01000 ETH. The friend receives 20 USDC and the network fee is 0.00065 ETH. After: 30 USDC and 0.00935 ETH. The token balance and the ETH balance both go down."
+  caption="Our own example: 65,000 units of gas, the figure ethereum.org lists for a token transfer, at 10 gwei each. Real fees vary, and the gas figure may change with the January 26 upgrade."
+/>
+
+## Is Ethereum the same as ETH?
+
+No, though people use the words as if they were. Ethereum is the network. ETH is the coin that belongs to it. When an app lists "Ethereum" with a price beside it, the thing for sale is ETH. Other coins, such as some stablecoins, can run on Ethereum without being ETH.
+
+Think of an arcade that only takes its own tokens. The arcade is Ethereum. The token you drop in to play is ETH.
+
+ETH does two jobs on the network, according to [ethereum.org](https://ethereum.org/what-is-ether/). It pays the fees, and it secures the network through staking, which we get to below. People also send it as money and hold it as an investment.
+
+## Why do you need ETH to send a token?
+
+Because Ethereum charges for the work, not for the coin you are moving. Each transfer uses computing power, measured in units called gas. The network collects that fee in ETH, even when you send something else. So a wallet with 50 USDC and no ETH can be unable to send any of it.
+
+Ethereum.org's [gas page](https://ethereum.org/gas/) is blunt about it: "All gas fees on Ethereum must be paid in the native ETH currency."
+
+The fee is the gas used multiplied by the price per unit. The price is quoted in gwei, and one gwei is a billionth of an ETH.
+
+Here is the math from the picture above:
+
+- Sending a token is listed at **65,000** units of gas.
+- Say the price is **10 gwei** per unit.
+- 65,000 × 10 = 650,000 gwei, which is **0.00065 ETH**.
+
+Notice what is missing: the amount you send. Sending 20 USDC or 20,000 USDC is the same kind of work, so the fee does not grow with the amount.
+
+Three things to check before you tap confirm:
+
+- **Look at the fee line.** Your wallet shows an estimate before you confirm. Rejecting it there costs nothing.
+- **A failed transaction can still cost you.** If it reaches a block and then fails, you [pay for the gas it used](https://ethereum.org/gas/).
+- **See if your wallet has another way to pay.** MetaMask [says](https://support.metamask.com/configure/transactions/how-to-fix-insufficient-funds-error-or-greyed-out-confirm-button) it lets you cover the fee with a different token on Ethereum's main network.
+
+If your coins sit on an exchange instead, the exchange sends them for you and sets its own fees. Check its fee screen first.
+
+## What is the difference between Ethereum and Bitcoin?
+
+Bitcoin was built to be digital money. Ethereum was built to run programs, with money as one of the things they can move. Bitcoin's supply stops at 21 million coins, while ETH has no fixed limit. They also confirm transactions in different ways: Bitcoin uses mining, and Ethereum uses staking.
+
+Ethereum.org sums up its own view this way: "Bitcoin is a tool for sending value. Ethereum is a platform for building it." That line is from [Ethereum's side](https://ethereum.org/what-is-ethereum/) of the comparison, so read it that way.
+
+<Figure
+  src="/diagrams/what-is-ethereum-vs-bitcoin.svg"
+  width={440}
+  height={640}
+  alt="Bitcoin and Ethereum compared on five points. Built for: digital money, versus apps and tokens. Coin: bitcoin or BTC, versus ether or ETH. Supply: stops at 21 million, versus no fixed limit. New blocks: mining, versus staking. Hard to reverse after: about 60 minutes, versus about 15 minutes."
+  caption="Facts from ethereum.org's comparison page. Neither column is a score."
+/>
+
+"No fixed limit" does not mean anyone can print ETH at will. The network's rules set how much new ETH goes to the people who run it, and part of each fee is destroyed, or "burned." The total can [rise or fall](https://ethereum.org/ethereum-vs-bitcoin/) depending on how busy the network is.
+
+None of this tells you which one will be worth more. The [SEC](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/exchange-traded-products-etps-providing-exposure-bitcoin-and-ether-investor-bulletin) puts both in the same sentence: "Investors should understand that bitcoin and ether are highly speculative investments."
+
+[What is Bitcoin?](/articles/what-is-bitcoin/) covers the other half of this comparison.
+
+## Who runs Ethereum?
+
+No single person or company does. Thousands of independent computers, called nodes, hold the record. People called validators lock up their own ETH for the chance to add new blocks, and they earn ETH for doing it correctly. Locking it up is called staking, and a validator who cheats can lose some of that ETH.
+
+Ethereum switched to this system in 2022. Before that, it used mining, as Bitcoin still does.
+
+There is an Ethereum Foundation. It [helps fund research and development](https://ethereum.org/what-is-ethereum/), but ethereum.org says there is "no CEO, board, or central authority." Changes are proposed in public and adopted only if the wider community supports them.
+
+What that means for you: there is no Ethereum support desk. If a call, text, or message claims to be from "Ethereum," treat it as coming from a stranger.
+
+## Do you need to do anything for the January 26 upgrade?
+
+No. An upgrade called Glamsterdam is scheduled for January 26, 2027. If you hold ETH, your balance stays the same and there is nothing to convert. The people who have to act are the ones running Ethereum's software. If someone tells you to swap or "upgrade" your ETH, treat it as a scam.
+
+The date comes from an [Ethereum Foundation post](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727) on December 29. Dates like this can move, so check again if you read this later. The same post covers a smaller change on January 7 for the people who run validators. For everyone else, it says, "no action is required."
+
+Ethereum.org's [Glamsterdam page](https://ethereum.org/roadmap/glamsterdam/) is direct about the scam: "anyone instructing you to 'upgrade' your ETH is trying to scam you."
+
+One thing will change if you send ETH yourself. After the upgrade:
+
+- Sending ETH to an address already in use still takes 21,000 units of gas.
+- Sending ETH to a **brand-new address** that has never held anything takes about 204,600 at the planned price. That is roughly ten times as much.
+
+Ethereum.org says a transfer to a new address sent with too little gas can fail while you still lose the fee. So let your wallet estimate the gas instead of typing in an old number, and keep the wallet app updated.
+
+## Is Ethereum safe to use?
+
+The network can work as designed while you still lose money on it. The price of ETH swings, apps built on Ethereum can have bugs, and anyone can create a token there. So "it's on Ethereum" tells you where something runs. It does not tell you that the app, the token, or the person offering it is honest.
+
+Bugs have cost people a lot. In 2016, a flaw in one project, The DAO, let someone [drain 3.6 million ETH](https://ethereum.org/what-is-ethereum/), or about $60 million. The fallout split the chain in two.
+
+Transfers are final too. ETH transactions "[cannot be reversed once confirmed](https://ethereum.org/what-is-ether/)."
+
+Three habits help:
+
+- Check the whole address before sending. [What is a crypto wallet address?](/articles/what-is-a-crypto-wallet-address/) shows which part scammers hope you skip.
+- Treat a token you did not ask for as a stranger's flyer. Anyone can make one.
+- Never type your seed phrase into a site or give it to someone who contacts you.
+
+Holding ETH yourself means guarding the keys yourself. A free wallet app can do that, and so can a hardware wallet, which keeps the keys on a separate device. If you are looking at a device, [Ledger's buying guide](https://www.ledger.com/academy/buying-a-ledger-from-a-third-party) recommends buying from Ledger or an authorized reseller, and using the "Sold by" line on the product page to check the seller against its official list.
+
+<WalletPicks heading="Want to keep your ETH keys offline?" />
+
+## What should you read next?
+
+Read how to buy crypto safely next, so you can check an app, its fees, and its withdrawal rules before you put any money in. It is on the [start-here path](/start-here/), and it works the same way whether you are looking at ETH, bitcoin, or only looking.
+
+<p class="next-step"><a href="/articles/how-to-buy-crypto-safely/">Next: how to buy crypto safely for the first time</a></p>
+
+## A note on advice
+
+This page is general education, not financial advice. It is not a recommendation to buy, sell, or hold ETH or any other crypto, and it does not rank or endorse any network, wallet, or app. Read the [full disclaimer](/disclaimer/).
